@@ -11,4 +11,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node scripts/probe-feeds.js scripts/probe-domains.txt
+      - run: node scripts/probe-dump.js scripts/probe-urls.txt
