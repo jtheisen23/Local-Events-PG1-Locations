@@ -30,3 +30,15 @@ test('categorize', () => {
   assert.ok(categorize('Town Offices Closed').isNoise);
   assert.strictEqual(categorize('Saturday Farmers Market').draw, 3);
 });
+
+test('school breaks collapse to one entry and admin items drop', () => {
+  const ics = ['BEGIN:VCALENDAR',
+    'BEGIN:VEVENT', 'UID:w', 'DTSTART;VALUE=DATE:20261221', 'DTEND;VALUE=DATE:20270102', 'SUMMARY:Winter Break', 'END:VEVENT',
+    'BEGIN:VEVENT', 'UID:b', 'DTSTART;VALUE=DATE:20261218', 'SUMMARY:Board of Education Meeting', 'END:VEVENT',
+    'END:VCALENDAR'].join('\n');
+  const evs = icsToEvents(ics, { id: 's', name: 'Schools', school: true }, { from: '2026-12-17', to: '2027-02-15', timeZone: 'America/New_York' });
+  assert.strictEqual(evs.length, 1);
+  assert.strictEqual(evs[0].name, 'Winter Break (Dec 21 – Jan 1)');
+  assert.strictEqual(evs[0].segment, 'Schools');
+  assert.strictEqual(evs[0].draw, 3);
+});

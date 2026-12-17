@@ -2,6 +2,13 @@ name: Probe calendar feeds
 
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        description: probe script in scripts/
+        default: probe-feeds.js
+      list:
+        description: list file in scripts/
+        default: probe-domains.txt
 
 jobs:
   probe:
@@ -11,4 +18,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node scripts/probe-feeds.js scripts/probe-domains.txt
+      - run: node "scripts/${{ inputs.script }}" "scripts/${{ inputs.list }}"

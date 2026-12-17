@@ -1,5 +1,5 @@
 {
-  "_comment": "City, tourism and community calendars. type: ics | tribe | localist | civicplus | simpleview | evrss. cities: locations whose address has ', City, ST'. bigOnly: keep only markets, festivals, concerts and other larger events.",
+  "_comment": "City, tourism and community calendars. type: ics | tribe | localist | civicplus | simpleview | evrss. cities: locations whose address has ', City, ST'. bigOnly: keep only markets, festivals, concerts and other larger events. school: school-district calendar (breaks, early dismissals, games).",
   "feeds": [
     {
       "id": "ws-city",
@@ -292,6 +292,183 @@
         "Clinton, MD"
       ],
       "bigOnly": true
+    },
+    {
+      "id": "sch-wsfcs",
+      "name": "Winston-Salem/Forsyth Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20429/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Winston-Salem, NC"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-lincoln",
+      "name": "Lincoln County Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/23840/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Denver, NC"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-lexington",
+      "name": "Lexington City Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20268/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Lexington, NC"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-surry",
+      "name": "Surry County Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/18029/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Mount Airy, NC",
+        "Elkin, NC"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-stokes",
+      "name": "Stokes County Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/20284/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "King, NC"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-hcde",
+      "name": "Hamilton County Schools",
+      "type": "tribe",
+      "url": "https://www.hcde.org",
+      "cities": [
+        "Chattanooga, TN",
+        "Hixson, TN",
+        "Ooltewah, TN"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-cleveland",
+      "name": "Cleveland City Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/4141/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Cleveland, TN"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-fccps",
+      "name": "Falls Church City Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/3850/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Falls Church, VA"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-pwcs",
+      "name": "Prince William County Schools",
+      "type": "ics",
+      "url": "https://www.pwcs.edu/events/_data/current.ics",
+      "cities": [
+        "Woodbridge, VA"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-cville",
+      "name": "Charlottesville City Schools",
+      "type": "ics",
+      "url": "https://calendar.google.com/calendar/ical/charlottesvilleschools.org_up6ujbdnev3n74to4sp3smi2oo@group.calendar.google.com/public/basic.ics",
+      "cities": [
+        "Charlottesville, VA"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-cville-ath",
+      "name": "Charlottesville High athletics",
+      "type": "ics",
+      "url": "https://calendar.google.com/calendar/ical/c_f1f7ba2e31e0c40a84c029eefae102ebf00224776b9cb46f6e73f59c85931cda%40group.calendar.google.com/public/basic.ics",
+      "cities": [
+        "Charlottesville, VA"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-mcps-va",
+      "name": "Montgomery County (VA) Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/26960/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Blacksburg, VA",
+        "Christiansburg, VA"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-martinsville",
+      "name": "Martinsville City Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/14028/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Martinsville, VA"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-wythe",
+      "name": "Wythe County Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/32747/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Wytheville, VA"
+      ],
+      "school": true
+    },
+    {
+      "id": "sch-huntsville",
+      "name": "Huntsville City Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/18311/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Huntsville, AL"
+      ],
+      "school": true,
+      "timeZone": "America/Chicago"
+    },
+    {
+      "id": "sch-cullman",
+      "name": "Cullman County Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/6181/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "Cullman, AL"
+      ],
+      "school": true,
+      "timeZone": "America/Chicago"
+    },
+    {
+      "id": "sch-charles",
+      "name": "Charles County Public Schools",
+      "type": "ics",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/32511/cms/events/generate_ical?filter_ids&section_ids",
+      "cities": [
+        "La Plata, MD",
+        "Waldorf, MD"
+      ],
+      "school": true
     }
   ]
 }
