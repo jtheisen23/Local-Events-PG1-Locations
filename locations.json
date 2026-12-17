@@ -1,20 +1,400 @@
 {
+  "brand": "Jersey Mike's",
   "defaultRadiusMiles": 10,
   "lookaheadDays": 60,
   "locations": [
-    { "id": "dh-en", "brand": "Dog Haus", "name": "East Nashville", "address": "908 Main St, Nashville, TN 37206" },
-    { "id": "dh-fr", "brand": "Dog Haus", "name": "Franklin", "address": "755 Crescent Centre Dr, Franklin, TN 37067" },
-    { "id": "dh-hs", "brand": "Dog Haus", "name": "High Street", "address": "1576 N High St, Columbus, OH 43201" },
-    { "id": "fs-pl", "brand": "Fish Shop", "name": "Point Loma", "address": "1110 Rosecrans St, San Diego, CA 92106" },
-    { "id": "fs-pb", "brand": "Fish Shop", "name": "Pacific Beach", "address": "1775 Garnet Ave, San Diego, CA 92109" },
-    { "id": "fs-en", "brand": "Fish Shop", "name": "Encinitas", "address": "1010 S Coast Hwy 101, Encinitas, CA 92024" },
-    { "id": "fs-oc", "brand": "Fish Shop", "name": "Oceanside", "address": "236 S Coast Hwy, Oceanside, CA 92054" },
-    { "id": "mg-mn", "brand": "Mogu", "name": "Mineola", "address": "530 Jericho Tpke, Mineola, NY 11501" },
-    { "id": "mg-hp", "brand": "Mogu", "name": "Hauppauge", "address": "410 Motor Pkwy, Hauppauge, NY 11788" },
-    { "id": "mg-cm", "brand": "Mogu", "name": "Commack", "address": "6228 Jericho Tpke, Commack, NY 11725" },
-    { "id": "mg-wb", "brand": "Mogu", "name": "Woodbury", "address": "7930 Jericho Tpke, Woodbury, NY 11797" },
-    { "id": "mg-fd", "brand": "Mogu", "name": "Farmingdale", "address": "1006 Broadhollow Rd, Farmingdale, NY 11735" },
-    { "id": "mg-em", "brand": "Mogu", "name": "East Meadow", "address": "East Meadow, NY 11554", "note": "Street address not confirmed; using town center" },
-    { "id": "mg-hb", "brand": "Mogu", "name": "Holbrook", "address": "5801 Sunrise Hwy, Holbrook, NY 11741", "note": "Shops at Sun Vet; confirm street address" }
+    {
+      "id": "nc-winston-salem-5940-university-parkway",
+      "group": "North Carolina",
+      "name": "Winston-Salem \u00b7 University Parkway",
+      "address": "5940 University Parkway, Winston-Salem, NC 27105"
+    },
+    {
+      "id": "nc-charlotte-9211-12-north-tryon-st",
+      "group": "North Carolina",
+      "name": "Charlotte \u00b7 North Tryon St",
+      "address": "9211-12 North Tryon St., Charlotte, NC 28262",
+      "geocodeAddress": "9211 North Tryon St., Charlotte, NC 28262"
+    },
+    {
+      "id": "nc-winston-salem-2291-cloverdale-ave",
+      "group": "North Carolina",
+      "name": "Winston-Salem \u00b7 Cloverdale Ave",
+      "address": "2291 Cloverdale Ave, Winston-Salem, NC 27103"
+    },
+    {
+      "id": "nc-gastonia-3754-east-franklin-blvd",
+      "group": "North Carolina",
+      "name": "Gastonia \u00b7 East Franklin Blvd",
+      "address": "3754 East Franklin Blvd., Gastonia, NC 28056"
+    },
+    {
+      "id": "nc-concord-300-copperfield-blvd",
+      "group": "North Carolina",
+      "name": "Concord \u00b7 Copperfield Blvd",
+      "address": "300 Copperfield Blvd., Concord, NC 28025"
+    },
+    {
+      "id": "nc-denver-7260-highway-73",
+      "group": "North Carolina",
+      "name": "Denver \u00b7 Highway 73",
+      "address": "7260 Highway 73, Denver, NC 28037"
+    },
+    {
+      "id": "nc-concord-6028-bayfield-parkway",
+      "group": "North Carolina",
+      "name": "Concord \u00b7 Bayfield Parkway",
+      "address": "6028 Bayfield Parkway, Concord, NC 28027"
+    },
+    {
+      "id": "nc-winston-salem-1314-creekshire-way",
+      "group": "North Carolina",
+      "name": "Winston-Salem \u00b7 Creekshire Way",
+      "address": "1314 Creekshire Way, Winston-Salem, NC 27103"
+    },
+    {
+      "id": "nc-salisbury-914-e-innes-street",
+      "group": "North Carolina",
+      "name": "Salisbury \u00b7 E Innes Street",
+      "address": "914 E Innes Street, Salisbury, NC 28144"
+    },
+    {
+      "id": "nc-mount-airy-1025-rockford-st",
+      "group": "North Carolina",
+      "name": "Mount Airy \u00b7 Rockford St",
+      "address": "1025 Rockford St, Mount Airy, NC 27030"
+    },
+    {
+      "id": "nc-lexington-47-plaza-pkwy",
+      "group": "North Carolina",
+      "name": "Lexington \u00b7 Plaza Pkwy",
+      "address": "47 Plaza Pkwy, Lexington, NC 27292"
+    },
+    {
+      "id": "nc-albemarle-718-leonard-ave",
+      "group": "North Carolina",
+      "name": "Albemarle \u00b7 Leonard Ave",
+      "address": "718 Leonard Ave, Albemarle, NC 28001"
+    },
+    {
+      "id": "nc-thomasville-1033-randolph-street",
+      "group": "North Carolina",
+      "name": "Thomasville \u00b7 Randolph Street",
+      "address": "1033 Randolph Street, Thomasville, NC 27360"
+    },
+    {
+      "id": "nc-winston-salem-5547-robin-lark-circle",
+      "group": "North Carolina",
+      "name": "Winston-Salem \u00b7 Robin Lark Circle",
+      "address": "5547 Robin Lark Circle, Winston-Salem, NC 27106"
+    },
+    {
+      "id": "nc-forest-city-176-sparks-drive",
+      "group": "North Carolina",
+      "name": "Forest City \u00b7 Sparks Drive",
+      "address": "176 Sparks Drive, Forest City, NC 28043"
+    },
+    {
+      "id": "nc-elkin-544-cc-camp-road",
+      "group": "North Carolina",
+      "name": "Elkin \u00b7 CC Camp Road",
+      "address": "544 CC Camp Road, Elkin, NC 28621"
+    },
+    {
+      "id": "nc-winston-salem-5038-peters-creek-parkway",
+      "group": "North Carolina",
+      "name": "Winston-Salem \u00b7 Peters Creek Parkway",
+      "address": "5038 Peters Creek Parkway, Winston-Salem, NC 27127"
+    },
+    {
+      "id": "nc-king-705-s-main-street",
+      "group": "North Carolina",
+      "name": "King \u00b7 S Main Street",
+      "address": "705 S Main Street, King, NC 27021"
+    },
+    {
+      "id": "nc-asheboro-1503-e-dixie-drive",
+      "group": "North Carolina",
+      "name": "Asheboro \u00b7 E Dixie Drive",
+      "address": "1503 E. Dixie Drive, Asheboro, NC 27203"
+    },
+    {
+      "id": "nc-kannapolis-5004-dogwood-boulevard",
+      "group": "North Carolina",
+      "name": "Kannapolis \u00b7 Dogwood Boulevard",
+      "address": "5004 Dogwood Boulevard, Kannapolis, NC 28081"
+    },
+    {
+      "id": "tn-chattanooga-2260-gunbarrel-road",
+      "group": "Tennessee",
+      "name": "Chattanooga \u00b7 Gunbarrel Road",
+      "address": "2260 Gunbarrel Road, Chattanooga, TN 37421"
+    },
+    {
+      "id": "tn-hixson-5510-highway-153",
+      "group": "Tennessee",
+      "name": "Hixson \u00b7 Highway 153",
+      "address": "5510 Highway 153, Hixson, TN 37343"
+    },
+    {
+      "id": "tn-cleveland-2416-n-ocoee-st",
+      "group": "Tennessee",
+      "name": "Cleveland \u00b7 N Ocoee St",
+      "address": "2416 N Ocoee St., Cleveland, TN 37311"
+    },
+    {
+      "id": "tn-ooltewah-5975-elementary-way",
+      "group": "Tennessee",
+      "name": "Ooltewah \u00b7 Elementary Way",
+      "address": "5975 Elementary Way, Ooltewah, TN 37363"
+    },
+    {
+      "id": "tn-chattanooga-6501-ringgold-road",
+      "group": "Tennessee",
+      "name": "Chattanooga \u00b7 Ringgold Road",
+      "address": "6501 Ringgold Road, Chattanooga, TN 37412"
+    },
+    {
+      "id": "ga-fort-oglethorpe-1415-dietz-road",
+      "group": "Georgia",
+      "name": "Fort Oglethorpe \u00b7 Dietz Road",
+      "address": "1415 Dietz Road, Fort Oglethorpe, GA 30736"
+    },
+    {
+      "id": "va-alexandria-7732-d-richmond-hwy",
+      "group": "Virginia",
+      "name": "Alexandria \u00b7 Richmond Hwy",
+      "address": "7732 D Richmond Hwy, Alexandria, VA 22306",
+      "geocodeAddress": "7732 Richmond Hwy, Alexandria, VA 22306"
+    },
+    {
+      "id": "va-stafford-1495-stafford-market-pl",
+      "group": "Virginia",
+      "name": "Stafford \u00b7 Stafford Market Pl",
+      "address": "1495 Stafford Market Pl, Unit 119, Stafford, VA 22556",
+      "geocodeAddress": "1495 Stafford Market Pl, Stafford, VA 22556"
+    },
+    {
+      "id": "va-alexandria-5800-5890-kingstowne-blvd",
+      "group": "Virginia",
+      "name": "Alexandria \u00b7 Kingstowne Blvd",
+      "address": "5800-5890 Kingstowne Blvd, Store F150, Alexandria, VA",
+      "geocodeAddress": "5800 Kingstowne Blvd, Alexandria, VA"
+    },
+    {
+      "id": "va-charlottesville-265-merchant-walk",
+      "group": "Virginia",
+      "name": "Charlottesville \u00b7 Merchant Walk",
+      "address": "265 Merchant Walk, Charlottesville, VA 22902"
+    },
+    {
+      "id": "va-charlottesville-2040-abbey-rd",
+      "group": "Virginia",
+      "name": "Charlottesville \u00b7 Abbey Rd",
+      "address": "2040 Abbey Rd, Charlottesville, VA 22911"
+    },
+    {
+      "id": "va-alexandria-3219-duke-st",
+      "group": "Virginia",
+      "name": "Alexandria \u00b7 Duke St",
+      "address": "3219 Duke St, Alexandria, VA"
+    },
+    {
+      "id": "va-vienna-2672-avenir-place",
+      "group": "Virginia",
+      "name": "Vienna \u00b7 Avenir Place",
+      "address": "2672 Avenir Place, Suite C, Vienna, VA",
+      "geocodeAddress": "2672 Avenir Place, Vienna, VA"
+    },
+    {
+      "id": "va-woodbridge-2954-prince-william-pkwy",
+      "group": "Virginia",
+      "name": "Woodbridge \u00b7 Prince William Pkwy",
+      "address": "2954 Prince William Pkwy, Woodbridge, VA"
+    },
+    {
+      "id": "va-king-george-16392-consumer-row",
+      "group": "Virginia",
+      "name": "King George \u00b7 Consumer Row",
+      "address": "16392 Consumer Row, King George, VA 22485"
+    },
+    {
+      "id": "va-harrisonburg-563-university-blvd",
+      "group": "Virginia",
+      "name": "Harrisonburg \u00b7 University Blvd",
+      "address": "563 University Blvd, Harrisonburg, VA 22801"
+    },
+    {
+      "id": "va-blacksburg-1450-s-main-street",
+      "group": "Virginia",
+      "name": "Blacksburg \u00b7 S Main Street",
+      "address": "1450 S Main Street, Blacksburg, VA 24060"
+    },
+    {
+      "id": "va-springfield-5250-g-port-royal-rd",
+      "group": "Virginia",
+      "name": "Springfield \u00b7 Port Royal Rd",
+      "address": "5250-G Port Royal Rd, Springfield, VA",
+      "geocodeAddress": "5250 Port Royal Rd, Springfield, VA"
+    },
+    {
+      "id": "va-danville-165-holt-garrison-parkway",
+      "group": "Virginia",
+      "name": "Danville \u00b7 Holt Garrison Parkway",
+      "address": "165 Holt Garrison Parkway, Danville, VA 24540"
+    },
+    {
+      "id": "va-falls-church-1120-1150-w-broad-st",
+      "group": "Virginia",
+      "name": "Falls Church \u00b7 W Broad St",
+      "address": "1120-1150 W Broad St, Falls Church, VA",
+      "geocodeAddress": "1120 W Broad St, Falls Church, VA"
+    },
+    {
+      "id": "va-waynesboro-831-lew-dewitt-blvd",
+      "group": "Virginia",
+      "name": "Waynesboro \u00b7 Lew Dewitt Blvd",
+      "address": "831 Lew Dewitt Blvd., Waynesboro, VA 22980"
+    },
+    {
+      "id": "va-christiansburg-2745-market-street",
+      "group": "Virginia",
+      "name": "Christiansburg \u00b7 Market Street",
+      "address": "2745 Market Street, Christiansburg, VA 24073"
+    },
+    {
+      "id": "va-staunton-102-crossing-way",
+      "group": "Virginia",
+      "name": "Staunton \u00b7 Crossing Way",
+      "address": "102 Crossing Way, Staunton, VA 24401"
+    },
+    {
+      "id": "va-salem-1228-west-main-street",
+      "group": "Virginia",
+      "name": "Salem \u00b7 West Main Street",
+      "address": "1228 West Main Street, Salem, VA 24153"
+    },
+    {
+      "id": "va-martinsville-101-commonwealth-blvd-w",
+      "group": "Virginia",
+      "name": "Martinsville \u00b7 Commonwealth Blvd W",
+      "address": "101 Commonwealth Blvd W, Martinsville, VA 24112"
+    },
+    {
+      "id": "va-lexington-1225-a-n-lee-highway",
+      "group": "Virginia",
+      "name": "Lexington \u00b7 N Lee Highway",
+      "address": "1225-A N Lee Highway, Lexington, VA 24450",
+      "geocodeAddress": "1225 N Lee Highway, Lexington, VA 24450"
+    },
+    {
+      "id": "va-annandale-7042-little-river-turnpike",
+      "group": "Virginia",
+      "name": "Annandale \u00b7 Little River Turnpike",
+      "address": "7042 Little River Turnpike, Suite H, Annandale, VA 22003",
+      "geocodeAddress": "7042 Little River Turnpike, Annandale, VA 22003"
+    },
+    {
+      "id": "va-farmville-911-s-main-street",
+      "group": "Virginia",
+      "name": "Farmville \u00b7 S Main Street",
+      "address": "911 S Main Street, Farmville, VA 23901"
+    },
+    {
+      "id": "va-wytheville-246-commonwealth-drive",
+      "group": "Virginia",
+      "name": "Wytheville \u00b7 Commonwealth Drive",
+      "address": "246 Commonwealth Drive, Wytheville, VA 24382"
+    },
+    {
+      "id": "va-south-boston-3601-old-halifax-road",
+      "group": "Virginia",
+      "name": "South Boston \u00b7 Old Halifax Road",
+      "address": "3601 Old Halifax Road, South Boston, VA 24592"
+    },
+    {
+      "id": "va-bluefield-4035-college-avenue",
+      "group": "Virginia",
+      "name": "Bluefield \u00b7 College Avenue",
+      "address": "4035 College Avenue, Bluefield, VA 24605"
+    },
+    {
+      "id": "al-cullman-1850-cherokee-ave-sw",
+      "group": "Alabama",
+      "name": "Cullman \u00b7 Cherokee Ave SW",
+      "address": "1850 Cherokee Ave. SW, Cullman, AL 35055"
+    },
+    {
+      "id": "al-gadsden-404-e-meighan-blvd",
+      "group": "Alabama",
+      "name": "Gadsden \u00b7 E Meighan Blvd",
+      "address": "404 E Meighan Blvd., Gadsden, AL 35903"
+    },
+    {
+      "id": "al-scottsboro-24540-john-t-reid-parkway",
+      "group": "Alabama",
+      "name": "Scottsboro \u00b7 John T Reid Parkway",
+      "address": "24540 John T. Reid Parkway, Scottsboro, AL 35768"
+    },
+    {
+      "id": "al-albertville-128-al-75",
+      "group": "Alabama",
+      "name": "Albertville \u00b7 AL-75",
+      "address": "128 AL-75, Albertville, AL 35950"
+    },
+    {
+      "id": "al-huntsville-9070-memorial-parkway-sw",
+      "group": "Alabama",
+      "name": "Huntsville \u00b7 Memorial Parkway SW",
+      "address": "9070 Memorial Parkway SW, Huntsville, AL 35802"
+    },
+    {
+      "id": "al-huntsville-4845-moores-mill-road",
+      "group": "Alabama",
+      "name": "Huntsville \u00b7 Moores Mill Road",
+      "address": "4845 Moores Mill Road, Huntsville, AL 35811"
+    },
+    {
+      "id": "md-la-plata-105-drury-drive",
+      "group": "Maryland",
+      "name": "La Plata \u00b7 Drury Drive",
+      "address": "105 Drury Drive, La Plata, MD 20646"
+    },
+    {
+      "id": "md-dunkirk-10107-ward-road",
+      "group": "Maryland",
+      "name": "Dunkirk \u00b7 Ward Road",
+      "address": "10107 Ward Road, Dunkirk, MD 20754"
+    },
+    {
+      "id": "md-waldorf-3728-crain-highway",
+      "group": "Maryland",
+      "name": "Waldorf \u00b7 Crain Highway",
+      "address": "3728 Crain Highway, Waldorf, MD 20603"
+    },
+    {
+      "id": "md-clinton-8797-branch-avenue",
+      "group": "Maryland",
+      "name": "Clinton \u00b7 Branch Avenue",
+      "address": "8797 Branch Avenue, Clinton, MD 20735"
+    },
+    {
+      "id": "md-edgewater-11-lee-airpark-dr",
+      "group": "Maryland",
+      "name": "Edgewater \u00b7 Lee Airpark Dr",
+      "address": "11 Lee Airpark Dr, Edgewater, MD 21037"
+    },
+    {
+      "id": "md-prince-frederick-443-n-solomons-island-rd",
+      "group": "Maryland",
+      "name": "Prince Frederick \u00b7 N Solomons Island Rd",
+      "address": "443 N Solomons Island Rd, Prince Frederick, MD 20678"
+    },
+    {
+      "id": "md-lexington-park-21841-three-notch-road",
+      "group": "Maryland",
+      "name": "Lexington Park \u00b7 Three Notch Road",
+      "address": "21841 Three Notch Road, Lexington Park, MD 20653"
+    }
   ]
 }

@@ -1,6 +1,6 @@
 # Local Events Near Our Restaurants
 
-A dashboard of concerts, sports, theater and other ticketed events near each Dog Haus, Fish Shop and Mogu location, so marketing can plan around big crowds.
+A dashboard of concerts, sports, theater and other ticketed events near each Jersey Mike's location, so marketing can plan around big crowds.
 
 - **Dashboard:** `index.html` reads `data/events.json`. Pick a location, filter by date window and category, click a day on the chart, export a CSV.
 - **Any address:** type an address in the search box. `api/events.js` (a Vercel function) geocodes it and pulls live events within 10 miles.
@@ -16,7 +16,7 @@ A dashboard of concerts, sports, theater and other ticketed events near each Dog
 
 ## Editing locations
 
-Edit `locations.json`. Each location takes an `address`, and optionally `radiusMiles`, or `lat`/`lng` to skip geocoding. The "Crowd draw" score (1–5) is a rough ranking from event category, venue type, distance and ticket price.
+Edit `locations.json`. Each location takes an `address` and a `group` (state), and optionally `geocodeAddress` (a cleaner address for map lookup), `radiusMiles`, or `lat`/`lng` to skip geocoding. The "Crowd draw" score (1–5) is a rough ranking from event category, venue type, distance and ticket price.
 
 ## Tests
 

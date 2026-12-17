@@ -33,13 +33,14 @@
   button, select { font: inherit; color: var(--text-primary); background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; cursor: pointer; }
   button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
   button:hover { border-color: var(--text-tertiary); }
-  .layout { display: grid; grid-template-columns: 260px 1fr; min-height: calc(100vh - 70px); }
+  .layout { display: grid; grid-template-columns: 300px 1fr; min-height: calc(100vh - 70px); }
   nav { background: var(--surface-1); border-right: 1px solid var(--border); padding: 12px 8px; overflow-y: auto; }
   nav h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-tertiary); margin: 14px 10px 6px; }
   nav .loc { display: flex; justify-content: space-between; align-items: center; width: 100%; text-align: left; border: 0; border-radius: 6px; padding: 7px 10px; background: transparent; }
   nav .loc:hover { background: var(--surface-2); }
   nav .loc.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
-  nav .loc .n { font-size: 12px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+  nav .loc { gap: 8px; }
+  nav .loc .n { white-space: nowrap; flex: none; font-size: 12px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
   main { padding: 20px 24px 48px; min-width: 0; }
   .title-row h2 { margin: 0; font-size: 22px; }
   .title-row .sub { color: var(--text-secondary); margin-top: 2px; }
@@ -53,7 +54,7 @@
   .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px; }
   .tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
   .tile .k { font-size: 12px; color: var(--text-secondary); }
-  .tile .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .tile .v { font-size: 24px; line-height: 1.2; font-weight: 650; font-variant-numeric: tabular-nums; margin-top: 2px; }
   .tile .d { font-size: 12px; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
   .card h4 { margin: 0 0 10px; font-size: 14px; display: flex; justify-content: space-between; align-items: baseline; }
@@ -174,7 +175,7 @@
     const brands = [...new Set(state.data.locations.map((l) => l.brand))];
     for (const b of brands) {
       nav.append(el('h3', { text: b }));
-      for (const l of state.data.locations.filter((x) => x.brand === b)) {
+      for (const l of state.data.locations.filter((x) => x.brand === b).sort((x, y) => x.name.localeCompare(y.name))) {
         const n = upcoming(l.events, 7).length;
         nav.append(el('button', { class: 'loc' + (state.view === 'loc' && state.loc?.id === l.id ? ' active' : ''), title: l.address, onclick: () => go({ view: 'loc', loc: l }) },
           el('span', { text: l.name }), el('span', { class: 'n', text: n + ' this wk' })));
@@ -238,9 +239,9 @@
   function tile(k, v, d) { return el('div', { class: 'tile' }, el('div', { class: 'k', text: k }), el('div', { class: 'v', text: String(v) }), el('div', { class: 'd', text: d || '' })); }
 
   function renderLocation(main, l) {
-    const sub = [l.address, `within ${l.radiusMiles} miles`].join(' · ');
+    const sub = [l.brand, l.address, `within ${l.radiusMiles} miles`].filter(Boolean).join(' · ');
     main.append(el('div', { class: 'title-row' },
-      el('h2', { text: l.brand ? `${l.brand} · ${l.name}` : l.name }),
+      el('h2', { text: l.name }),
       el('div', { class: 'sub', text: sub }),
       l.note ? el('div', { class: 'sub', text: 'Note: ' + l.note, style: 'color:var(--warn)' }) : null));
     if (l.error) main.append(el('div', { class: 'notice', text: 'Last refresh failed for this location, so this is the previous list. (' + l.error + ')' }));
@@ -346,7 +347,7 @@
     const head = ['Date', 'Time', 'Event', 'Category', 'Genre', 'Venue', 'Venue address', 'Miles away', 'Crowd draw (1-5)', 'Min price', 'Max price', 'Link'];
     const lines = [head.join(',')].concat(rows.map((e) => [e.date, e.time, e.name, e.segment, e.genre, e.venue, e.venueAddress, e.distanceMiles, e.draw, e.priceMin, e.priceMax, e.url].map(esc).join(',')));
     const blob = new Blob([lines.join('\n')], { type: 'text/csv' });
-    const a = el('a', { href: URL.createObjectURL(blob), download: `events-${(l.brand ? l.brand + '-' : '') + l.name}`.replace(/[^\w-]+/g, '-').toLowerCase() + '.csv' });
+    const a = el('a', { href: URL.createObjectURL(blob), download: `events-${l.name}`.replace(/[^\w-]+/g, '-').toLowerCase() + '.csv' });
     document.body.append(a); a.click(); a.remove();
   }
 
@@ -377,6 +378,8 @@
     .then((r) => { if (!r.ok) throw new Error('No event data yet'); return r.json(); })
     .then((data) => {
       state.data = data;
+      for (const l of data.locations) l.brand = l.group || l.brand || '';
+      if (data.brand) { const t = `Local Events Near ${data.brand} Locations`; document.title = t; $('header h1').textContent = t; }
       const when = new Date(data.generatedAt);
       $('#updated').textContent = `Updated ${when.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })} · Source: ${data.source} · refreshes daily`;
       const want = new URLSearchParams(location.search).get('loc');

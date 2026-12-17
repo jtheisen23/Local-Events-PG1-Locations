@@ -28,18 +28,19 @@ async function main() {
     const radius = loc.radiusMiles || cfg.defaultRadiusMiles || 10;
     const row = { ...loc, radiusMiles: radius };
     try {
-      let geo = loc.lat && loc.lng ? { lat: loc.lat, lng: loc.lng, source: 'config' } : cache[loc.address];
+      let geo = loc.lat && loc.lng ? { lat: loc.lat, lng: loc.lng, source: 'config' } : cache[loc.geocodeAddress || loc.address];
       if (!geo) {
-        geo = await geocode(loc.address);
-        if (!geo) throw new Error(`Could not find coordinates for "${loc.address}"`);
-        cache[loc.address] = geo;
+        const q = loc.geocodeAddress || loc.address;
+        geo = await geocode(q);
+        if (!geo) throw new Error(`Could not find coordinates for "${q}"`);
+        cache[q] = geo;
       }
       Object.assign(row, { lat: geo.lat, lng: geo.lng, matchedAddress: geo.matched || null });
       row.events = await fetchEvents({ apiKey, lat: geo.lat, lng: geo.lng, radiusMiles: radius, days: cfg.lookaheadDays || 60 });
-      console.log(`${loc.brand} ${loc.name}: ${row.events.length} events`);
+      console.log(`${loc.name}: ${row.events.length} events`);
     } catch (err) {
       failures++;
-      console.error(`${loc.brand} ${loc.name}: ${err.message}`);
+      console.error(`${loc.name}: ${err.message}`);
       // Keep yesterday's events rather than showing an empty location.
       const old = prev.locations.find((p) => p.id === loc.id);
       row.events = old?.events || [];
@@ -53,7 +54,7 @@ async function main() {
   fs.writeFileSync(GEOCACHE, JSON.stringify(cache, null, 2) + '\n');
   fs.writeFileSync(
     OUT,
-    JSON.stringify({ generatedAt: new Date().toISOString(), source: 'Ticketmaster Discovery API', lookaheadDays: cfg.lookaheadDays || 60, locations: results }, null, 1) + '\n'
+    JSON.stringify({ brand: cfg.brand || null, generatedAt: new Date().toISOString(), source: 'Ticketmaster Discovery API', lookaheadDays: cfg.lookaheadDays || 60, locations: results }, null, 1) + '\n'
   );
   console.log(`Wrote ${OUT}`);
   if (failures === cfg.locations.length) process.exit(1);
