@@ -1,6 +1,7 @@
 {
  "brand": "Jersey Mike's",
- "generatedAt": "2026-12-17T22:57:01.619Z",
+ "ticketmaster": false,
+ "generatedAt": "2026-12-17T22:58:41.278Z",
  "source": "Ticketmaster, City of Winston-Salem, Downtown Salisbury, City of Salisbury, Rowan County, Gaston County, Gaston County Library, Lincoln County, Stanly County, City of Mount Airy, Randolph County, Visit Chattanooga, Chattanooga Public Library, City of Alexandria, Visit Fairfax, City of Falls Church, City of Fredericksburg, City of Charlottesville, Town of Christiansburg, Montgomery County VA, City of Danville, City of Salem, Visit Roanoke, Visit Martinsville, Visit Farmville, City of Huntsville, Visit Huntsville, City of Cullman, Calvert County, Prince George's Parks, Winston-Salem/Forsyth Schools, Lincoln County Schools, Lexington City Schools, Surry County Schools, Stokes County Schools, Hamilton County Schools, Cleveland City Schools, Falls Church City Schools, Prince William County Schools, Charlottesville City Schools, Charlottesville High athletics, Montgomery County (VA) Schools, Martinsville City Schools, Wythe County Schools, Huntsville City Schools, Cullman County Schools, Charles County Public Schools",
  "lookaheadDays": 60,
  "feeds": [
@@ -43,8 +44,8 @@
   {
    "id": "lincoln-county",
    "name": "Lincoln County",
-   "ok": false,
-   "error": "Lincoln County: HTTP 403"
+   "ok": true,
+   "events": 0
   },
   {
    "id": "stanly-county",
@@ -73,8 +74,8 @@
   {
    "id": "chatt-library",
    "name": "Chattanooga Public Library",
-   "ok": false,
-   "error": "Chattanooga Public Library: HTTP 403"
+   "ok": true,
+   "events": 12
   },
   {
    "id": "alexandria-city",
@@ -182,7 +183,7 @@
    "id": "sch-wsfcs",
    "name": "Winston-Salem/Forsyth Schools",
    "ok": true,
-   "events": 27
+   "events": 13
   },
   {
    "id": "sch-lincoln",
@@ -212,13 +213,13 @@
    "id": "sch-hcde",
    "name": "Hamilton County Schools",
    "ok": true,
-   "events": 17
+   "events": 7
   },
   {
    "id": "sch-cleveland",
    "name": "Cleveland City Schools",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "id": "sch-fccps",
@@ -230,13 +231,13 @@
    "id": "sch-pwcs",
    "name": "Prince William County Schools",
    "ok": true,
-   "events": 17
+   "events": 12
   },
   {
    "id": "sch-cville",
    "name": "Charlottesville City Schools",
    "ok": true,
-   "events": 16
+   "events": 7
   },
   {
    "id": "sch-cville-ath",
@@ -248,7 +249,7 @@
    "id": "sch-mcps-va",
    "name": "Montgomery County (VA) Schools",
    "ok": true,
-   "events": 18
+   "events": 8
   },
   {
    "id": "sch-martinsville",
@@ -278,7 +279,7 @@
    "id": "sch-charles",
    "name": "Charles County Public Schools",
    "ok": true,
-   "events": 58
+   "events": 53
   }
  ],
  "locations": [
@@ -347,7 +348,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:40d36d21-9e53-473f-ba53-fa271d03ecf8:2026-12-18",
+     "id": "sch-wsfcs:d1e123e4-366e-4a83-8be0-7cc8052f1462:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -366,7 +367,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a185cc73-8d05-4c1a-8238-dbd7c5300b99:2026-12-21",
+     "id": "sch-wsfcs:9977d087-6cb4-4695-8e95-36fa1da009f9:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -385,8 +386,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:dfc99e18-0f6b-4c0c-9b1c-8ad17319a7d8:2026-12-21",
-     "name": "Winter Break for Students",
+     "id": "sch-wsfcs:37529ff3-4f92-47f2-8a59-f7337bc953c1:2026-12-21",
+     "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
      "time": "08:00:00",
@@ -404,7 +405,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:59a17da4-1ee5-47c7-a5f9-4c99de68399f:2026-12-22",
+     "id": "sch-wsfcs:9d0967fb-8934-4932-8e6b-04945aef49f8:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -423,26 +424,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c1b07a1d-3f20-4593-a93f-683c1d292b97:2026-12-22",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-22",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:68a6c365-4091-43e0-a2a5-8a24a0b125e2:2026-12-23",
+     "id": "sch-wsfcs:3f75a926-d7d0-4977-bd60-ebd35aca41a5:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -461,27 +443,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:548357d7-d709-4422-8ef0-2108117c0e7e:2026-12-23",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-23",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:abf61838-1f3a-4869-a812-e968e0567da2:2026-12-24",
-     "name": "Christmas (H)oliday Observed",
+     "id": "sch-wsfcs:08ee50e3-b034-43b7-af7d-9a84ec7db6e9:2026-12-24",
+     "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
      "time": "08:00:00",
@@ -499,103 +462,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e50a7ee6-badf-41d8-a7b5-51250a7d8282:2026-12-24",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-24",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8e482d13-0d26-4331-b3b4-f465a35b1c49:2026-12-25",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:18c5c872-4c31-4daf-b39c-76f0acff6dd8:2026-12-25",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:9082ce1a-366a-4c2b-94aa-b889c21dce84:2026-12-28",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:40b9c8fb-8cfc-41c6-a838-383b299d2003:2026-12-28",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8afebb90-eccd-4798-b1dc-efe7c10d1645:2026-12-29",
-     "name": "(L)eave Day for Staff (All Schools)",
+     "id": "sch-wsfcs:3c6dc542-c72f-4666-889e-8eae14757d16:2026-12-29",
+     "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
      "time": "08:00:00",
@@ -613,102 +481,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:32fabf27-7c64-4517-be65-59431e7a2ebf:2026-12-29",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-29",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:b4a1c9e0-6e11-497e-97aa-60f31de049b6:2026-12-30",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:a19a941f-becb-492f-a4ae-4fd12acc5651:2026-12-30",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:02d1e45d-4663-4709-972f-64dee7658286:2026-12-31",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:06d0b703-9326-42d6-a8dc-3cc33dde8e3c:2026-12-31",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:2764e540-73a2-4ae7-bbe7-e252ba1d5c63:2027-01-01",
+     "id": "sch-wsfcs:46f19958-0206-4b60-96eb-73f51f23bbe1:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -727,26 +500,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ff26537d-90ca-4d2a-becf-5dc899da0394:2027-01-01",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-01",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:e0feb937-8ceb-4bbf-9c47-87b0022cbeb1:2027-01-04",
+     "id": "sch-wsfcs:21af6a82-3380-4141-b275-078bc52d19ee:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -765,26 +519,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c6e4b9f0-2fbb-44b7-8e15-dbcb645c30f7:2027-01-04",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-04",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:6d322eb2-5f88-4e1d-afe8-50e453daa2eb:2027-01-07",
+     "id": "sch-wsfcs:a51b54ae-ed22-48d2-8226-19a1dc81281c:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -803,7 +538,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:6b4b0b40-96c8-4c84-a477-12318a9a39e1:2027-01-18",
+     "id": "sch-wsfcs:05739ae7-88a3-463f-a376-ba9b45c0ff2c:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -822,7 +557,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9094ac7f-bfef-4837-8518-36e4fba6e00a:2027-02-10",
+     "id": "sch-wsfcs:accef9bf-a603-49e6-aa70-61bd0eead2cc:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -841,7 +576,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e569f65c-3297-42f8-a8c1-a068b902ae55:2027-02-15",
+     "id": "sch-wsfcs:d2dcd478-a5bc-494f-a191-6f0fe3fd11c1:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -1046,7 +781,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:40d36d21-9e53-473f-ba53-fa271d03ecf8:2026-12-18",
+     "id": "sch-wsfcs:d1e123e4-366e-4a83-8be0-7cc8052f1462:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -1065,7 +800,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a185cc73-8d05-4c1a-8238-dbd7c5300b99:2026-12-21",
+     "id": "sch-wsfcs:9977d087-6cb4-4695-8e95-36fa1da009f9:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -1084,8 +819,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:dfc99e18-0f6b-4c0c-9b1c-8ad17319a7d8:2026-12-21",
-     "name": "Winter Break for Students",
+     "id": "sch-wsfcs:37529ff3-4f92-47f2-8a59-f7337bc953c1:2026-12-21",
+     "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
      "time": "08:00:00",
@@ -1103,7 +838,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:59a17da4-1ee5-47c7-a5f9-4c99de68399f:2026-12-22",
+     "id": "sch-wsfcs:9d0967fb-8934-4932-8e6b-04945aef49f8:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -1122,26 +857,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c1b07a1d-3f20-4593-a93f-683c1d292b97:2026-12-22",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-22",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:68a6c365-4091-43e0-a2a5-8a24a0b125e2:2026-12-23",
+     "id": "sch-wsfcs:3f75a926-d7d0-4977-bd60-ebd35aca41a5:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -1160,27 +876,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:548357d7-d709-4422-8ef0-2108117c0e7e:2026-12-23",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-23",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:abf61838-1f3a-4869-a812-e968e0567da2:2026-12-24",
-     "name": "Christmas (H)oliday Observed",
+     "id": "sch-wsfcs:08ee50e3-b034-43b7-af7d-9a84ec7db6e9:2026-12-24",
+     "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
      "time": "08:00:00",
@@ -1198,103 +895,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e50a7ee6-badf-41d8-a7b5-51250a7d8282:2026-12-24",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-24",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8e482d13-0d26-4331-b3b4-f465a35b1c49:2026-12-25",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:18c5c872-4c31-4daf-b39c-76f0acff6dd8:2026-12-25",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:9082ce1a-366a-4c2b-94aa-b889c21dce84:2026-12-28",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:40b9c8fb-8cfc-41c6-a838-383b299d2003:2026-12-28",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8afebb90-eccd-4798-b1dc-efe7c10d1645:2026-12-29",
-     "name": "(L)eave Day for Staff (All Schools)",
+     "id": "sch-wsfcs:3c6dc542-c72f-4666-889e-8eae14757d16:2026-12-29",
+     "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
      "time": "08:00:00",
@@ -1312,102 +914,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:32fabf27-7c64-4517-be65-59431e7a2ebf:2026-12-29",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-29",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:b4a1c9e0-6e11-497e-97aa-60f31de049b6:2026-12-30",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:a19a941f-becb-492f-a4ae-4fd12acc5651:2026-12-30",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:02d1e45d-4663-4709-972f-64dee7658286:2026-12-31",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:06d0b703-9326-42d6-a8dc-3cc33dde8e3c:2026-12-31",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:2764e540-73a2-4ae7-bbe7-e252ba1d5c63:2027-01-01",
+     "id": "sch-wsfcs:46f19958-0206-4b60-96eb-73f51f23bbe1:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -1426,26 +933,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ff26537d-90ca-4d2a-becf-5dc899da0394:2027-01-01",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-01",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:e0feb937-8ceb-4bbf-9c47-87b0022cbeb1:2027-01-04",
+     "id": "sch-wsfcs:21af6a82-3380-4141-b275-078bc52d19ee:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -1464,26 +952,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c6e4b9f0-2fbb-44b7-8e15-dbcb645c30f7:2027-01-04",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-04",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:6d322eb2-5f88-4e1d-afe8-50e453daa2eb:2027-01-07",
+     "id": "sch-wsfcs:a51b54ae-ed22-48d2-8226-19a1dc81281c:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -1502,7 +971,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:6b4b0b40-96c8-4c84-a477-12318a9a39e1:2027-01-18",
+     "id": "sch-wsfcs:05739ae7-88a3-463f-a376-ba9b45c0ff2c:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -1521,7 +990,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9094ac7f-bfef-4837-8518-36e4fba6e00a:2027-02-10",
+     "id": "sch-wsfcs:accef9bf-a603-49e6-aa70-61bd0eead2cc:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -1540,7 +1009,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e569f65c-3297-42f8-a8c1-a068b902ae55:2027-02-15",
+     "id": "sch-wsfcs:d2dcd478-a5bc-494f-a191-6f0fe3fd11c1:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -2733,6 +2202,7 @@
    "address": "7260 Highway 73, Denver, NC 28037",
    "radiusMiles": 10,
    "sources": [
+    "Lincoln County",
     "Lincoln County Schools"
    ],
    "lat": 35.448633188788,
@@ -2790,7 +2260,7 @@
    ],
    "events": [
     {
-     "id": "sch-lincoln:bea35de9-8fe9-4aa6-a269-cd7415e0aedd:2026-12-21",
+     "id": "sch-lincoln:4f3c940c-9745-4438-9ed9-6e9f85cebf57:2026-12-21",
      "name": "Optional Workdays (Dec 21 – Dec 22)",
      "url": null,
      "date": "2026-12-21",
@@ -2809,7 +2279,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:84a958f0-4126-417b-9eca-f3d3f3ecb3b5:2026-12-23",
+     "id": "sch-lincoln:2451b15d-13e7-4675-a753-1c13c851a97a:2026-12-23",
      "name": "Mandatory Vacation",
      "url": null,
      "date": "2026-12-23",
@@ -2828,7 +2298,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:5609d6ec-285e-4ff6-a1b5-6eaac45084ba:2026-12-24",
+     "id": "sch-lincoln:263659c6-cb6e-49d5-9f12-6ab2ca935686:2026-12-24",
      "name": "Winter Break (Dec 24 – Dec 28)",
      "url": null,
      "date": "2026-12-24",
@@ -2847,7 +2317,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:e7263fad-b7ca-4f77-9e59-b8f99a351a4b:2027-01-01",
+     "id": "sch-lincoln:212e9092-bcf2-4c87-a532-7d0c189d7e94:2027-01-01",
      "name": "New Year's  Holiday",
      "url": null,
      "date": "2027-01-01",
@@ -2866,7 +2336,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:fd4a6603-dbd0-4e3d-a9b8-03d605ca3eb5:2027-01-04",
+     "id": "sch-lincoln:9e562e88-f91c-4f0e-9f3e-5f70180c7845:2027-01-04",
      "name": "Optional Workday",
      "url": null,
      "date": "2027-01-04",
@@ -2885,7 +2355,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:4863583c-958b-4ea1-aa06-a455f9eb6433:2027-01-05",
+     "id": "sch-lincoln:fee39c05-07c5-4927-bd47-2301c3a146b3:2027-01-05",
      "name": "Mandatory Workday",
      "url": null,
      "date": "2027-01-05",
@@ -2904,7 +2374,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:b6b4d6d9-e292-4425-9670-e09fddc8d1b2:2027-01-06",
+     "id": "sch-lincoln:a8e51824-0e03-49b9-b5fa-e9401f017ce4:2027-01-06",
      "name": "First Day of Second Semester",
      "url": null,
      "date": "2027-01-06",
@@ -2923,7 +2393,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:8a32bfee-9a73-42d9-b83e-9313443a24a6:2027-01-18",
+     "id": "sch-lincoln:5cb44ad2-ef74-4bfb-add6-84573eb90a98:2027-01-18",
      "name": "Martin Luther King Jr. Day Holiday",
      "url": null,
      "date": "2027-01-18",
@@ -2942,7 +2412,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:12abd611-b862-4a77-8b53-5b820fa57df6:2027-01-29",
+     "id": "sch-lincoln:bd7b0134-5939-46a6-9c4b-c7ad1c7c031a:2027-01-29",
      "name": "District Spelling Bee",
      "url": null,
      "date": "2027-01-29",
@@ -2961,7 +2431,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:1f150e76-2a67-480b-bb05-fd3ff229ff9f:2027-02-08",
+     "id": "sch-lincoln:26534231-795f-4e6a-af25-10dc8298f8ab:2027-02-08",
      "name": "Progress Reports Sent Home",
      "url": null,
      "date": "2027-02-08",
@@ -2980,7 +2450,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:417dddcb-2144-450f-a54f-756bcb86a874:2027-02-15",
+     "id": "sch-lincoln:5ef604ef-be8d-45c0-8bdd-3d3485fc051e:2027-02-15",
      "name": "Workdays",
      "url": null,
      "date": "2027-02-15",
@@ -3178,7 +2648,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:40d36d21-9e53-473f-ba53-fa271d03ecf8:2026-12-18",
+     "id": "sch-wsfcs:d1e123e4-366e-4a83-8be0-7cc8052f1462:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -3197,7 +2667,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a185cc73-8d05-4c1a-8238-dbd7c5300b99:2026-12-21",
+     "id": "sch-wsfcs:9977d087-6cb4-4695-8e95-36fa1da009f9:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -3216,8 +2686,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:dfc99e18-0f6b-4c0c-9b1c-8ad17319a7d8:2026-12-21",
-     "name": "Winter Break for Students",
+     "id": "sch-wsfcs:37529ff3-4f92-47f2-8a59-f7337bc953c1:2026-12-21",
+     "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
      "time": "08:00:00",
@@ -3235,7 +2705,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:59a17da4-1ee5-47c7-a5f9-4c99de68399f:2026-12-22",
+     "id": "sch-wsfcs:9d0967fb-8934-4932-8e6b-04945aef49f8:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -3254,26 +2724,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c1b07a1d-3f20-4593-a93f-683c1d292b97:2026-12-22",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-22",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:68a6c365-4091-43e0-a2a5-8a24a0b125e2:2026-12-23",
+     "id": "sch-wsfcs:3f75a926-d7d0-4977-bd60-ebd35aca41a5:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -3292,27 +2743,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:548357d7-d709-4422-8ef0-2108117c0e7e:2026-12-23",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-23",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:abf61838-1f3a-4869-a812-e968e0567da2:2026-12-24",
-     "name": "Christmas (H)oliday Observed",
+     "id": "sch-wsfcs:08ee50e3-b034-43b7-af7d-9a84ec7db6e9:2026-12-24",
+     "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
      "time": "08:00:00",
@@ -3330,103 +2762,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e50a7ee6-badf-41d8-a7b5-51250a7d8282:2026-12-24",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-24",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8e482d13-0d26-4331-b3b4-f465a35b1c49:2026-12-25",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:18c5c872-4c31-4daf-b39c-76f0acff6dd8:2026-12-25",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:9082ce1a-366a-4c2b-94aa-b889c21dce84:2026-12-28",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:40b9c8fb-8cfc-41c6-a838-383b299d2003:2026-12-28",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8afebb90-eccd-4798-b1dc-efe7c10d1645:2026-12-29",
-     "name": "(L)eave Day for Staff (All Schools)",
+     "id": "sch-wsfcs:3c6dc542-c72f-4666-889e-8eae14757d16:2026-12-29",
+     "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
      "time": "08:00:00",
@@ -3444,102 +2781,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:32fabf27-7c64-4517-be65-59431e7a2ebf:2026-12-29",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-29",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:b4a1c9e0-6e11-497e-97aa-60f31de049b6:2026-12-30",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:a19a941f-becb-492f-a4ae-4fd12acc5651:2026-12-30",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:02d1e45d-4663-4709-972f-64dee7658286:2026-12-31",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:06d0b703-9326-42d6-a8dc-3cc33dde8e3c:2026-12-31",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:2764e540-73a2-4ae7-bbe7-e252ba1d5c63:2027-01-01",
+     "id": "sch-wsfcs:46f19958-0206-4b60-96eb-73f51f23bbe1:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -3558,26 +2800,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ff26537d-90ca-4d2a-becf-5dc899da0394:2027-01-01",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-01",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:e0feb937-8ceb-4bbf-9c47-87b0022cbeb1:2027-01-04",
+     "id": "sch-wsfcs:21af6a82-3380-4141-b275-078bc52d19ee:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -3596,26 +2819,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c6e4b9f0-2fbb-44b7-8e15-dbcb645c30f7:2027-01-04",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-04",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:6d322eb2-5f88-4e1d-afe8-50e453daa2eb:2027-01-07",
+     "id": "sch-wsfcs:a51b54ae-ed22-48d2-8226-19a1dc81281c:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -3634,7 +2838,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:6b4b0b40-96c8-4c84-a477-12318a9a39e1:2027-01-18",
+     "id": "sch-wsfcs:05739ae7-88a3-463f-a376-ba9b45c0ff2c:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -3653,7 +2857,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9094ac7f-bfef-4837-8518-36e4fba6e00a:2027-02-10",
+     "id": "sch-wsfcs:accef9bf-a603-49e6-aa70-61bd0eead2cc:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -3672,7 +2876,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e569f65c-3297-42f8-a8c1-a068b902ae55:2027-02-15",
+     "id": "sch-wsfcs:d2dcd478-a5bc-494f-a191-6f0fe3fd11c1:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -4234,7 +3438,7 @@
    ],
    "events": [
     {
-     "id": "sch-surry:27dac43f-2172-4cef-8456-09d81e833e17:2026-12-17",
+     "id": "sch-surry:a1983315-1ffc-4453-83ab-3ec2fbbaad0d:2026-12-17",
      "name": "GMS Winter Concert",
      "url": null,
      "date": "2026-12-17",
@@ -4253,7 +3457,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:7c61d624-86f0-4c31-8c13-48b60f78e212:2026-12-18",
+     "id": "sch-surry:7887b1eb-b849-4a71-a77f-0adcde232c9e:2026-12-18",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2026-12-18",
@@ -4272,7 +3476,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:b12fe115-a1e9-4b7a-9cfa-02bace6d3eeb:2026-12-21",
+     "id": "sch-surry:60749683-4053-41a4-a2e2-3b7df3454aa4:2026-12-21",
      "name": "Winter Break - No School for Students (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -4310,7 +3514,7 @@
      "source": "City of Mount Airy"
     },
     {
-     "id": "sch-surry:d9b6495c-394d-4d9e-b40d-21809e8761c3:2027-01-04",
+     "id": "sch-surry:200453c2-4af5-4dcc-bae5-9fcd694a3916:2027-01-04",
      "name": "Staff Development - No School for Students",
      "url": null,
      "date": "2027-01-04",
@@ -4329,7 +3533,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:32c02e6a-e08c-4f2d-b553-84a969af6ce6:2027-01-18",
+     "id": "sch-surry:ce2127ca-8e0c-48ae-8c16-dfc19cbf590d:2027-01-18",
      "name": "Martin Luther King Jr. Day - No School for Students",
      "url": null,
      "date": "2027-01-18",
@@ -4348,7 +3552,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:1f871299-de92-4d38-8a15-c7c08895927e:2027-02-05",
+     "id": "sch-surry:2a75a5e1-abbf-46ab-84cd-d69a946984fd:2027-02-05",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2027-02-05",
@@ -4488,7 +3692,7 @@
    ],
    "events": [
     {
-     "id": "sch-lexington:a33ae4f9-ea30-45f4-94ed-aa1746aeb78b:2026-12-21",
+     "id": "sch-lexington:7b38bf9f-860d-4d80-944e-be3accd5b461:2026-12-21",
      "name": "Optional Teacher Workday",
      "url": null,
      "date": "2026-12-21",
@@ -4507,7 +3711,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:7e3267a1-38ea-4a6d-a4b2-50eb077b733b:2026-12-22",
+     "id": "sch-lexington:86bbe6a0-9526-4dc2-aced-37cba609221d:2026-12-22",
      "name": "Annual Leave Day",
      "url": null,
      "date": "2026-12-22",
@@ -4526,7 +3730,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:4e3c2cc1-7a70-4053-9774-3ccefc0305db:2026-12-23",
+     "id": "sch-lexington:baf77837-cc86-45fb-b457-5f638c7f452c:2026-12-23",
      "name": "Holiday",
      "url": null,
      "date": "2026-12-23",
@@ -4545,7 +3749,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:89e0cc12-bead-444b-a552-cd5f5d23d1a3:2026-12-24",
+     "id": "sch-lexington:38710775-1e21-484e-b62e-249d888fd37d:2026-12-24",
      "name": "Christmas Eve",
      "url": null,
      "date": "2026-12-24",
@@ -4564,7 +3768,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:2a5f0b59-0a02-4ff3-b8c8-bcdae8938923:2026-12-25",
+     "id": "sch-lexington:347b4886-8d60-4744-ab36-bd0f346b9c90:2026-12-25",
      "name": "Christmas Day",
      "url": null,
      "date": "2026-12-25",
@@ -4583,7 +3787,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:68a41794-0a79-4bf3-8767-688168801e1f:2027-01-18",
+     "id": "sch-lexington:c665a957-fce5-466a-93d1-249fbe7a76ec:2027-01-18",
      "name": "Holiday",
      "url": null,
      "date": "2027-01-18",
@@ -4602,7 +3806,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:048f4093-4e9f-4b1d-a070-faaa3e753581:2027-01-18",
+     "id": "sch-lexington:765a745a-3f93-4566-a6b5-d8728d83944a:2027-01-18",
      "name": "Martin Luther King Jr. Day",
      "url": null,
      "date": "2027-01-18",
@@ -4621,7 +3825,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:1d2b6908-db2b-4b2a-bdcb-cd590c056fba:2027-02-03",
+     "id": "sch-lexington:fa0bb367-48f8-4247-a21e-3d67d53f0fc2:2027-02-03",
      "name": "Early Release Day",
      "url": null,
      "date": "2027-02-03",
@@ -4640,7 +3844,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:f65ef060-5bfc-4705-9d26-09880cb414ff:2027-02-08",
+     "id": "sch-lexington:7cafadd4-6ff2-4713-bdc4-381463c8e480:2027-02-08",
      "name": "CogAT - Gr 3 (Feb 8 – Feb 26)",
      "url": null,
      "date": "2027-02-08",
@@ -4659,7 +3863,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:3461011e-38f9-4e99-b0d4-c4d9814d4d60:2027-02-15",
+     "id": "sch-lexington:dda0b7ad-b981-4b3f-808d-1e64501a550c:2027-02-15",
      "name": "Presidents’ Day",
      "url": null,
      "date": "2027-02-15",
@@ -4751,7 +3955,7 @@
      "date": "2026-12-17",
      "high": 50,
      "low": 27,
-     "summary": "Mostly Cloudy",
+     "summary": "Mostly Sunny",
      "precip": 19
     },
     {
@@ -4983,7 +4187,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:40d36d21-9e53-473f-ba53-fa271d03ecf8:2026-12-18",
+     "id": "sch-wsfcs:d1e123e4-366e-4a83-8be0-7cc8052f1462:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -5002,7 +4206,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a185cc73-8d05-4c1a-8238-dbd7c5300b99:2026-12-21",
+     "id": "sch-wsfcs:9977d087-6cb4-4695-8e95-36fa1da009f9:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -5021,8 +4225,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:dfc99e18-0f6b-4c0c-9b1c-8ad17319a7d8:2026-12-21",
-     "name": "Winter Break for Students",
+     "id": "sch-wsfcs:37529ff3-4f92-47f2-8a59-f7337bc953c1:2026-12-21",
+     "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
      "time": "08:00:00",
@@ -5040,7 +4244,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:59a17da4-1ee5-47c7-a5f9-4c99de68399f:2026-12-22",
+     "id": "sch-wsfcs:9d0967fb-8934-4932-8e6b-04945aef49f8:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -5059,26 +4263,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c1b07a1d-3f20-4593-a93f-683c1d292b97:2026-12-22",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-22",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:68a6c365-4091-43e0-a2a5-8a24a0b125e2:2026-12-23",
+     "id": "sch-wsfcs:3f75a926-d7d0-4977-bd60-ebd35aca41a5:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -5097,27 +4282,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:548357d7-d709-4422-8ef0-2108117c0e7e:2026-12-23",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-23",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:abf61838-1f3a-4869-a812-e968e0567da2:2026-12-24",
-     "name": "Christmas (H)oliday Observed",
+     "id": "sch-wsfcs:08ee50e3-b034-43b7-af7d-9a84ec7db6e9:2026-12-24",
+     "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
      "time": "08:00:00",
@@ -5135,103 +4301,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e50a7ee6-badf-41d8-a7b5-51250a7d8282:2026-12-24",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-24",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8e482d13-0d26-4331-b3b4-f465a35b1c49:2026-12-25",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:18c5c872-4c31-4daf-b39c-76f0acff6dd8:2026-12-25",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:9082ce1a-366a-4c2b-94aa-b889c21dce84:2026-12-28",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:40b9c8fb-8cfc-41c6-a838-383b299d2003:2026-12-28",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8afebb90-eccd-4798-b1dc-efe7c10d1645:2026-12-29",
-     "name": "(L)eave Day for Staff (All Schools)",
+     "id": "sch-wsfcs:3c6dc542-c72f-4666-889e-8eae14757d16:2026-12-29",
+     "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
      "time": "08:00:00",
@@ -5249,102 +4320,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:32fabf27-7c64-4517-be65-59431e7a2ebf:2026-12-29",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-29",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:b4a1c9e0-6e11-497e-97aa-60f31de049b6:2026-12-30",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:a19a941f-becb-492f-a4ae-4fd12acc5651:2026-12-30",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:02d1e45d-4663-4709-972f-64dee7658286:2026-12-31",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:06d0b703-9326-42d6-a8dc-3cc33dde8e3c:2026-12-31",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:2764e540-73a2-4ae7-bbe7-e252ba1d5c63:2027-01-01",
+     "id": "sch-wsfcs:46f19958-0206-4b60-96eb-73f51f23bbe1:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -5363,26 +4339,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ff26537d-90ca-4d2a-becf-5dc899da0394:2027-01-01",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-01",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:e0feb937-8ceb-4bbf-9c47-87b0022cbeb1:2027-01-04",
+     "id": "sch-wsfcs:21af6a82-3380-4141-b275-078bc52d19ee:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -5401,26 +4358,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c6e4b9f0-2fbb-44b7-8e15-dbcb645c30f7:2027-01-04",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-04",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:6d322eb2-5f88-4e1d-afe8-50e453daa2eb:2027-01-07",
+     "id": "sch-wsfcs:a51b54ae-ed22-48d2-8226-19a1dc81281c:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -5439,7 +4377,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:6b4b0b40-96c8-4c84-a477-12318a9a39e1:2027-01-18",
+     "id": "sch-wsfcs:05739ae7-88a3-463f-a376-ba9b45c0ff2c:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -5458,7 +4396,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9094ac7f-bfef-4837-8518-36e4fba6e00a:2027-02-10",
+     "id": "sch-wsfcs:accef9bf-a603-49e6-aa70-61bd0eead2cc:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -5477,7 +4415,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e569f65c-3297-42f8-a8c1-a068b902ae55:2027-02-15",
+     "id": "sch-wsfcs:d2dcd478-a5bc-494f-a191-6f0fe3fd11c1:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -5680,7 +4618,7 @@
    ],
    "events": [
     {
-     "id": "sch-surry:27dac43f-2172-4cef-8456-09d81e833e17:2026-12-17",
+     "id": "sch-surry:a1983315-1ffc-4453-83ab-3ec2fbbaad0d:2026-12-17",
      "name": "GMS Winter Concert",
      "url": null,
      "date": "2026-12-17",
@@ -5699,7 +4637,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:7c61d624-86f0-4c31-8c13-48b60f78e212:2026-12-18",
+     "id": "sch-surry:7887b1eb-b849-4a71-a77f-0adcde232c9e:2026-12-18",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2026-12-18",
@@ -5718,7 +4656,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:b12fe115-a1e9-4b7a-9cfa-02bace6d3eeb:2026-12-21",
+     "id": "sch-surry:60749683-4053-41a4-a2e2-3b7df3454aa4:2026-12-21",
      "name": "Winter Break - No School for Students (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -5737,7 +4675,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:d9b6495c-394d-4d9e-b40d-21809e8761c3:2027-01-04",
+     "id": "sch-surry:200453c2-4af5-4dcc-bae5-9fcd694a3916:2027-01-04",
      "name": "Staff Development - No School for Students",
      "url": null,
      "date": "2027-01-04",
@@ -5756,7 +4694,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:32c02e6a-e08c-4f2d-b553-84a969af6ce6:2027-01-18",
+     "id": "sch-surry:ce2127ca-8e0c-48ae-8c16-dfc19cbf590d:2027-01-18",
      "name": "Martin Luther King Jr. Day - No School for Students",
      "url": null,
      "date": "2027-01-18",
@@ -5775,7 +4713,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:1f871299-de92-4d38-8a15-c7c08895927e:2027-02-05",
+     "id": "sch-surry:2a75a5e1-abbf-46ab-84cd-d69a946984fd:2027-02-05",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2027-02-05",
@@ -5916,7 +4854,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:40d36d21-9e53-473f-ba53-fa271d03ecf8:2026-12-18",
+     "id": "sch-wsfcs:d1e123e4-366e-4a83-8be0-7cc8052f1462:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -5935,7 +4873,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a185cc73-8d05-4c1a-8238-dbd7c5300b99:2026-12-21",
+     "id": "sch-wsfcs:9977d087-6cb4-4695-8e95-36fa1da009f9:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -5954,8 +4892,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:dfc99e18-0f6b-4c0c-9b1c-8ad17319a7d8:2026-12-21",
-     "name": "Winter Break for Students",
+     "id": "sch-wsfcs:37529ff3-4f92-47f2-8a59-f7337bc953c1:2026-12-21",
+     "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
      "time": "08:00:00",
@@ -5973,7 +4911,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:59a17da4-1ee5-47c7-a5f9-4c99de68399f:2026-12-22",
+     "id": "sch-wsfcs:9d0967fb-8934-4932-8e6b-04945aef49f8:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -5992,26 +4930,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c1b07a1d-3f20-4593-a93f-683c1d292b97:2026-12-22",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-22",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:68a6c365-4091-43e0-a2a5-8a24a0b125e2:2026-12-23",
+     "id": "sch-wsfcs:3f75a926-d7d0-4977-bd60-ebd35aca41a5:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -6030,27 +4949,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:548357d7-d709-4422-8ef0-2108117c0e7e:2026-12-23",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-23",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:abf61838-1f3a-4869-a812-e968e0567da2:2026-12-24",
-     "name": "Christmas (H)oliday Observed",
+     "id": "sch-wsfcs:08ee50e3-b034-43b7-af7d-9a84ec7db6e9:2026-12-24",
+     "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
      "time": "08:00:00",
@@ -6068,103 +4968,8 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e50a7ee6-badf-41d8-a7b5-51250a7d8282:2026-12-24",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-24",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8e482d13-0d26-4331-b3b4-f465a35b1c49:2026-12-25",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:18c5c872-4c31-4daf-b39c-76f0acff6dd8:2026-12-25",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-25",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:9082ce1a-366a-4c2b-94aa-b889c21dce84:2026-12-28",
-     "name": "Christmas (H)oliday Observed",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:40b9c8fb-8cfc-41c6-a838-383b299d2003:2026-12-28",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-28",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:8afebb90-eccd-4798-b1dc-efe7c10d1645:2026-12-29",
-     "name": "(L)eave Day for Staff (All Schools)",
+     "id": "sch-wsfcs:3c6dc542-c72f-4666-889e-8eae14757d16:2026-12-29",
+     "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
      "time": "08:00:00",
@@ -6182,102 +4987,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:32fabf27-7c64-4517-be65-59431e7a2ebf:2026-12-29",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-29",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:b4a1c9e0-6e11-497e-97aa-60f31de049b6:2026-12-30",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:a19a941f-becb-492f-a4ae-4fd12acc5651:2026-12-30",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-30",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:02d1e45d-4663-4709-972f-64dee7658286:2026-12-31",
-     "name": "(L)eave Day for Staff (All Schools)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:06d0b703-9326-42d6-a8dc-3cc33dde8e3c:2026-12-31",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2026-12-31",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:2764e540-73a2-4ae7-bbe7-e252ba1d5c63:2027-01-01",
+     "id": "sch-wsfcs:46f19958-0206-4b60-96eb-73f51f23bbe1:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -6296,26 +5006,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ff26537d-90ca-4d2a-becf-5dc899da0394:2027-01-01",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-01",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:e0feb937-8ceb-4bbf-9c47-87b0022cbeb1:2027-01-04",
+     "id": "sch-wsfcs:21af6a82-3380-4141-b275-078bc52d19ee:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -6334,26 +5025,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:c6e4b9f0-2fbb-44b7-8e15-dbcb645c30f7:2027-01-04",
-     "name": "Winter Break for Students",
-     "url": null,
-     "date": "2027-01-04",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Winston-Salem/Forsyth Schools"
-    },
-    {
-     "id": "sch-wsfcs:6d322eb2-5f88-4e1d-afe8-50e453daa2eb:2027-01-07",
+     "id": "sch-wsfcs:a51b54ae-ed22-48d2-8226-19a1dc81281c:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -6372,7 +5044,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:6b4b0b40-96c8-4c84-a477-12318a9a39e1:2027-01-18",
+     "id": "sch-wsfcs:05739ae7-88a3-463f-a376-ba9b45c0ff2c:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -6391,7 +5063,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9094ac7f-bfef-4837-8518-36e4fba6e00a:2027-02-10",
+     "id": "sch-wsfcs:accef9bf-a603-49e6-aa70-61bd0eead2cc:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -6410,7 +5082,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:e569f65c-3297-42f8-a8c1-a068b902ae55:2027-02-15",
+     "id": "sch-wsfcs:d2dcd478-a5bc-494f-a191-6f0fe3fd11c1:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -6866,6 +5538,7 @@
    "radiusMiles": 10,
    "sources": [
     "Visit Chattanooga",
+    "Chattanooga Public Library",
     "Hamilton County Schools"
    ],
    "lat": 35.038970637258,
@@ -7228,7 +5901,7 @@
     },
     {
      "id": "sch-hcde:13314:2026-12-21",
-     "name": "Winter Break",
+     "name": "Winter Break (through Dec 30)",
      "url": "https://hcde.org/event/winter-break-3/",
      "date": "2026-12-21",
      "time": null,
@@ -7284,139 +5957,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-22",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-23",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-24",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-25",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-26",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-26",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-27",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-27",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-28",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:10051992:2026-12-28",
      "name": "Music & Movement (Ages 0-5)",
      "url": "https://chattlibrary.org/event/music-movement-eastgate/2026-12-28/",
@@ -7436,25 +5976,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-29",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:137766:2026-12-29",
      "name": "Jigsaw Puzzle Competition (Ages 6-18)",
      "url": "https://chattlibrary.org/event/jigsaw-puzzle-competition-ages-6-18/",
@@ -7472,25 +5993,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2026/11/Eastgate-Website.png",
      "draw": 4,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-30",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "chatt-library:137808:2026-12-31",
@@ -7513,7 +6015,7 @@
     },
     {
      "id": "sch-hcde:13327:2027-01-04",
-     "name": "Professional Development Day",
+     "name": "Professional Development Day (through Jan 5)",
      "url": "https://hcde.org/event/professional-development-day-6/",
      "date": "2027-01-04",
      "time": "08:00:00",
@@ -7548,25 +6050,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2023/12/music-movement-1.png",
      "draw": 2,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13327:2027-01-05",
-     "name": "Professional Development Day",
-     "url": "https://hcde.org/event/professional-development-day-6/",
-     "date": "2027-01-05",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "sch-hcde:14540:2027-01-06",
@@ -7792,6 +6275,7 @@
    "radiusMiles": 10,
    "sources": [
     "Visit Chattanooga",
+    "Chattanooga Public Library",
     "Hamilton County Schools"
    ],
    "lat": 35.144250122179,
@@ -8154,7 +6638,7 @@
     },
     {
      "id": "sch-hcde:13314:2026-12-21",
-     "name": "Winter Break",
+     "name": "Winter Break (through Dec 30)",
      "url": "https://hcde.org/event/winter-break-3/",
      "date": "2026-12-21",
      "time": null,
@@ -8210,139 +6694,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-22",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-23",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-24",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-25",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-26",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-26",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-27",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-27",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-28",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:10051992:2026-12-28",
      "name": "Music & Movement (Ages 0-5)",
      "url": "https://chattlibrary.org/event/music-movement-eastgate/2026-12-28/",
@@ -8362,25 +6713,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-29",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:137766:2026-12-29",
      "name": "Jigsaw Puzzle Competition (Ages 6-18)",
      "url": "https://chattlibrary.org/event/jigsaw-puzzle-competition-ages-6-18/",
@@ -8398,25 +6730,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2026/11/Eastgate-Website.png",
      "draw": 4,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-30",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "chatt-library:137808:2026-12-31",
@@ -8439,7 +6752,7 @@
     },
     {
      "id": "sch-hcde:13327:2027-01-04",
-     "name": "Professional Development Day",
+     "name": "Professional Development Day (through Jan 5)",
      "url": "https://hcde.org/event/professional-development-day-6/",
      "date": "2027-01-04",
      "time": "08:00:00",
@@ -8474,25 +6787,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2023/12/music-movement-1.png",
      "draw": 2,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13327:2027-01-05",
-     "name": "Professional Development Day",
-     "url": "https://hcde.org/event/professional-development-day-6/",
-     "date": "2027-01-05",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "sch-hcde:14540:2027-01-06",
@@ -8727,7 +7021,7 @@
      "high": 42,
      "low": 31,
      "summary": "Mostly Cloudy",
-     "precip": 2
+     "precip": 3
     },
     {
      "date": "2026-12-18",
@@ -8774,7 +7068,7 @@
    ],
    "events": [
     {
-     "id": "sch-cleveland:8407ae6b-c702-4a91-a5d3-558cef394fc2:2026-12-18",
+     "id": "sch-cleveland:e23f24c6-378a-40bf-9512-ff17f0301094:2026-12-18",
      "name": "Abbreviated Day",
      "url": null,
      "date": "2026-12-18",
@@ -8793,7 +7087,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:97b76201-3914-4f63-a204-d55a3f6214fa:2026-12-21",
+     "id": "sch-cleveland:31b06745-2eaa-4a49-a111-f0d2627ee0a0:2026-12-21",
      "name": "Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -8812,8 +7106,8 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:eec1f60f-a49e-4eb4-8abb-d419cc1f0e80:2027-01-04",
-     "name": "Teacher In-Service Day",
+     "id": "sch-cleveland:88937377-2715-4caa-91ff-e39baaa98ba0:2027-01-04",
+     "name": "Teacher In-Service Day (through Jan 5)",
      "url": null,
      "date": "2027-01-04",
      "time": null,
@@ -8831,26 +7125,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:4b8963f8-4560-45d7-aea8-65f30b082a93:2027-01-05",
-     "name": "Teacher In-Service Day",
-     "url": null,
-     "date": "2027-01-05",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Cleveland City Schools"
-    },
-    {
-     "id": "sch-cleveland:7a1b855f-64ca-4161-be36-952f15f84b98:2027-01-18",
+     "id": "sch-cleveland:244e3f90-2616-4a0d-ba13-680e6e8cbaa0:2027-01-18",
      "name": "Martin Luther King Jr. Day",
      "url": null,
      "date": "2027-01-18",
@@ -8869,7 +7144,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:a70a439d-9dbc-4ff2-ab1e-227c20cb5d4c:2027-02-15",
+     "id": "sch-cleveland:ba8562fb-d78a-4f67-8650-3138cd67b9ee:2027-02-15",
      "name": "President's Day",
      "url": null,
      "date": "2027-02-15",
@@ -8971,6 +7246,7 @@
    "radiusMiles": 10,
    "sources": [
     "Visit Chattanooga",
+    "Chattanooga Public Library",
     "Hamilton County Schools"
    ],
    "lat": 35.082580986372,
@@ -9333,7 +7609,7 @@
     },
     {
      "id": "sch-hcde:13314:2026-12-21",
-     "name": "Winter Break",
+     "name": "Winter Break (through Dec 30)",
      "url": "https://hcde.org/event/winter-break-3/",
      "date": "2026-12-21",
      "time": null,
@@ -9389,139 +7665,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-22",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-23",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-24",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-25",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-26",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-26",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-27",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-27",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-28",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:10051992:2026-12-28",
      "name": "Music & Movement (Ages 0-5)",
      "url": "https://chattlibrary.org/event/music-movement-eastgate/2026-12-28/",
@@ -9541,25 +7684,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-29",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:137766:2026-12-29",
      "name": "Jigsaw Puzzle Competition (Ages 6-18)",
      "url": "https://chattlibrary.org/event/jigsaw-puzzle-competition-ages-6-18/",
@@ -9577,25 +7701,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2026/11/Eastgate-Website.png",
      "draw": 4,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-30",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "chatt-library:137808:2026-12-31",
@@ -9618,7 +7723,7 @@
     },
     {
      "id": "sch-hcde:13327:2027-01-04",
-     "name": "Professional Development Day",
+     "name": "Professional Development Day (through Jan 5)",
      "url": "https://hcde.org/event/professional-development-day-6/",
      "date": "2027-01-04",
      "time": "08:00:00",
@@ -9653,25 +7758,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2023/12/music-movement-1.png",
      "draw": 2,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13327:2027-01-05",
-     "name": "Professional Development Day",
-     "url": "https://hcde.org/event/professional-development-day-6/",
-     "date": "2027-01-05",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "sch-hcde:14540:2027-01-06",
@@ -9897,6 +7983,7 @@
    "radiusMiles": 10,
    "sources": [
     "Visit Chattanooga",
+    "Chattanooga Public Library",
     "Hamilton County Schools"
    ],
    "lat": 34.989516743145,
@@ -10259,7 +8346,7 @@
     },
     {
      "id": "sch-hcde:13314:2026-12-21",
-     "name": "Winter Break",
+     "name": "Winter Break (through Dec 30)",
      "url": "https://hcde.org/event/winter-break-3/",
      "date": "2026-12-21",
      "time": null,
@@ -10315,139 +8402,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-22",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-23",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-24",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-25",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-26",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-26",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-27",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-27",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-28",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:10051992:2026-12-28",
      "name": "Music & Movement (Ages 0-5)",
      "url": "https://chattlibrary.org/event/music-movement-eastgate/2026-12-28/",
@@ -10467,25 +8421,6 @@
      "source": "Chattanooga Public Library"
     },
     {
-     "id": "sch-hcde:13314:2026-12-29",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
-    },
-    {
      "id": "chatt-library:137766:2026-12-29",
      "name": "Jigsaw Puzzle Competition (Ages 6-18)",
      "url": "https://chattlibrary.org/event/jigsaw-puzzle-competition-ages-6-18/",
@@ -10503,25 +8438,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2026/11/Eastgate-Website.png",
      "draw": 4,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13314:2026-12-30",
-     "name": "Winter Break",
-     "url": "https://hcde.org/event/winter-break-3/",
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "chatt-library:137808:2026-12-31",
@@ -10544,7 +8460,7 @@
     },
     {
      "id": "sch-hcde:13327:2027-01-04",
-     "name": "Professional Development Day",
+     "name": "Professional Development Day (through Jan 5)",
      "url": "https://hcde.org/event/professional-development-day-6/",
      "date": "2027-01-04",
      "time": "08:00:00",
@@ -10579,25 +8495,6 @@
      "image": "https://chattlibrary.org/wp-content/uploads/2023/12/music-movement-1.png",
      "draw": 2,
      "source": "Chattanooga Public Library"
-    },
-    {
-     "id": "sch-hcde:13327:2027-01-05",
-     "name": "Professional Development Day",
-     "url": "https://hcde.org/event/professional-development-day-6/",
-     "date": "2027-01-05",
-     "time": "08:00:00",
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Hamilton County Schools"
     },
     {
      "id": "sch-hcde:14540:2027-01-06",
@@ -12950,180 +10847,9 @@
     },
     {
      "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-21",
-     "name": "No School: Winter Break (offices closed)",
+     "name": "No School: Winter Break (offices closed) (through Jan 1)",
      "url": null,
      "date": "2026-12-21",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-22",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-23",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-24",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-25",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-28",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-29",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-30",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-31",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2027-01-01",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2027-01-01",
      "time": null,
      "dateTBA": false,
      "status": null,
@@ -13661,180 +11387,9 @@
     },
     {
      "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-21",
-     "name": "No School: Winter Break (offices closed)",
+     "name": "No School: Winter Break (offices closed) (through Jan 1)",
      "url": null,
      "date": "2026-12-21",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-22",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-23",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-24",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-25",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-28",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-29",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-30",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2026-12-31",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charlottesville City Schools"
-    },
-    {
-     "id": "sch-cville:45cf949eadir5s60gm30b4dc4t@google.com:2027-01-01",
-     "name": "No School: Winter Break (offices closed)",
-     "url": null,
-     "date": "2027-01-01",
      "time": null,
      "dateTBA": false,
      "status": null,
@@ -15277,47 +12832,9 @@
    "events": [
     {
      "id": "sch-pwcs:fedae21b0a0000873bed9438a046a4ea:2026-12-21",
-     "name": "No School – Winter Break (No School for Students)",
+     "name": "No School – Winter Break (No School for Students) (through Dec 23)",
      "url": null,
      "date": "2026-12-21",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Prince William County Schools"
-    },
-    {
-     "id": "sch-pwcs:fedae2620a0000873bed9438be52f1b3:2026-12-22",
-     "name": "No School – Winter Break (No School for Students)",
-     "url": null,
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Prince William County Schools"
-    },
-    {
-     "id": "sch-pwcs:fedae2a60a0000873bed943868d13a5d:2026-12-23",
-     "name": "No School – Winter Break (No School for Students)",
-     "url": null,
-     "date": "2026-12-23",
      "time": null,
      "dateTBA": false,
      "status": null,
@@ -15372,66 +12889,9 @@
     },
     {
      "id": "sch-pwcs:fedae32d0a0000873bed9438157961b9:2026-12-28",
-     "name": "No School – Winter Break (No School for Students)",
+     "name": "No School – Winter Break (No School for Students) (through Dec 31)",
      "url": null,
      "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Prince William County Schools"
-    },
-    {
-     "id": "sch-pwcs:fedae3700a0000873bed9438cad32d7b:2026-12-29",
-     "name": "No School – Winter Break (No School for Students)",
-     "url": null,
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Prince William County Schools"
-    },
-    {
-     "id": "sch-pwcs:fedae3b20a0000873bed943835ad56c7:2026-12-30",
-     "name": "No School – Winter Break (No School for Students)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Prince William County Schools"
-    },
-    {
-     "id": "sch-pwcs:fedf71050a0000873bed94383dd83849:2026-12-31",
-     "name": "No School – Winter Break (No School for Students)",
-     "url": null,
-     "date": "2026-12-31",
      "time": null,
      "dateTBA": false,
      "status": null,
@@ -15885,7 +13345,7 @@
      "source": "Town of Christiansburg"
     },
     {
-     "id": "sch-mcps-va:89df89df-9b6e-44d2-98d0-fb31b9f59530:2026-12-21",
+     "id": "sch-mcps-va:b17c45eb-f2b4-45bc-b3d7-186d80fa6356:2026-12-21",
      "name": "School Closed - Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -15904,8 +13364,8 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:7baa53f8-1598-45a2-bd1d-119cfe5b4883:2026-12-21",
-     "name": "Winter Break (Closed)",
+     "id": "sch-mcps-va:a9d73b4a-55b9-441a-94e1-4730c901510a:2026-12-21",
+     "name": "Winter Break (Closed) (through Jan 1)",
      "url": null,
      "date": "2026-12-21",
      "time": null,
@@ -15923,178 +13383,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:1b97ab40-5f2d-4448-9a22-1c4900f49155:2026-12-22",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:40d1106a-0384-4553-b601-1591e7f45a45:2026-12-23",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:211389e5-9903-4b85-9fdd-767ca5afae89:2026-12-24",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:95fad87a-0db6-4417-b5c0-cd2d389d34ca:2026-12-25",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:a0749de5-c90a-4abe-8bfe-28a0097e71a3:2026-12-28",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:67f4260b-ef4c-47fb-b058-a98c0710e394:2026-12-29",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:d640f363-1100-45c3-b188-93520fd8d4a8:2026-12-30",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:02662ace-da48-4a71-a21a-234fe9d29158:2026-12-31",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:99f62ae0-bfc8-4cf6-99eb-42fca9945fea:2027-01-01",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2027-01-01",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:4a77972a-8aaf-4ee5-8b4d-9820c7b2f71b:2027-01-04",
+     "id": "sch-mcps-va:c60729b8-3419-48ed-b583-f89c5706d785:2027-01-04",
      "name": "Teacher Work Days (Jan 4 – Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -16113,8 +13402,8 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:dade8ba3-7fb5-49c9-8bd0-5696067e0661:2027-01-04",
-     "name": "Teacher Workday",
+     "id": "sch-mcps-va:297d4858-1525-420d-9056-2ae6da036d44:2027-01-04",
+     "name": "Teacher Workday (through Jan 5)",
      "url": null,
      "date": "2027-01-04",
      "time": null,
@@ -16132,26 +13421,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:f0e49262-e75c-4401-968c-5489115af0a2:2027-01-05",
-     "name": "Teacher Workday",
-     "url": null,
-     "date": "2027-01-05",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:4f44b6fd-a626-4507-baad-65e646c0fba9:2027-01-18",
+     "id": "sch-mcps-va:514e0883-648d-4949-8a60-c908f148c660:2027-01-18",
      "name": "School Closed - MLK Day",
      "url": null,
      "date": "2027-01-18",
@@ -16170,7 +13440,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:bb08875e-f717-44eb-adc9-85cfd6bda9dc:2027-01-18",
+     "id": "sch-mcps-va:04d2daf4-a613-4eb3-90e4-db3a4a4be2f9:2027-01-18",
      "name": "Martin Luther King Jr. Day (Closed)",
      "url": null,
      "date": "2027-01-18",
@@ -16189,7 +13459,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:9d77c628-0bb7-47ef-9c80-4fcbddfe24e7:2027-02-15",
+     "id": "sch-mcps-va:5e669c93-09d9-42ff-8fd7-506a4a3c588c:2027-02-15",
      "name": "School Closed - President's Day",
      "url": null,
      "date": "2027-02-15",
@@ -16208,7 +13478,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:4a9d48b6-0af1-4aa6-a357-272de83a92a4:2027-02-15",
+     "id": "sch-mcps-va:03810692-9fea-4f18-a0b4-16c3769b44b0:2027-02-15",
      "name": "Presidents' Day (Closed)",
      "url": null,
      "date": "2027-02-15",
@@ -16558,7 +13828,7 @@
      "source": "City of Falls Church"
     },
     {
-     "id": "sch-fccps:ce34a960-745f-4104-8c21-bbb874ed26e6:2026-12-21",
+     "id": "sch-fccps:3d182cd7-0257-4eb4-bba0-d5048a75263e:2026-12-21",
      "name": "Winter Break (FCCPS Closed) (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -16577,7 +13847,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:2f7de342-ea59-4635-9dbf-5a3aec79cf89:2026-12-25",
+     "id": "sch-fccps:dba3282e-1bf2-4ecf-a16a-9f00bab46395:2026-12-25",
      "name": "Christmas (Information)",
      "url": null,
      "date": "2026-12-25",
@@ -16596,7 +13866,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:875d2c9d-7582-4ae2-b646-251e1e2c1bf4:2026-12-26",
+     "id": "sch-fccps:784656b2-88ae-45c6-8774-0be83e3cd726:2026-12-26",
      "name": "Kwanzaa (Information) (Dec 26 – Jan 1)",
      "url": null,
      "date": "2026-12-26",
@@ -16653,7 +13923,7 @@
      "source": "City of Falls Church"
     },
     {
-     "id": "sch-fccps:3cee1666-f7c3-456c-8232-80c221c30818:2027-01-01",
+     "id": "sch-fccps:46a04b95-1e8c-4487-870d-a0bc26d796c2:2027-01-01",
      "name": "New Year's Day (FCCPS CLOSED)",
      "url": null,
      "date": "2027-01-01",
@@ -16691,7 +13961,7 @@
      "source": "City of Falls Church"
     },
     {
-     "id": "sch-fccps:a6d52be7-90a2-48af-9499-fe8751bc6a37:2027-01-04",
+     "id": "sch-fccps:0a17fedb-95b1-4a8a-84a1-67cb645bbc8c:2027-01-04",
      "name": "School Reopens",
      "url": null,
      "date": "2027-01-04",
@@ -16710,7 +13980,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:cf2d2754-7086-461a-b32e-55422d9a5ecc:2027-01-10",
+     "id": "sch-fccps:c2518d77-577c-4362-897f-da0c3b03e8c5:2027-01-10",
      "name": "Technology Use in Schools Town Hall",
      "url": null,
      "date": "2027-01-10",
@@ -16729,7 +13999,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:e40e69dc-52b6-4f1c-af86-7526c7b832ed:2027-01-11",
+     "id": "sch-fccps:324f0f94-0252-4996-84eb-2f8e43d99b37:2027-01-11",
      "name": "Virginia School Principal Appreciation Week (Jan 11 – Jan 15)",
      "url": null,
      "date": "2027-01-11",
@@ -16748,7 +14018,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:ddb37ec5-12e1-4a85-9117-85e717287bf7:2027-01-18",
+     "id": "sch-fccps:6f390289-8316-443a-8f68-1fe06c26e4b0:2027-01-18",
      "name": "Martin Luther King Jr's Birthday - No School for Students and Staff",
      "url": null,
      "date": "2027-01-18",
@@ -16767,7 +14037,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:c6cfd351-41d6-4714-85da-31d4c7ae56d6:2027-01-22",
+     "id": "sch-fccps:abfc177a-fcbe-4649-8616-beacc1749eed:2027-01-22",
      "name": "End of Q2",
      "url": null,
      "date": "2027-01-22",
@@ -16786,7 +14056,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:af0b0ffc-8808-4678-8827-a20aa4e1a653:2027-01-25",
+     "id": "sch-fccps:541ead51-f72f-41a4-9249-32bc4b134cf1:2027-01-25",
      "name": "Teacher Workday - No School for Students",
      "url": null,
      "date": "2027-01-25",
@@ -16805,7 +14075,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:c95c8f4f-c7aa-4941-9c31-78ca9ff66b07:2027-02-01",
+     "id": "sch-fccps:03f3892d-4ee3-443d-b981-840ea4a4ae76:2027-02-01",
      "name": "Black History Month (Feb 1 – Feb 28)",
      "url": null,
      "date": "2027-02-01",
@@ -16824,7 +14094,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:6a399e4f-afff-4289-ab1d-3f6fcc24e5ab:2027-02-01",
+     "id": "sch-fccps:ca6fc62d-aed2-4351-9e35-2c926caee7ae:2027-02-01",
      "name": "National School Counseling Week (Feb 1 – Feb 5)",
      "url": null,
      "date": "2027-02-01",
@@ -16843,7 +14113,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:ec334094-a47c-467c-acc2-bbc31713ab61:2027-02-06",
+     "id": "sch-fccps:13c96973-f2ae-4384-9d6f-b01632ce6cfb:2027-02-06",
      "name": "Lunar New Year",
      "url": null,
      "date": "2027-02-06",
@@ -16862,7 +14132,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:e3bfadb2-d054-4adc-920b-d5de4929eefc:2027-02-07",
+     "id": "sch-fccps:d42d596c-262f-48ca-b8e8-7f9b0eb2a27e:2027-02-07",
      "name": "Ramadan (Information) (Feb 7 – Mar 8)",
      "url": null,
      "date": "2027-02-07",
@@ -16881,7 +14151,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:4c3b02d3-e456-48bb-b086-c3908ad612d4:2027-02-08",
+     "id": "sch-fccps:0448c470-2b41-4e88-8dcd-beb94bd2b24e:2027-02-08",
      "name": "Crossing Guard Appreciation Week (Feb 8 – Feb 12)",
      "url": null,
      "date": "2027-02-08",
@@ -16900,7 +14170,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:df25b6e6-81fa-451e-84aa-7d4d2b1525c3:2027-02-08",
+     "id": "sch-fccps:72ed3c0e-5262-42ca-9d7b-64a63c6e8441:2027-02-08",
      "name": "Virginia Kindness Week (Feb 8 – Feb 12)",
      "url": null,
      "date": "2027-02-08",
@@ -16919,7 +14189,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:7e9a61a3-87b6-4e00-b76a-7a2eaaf579cf:2027-02-15",
+     "id": "sch-fccps:9c64899f-e9a4-47de-910b-1ecc0da75c9d:2027-02-15",
      "name": "President's Day (FCCPS Closed)",
      "url": null,
      "date": "2027-02-15",
@@ -16938,7 +14208,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:aa5404a1-9743-4655-8615-97eb6c52a593:2027-02-15",
+     "id": "sch-fccps:b2320cd2-1563-404e-8f43-495bd012274d:2027-02-15",
      "name": "School Resource Officer Appreciation Day",
      "url": null,
      "date": "2027-02-15",
@@ -17180,7 +14450,7 @@
      "source": "Town of Christiansburg"
     },
     {
-     "id": "sch-mcps-va:89df89df-9b6e-44d2-98d0-fb31b9f59530:2026-12-21",
+     "id": "sch-mcps-va:b17c45eb-f2b4-45bc-b3d7-186d80fa6356:2026-12-21",
      "name": "School Closed - Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -17199,8 +14469,8 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:7baa53f8-1598-45a2-bd1d-119cfe5b4883:2026-12-21",
-     "name": "Winter Break (Closed)",
+     "id": "sch-mcps-va:a9d73b4a-55b9-441a-94e1-4730c901510a:2026-12-21",
+     "name": "Winter Break (Closed) (through Jan 1)",
      "url": null,
      "date": "2026-12-21",
      "time": null,
@@ -17218,178 +14488,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:1b97ab40-5f2d-4448-9a22-1c4900f49155:2026-12-22",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:40d1106a-0384-4553-b601-1591e7f45a45:2026-12-23",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:211389e5-9903-4b85-9fdd-767ca5afae89:2026-12-24",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-24",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:95fad87a-0db6-4417-b5c0-cd2d389d34ca:2026-12-25",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-25",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:a0749de5-c90a-4abe-8bfe-28a0097e71a3:2026-12-28",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-28",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:67f4260b-ef4c-47fb-b058-a98c0710e394:2026-12-29",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:d640f363-1100-45c3-b188-93520fd8d4a8:2026-12-30",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:02662ace-da48-4a71-a21a-234fe9d29158:2026-12-31",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2026-12-31",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:99f62ae0-bfc8-4cf6-99eb-42fca9945fea:2027-01-01",
-     "name": "Winter Break (Closed)",
-     "url": null,
-     "date": "2027-01-01",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:4a77972a-8aaf-4ee5-8b4d-9820c7b2f71b:2027-01-04",
+     "id": "sch-mcps-va:c60729b8-3419-48ed-b583-f89c5706d785:2027-01-04",
      "name": "Teacher Work Days (Jan 4 – Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -17408,8 +14507,8 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:dade8ba3-7fb5-49c9-8bd0-5696067e0661:2027-01-04",
-     "name": "Teacher Workday",
+     "id": "sch-mcps-va:297d4858-1525-420d-9056-2ae6da036d44:2027-01-04",
+     "name": "Teacher Workday (through Jan 5)",
      "url": null,
      "date": "2027-01-04",
      "time": null,
@@ -17427,26 +14526,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:f0e49262-e75c-4401-968c-5489115af0a2:2027-01-05",
-     "name": "Teacher Workday",
-     "url": null,
-     "date": "2027-01-05",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Montgomery County (VA) Schools"
-    },
-    {
-     "id": "sch-mcps-va:4f44b6fd-a626-4507-baad-65e646c0fba9:2027-01-18",
+     "id": "sch-mcps-va:514e0883-648d-4949-8a60-c908f148c660:2027-01-18",
      "name": "School Closed - MLK Day",
      "url": null,
      "date": "2027-01-18",
@@ -17465,7 +14545,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:bb08875e-f717-44eb-adc9-85cfd6bda9dc:2027-01-18",
+     "id": "sch-mcps-va:04d2daf4-a613-4eb3-90e4-db3a4a4be2f9:2027-01-18",
      "name": "Martin Luther King Jr. Day (Closed)",
      "url": null,
      "date": "2027-01-18",
@@ -17484,7 +14564,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:9d77c628-0bb7-47ef-9c80-4fcbddfe24e7:2027-02-15",
+     "id": "sch-mcps-va:5e669c93-09d9-42ff-8fd7-506a4a3c588c:2027-02-15",
      "name": "School Closed - President's Day",
      "url": null,
      "date": "2027-02-15",
@@ -17503,7 +14583,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:4a9d48b6-0af1-4aa6-a357-272de83a92a4:2027-02-15",
+     "id": "sch-mcps-va:03810692-9fea-4f18-a0b4-16c3769b44b0:2027-02-15",
      "name": "Presidents' Day (Closed)",
      "url": null,
      "date": "2027-02-15",
@@ -18004,7 +15084,7 @@
    ],
    "events": [
     {
-     "id": "sch-martinsville:da38c01a-59b1-4f7a-8908-e2704afead7b:2026-12-18",
+     "id": "sch-martinsville:d59cb8a4-45f6-4caf-85ff-c8e588610654:2026-12-18",
      "name": "3-Hour Early Dismissal",
      "url": null,
      "date": "2026-12-18",
@@ -18175,7 +15255,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:38fdf2d5-d818-4e02-b59a-ce2ad3cea4a2:2026-12-21",
+     "id": "sch-martinsville:42e83d91-dd8d-4302-862e-efdcd97a788b:2026-12-21",
      "name": "Schools Closed: Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -18308,7 +15388,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:4269ed1d-1d21-4046-98f2-bf2ce203623b:2027-01-04",
+     "id": "sch-martinsville:07a80276-1c63-4f7a-b154-1e3eb7bf4e83:2027-01-04",
      "name": "No School: Teacher Professional Day (Jan 4 – Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -18327,7 +15407,7 @@
      "source": "Martinsville City Schools"
     },
     {
-     "id": "sch-martinsville:7750068c-ae1b-4c52-8648-d005ad92f632:2027-01-06",
+     "id": "sch-martinsville:46113b27-5907-4229-92f0-43b331f46156:2027-01-06",
      "name": "Classes Resume",
      "url": null,
      "date": "2027-01-06",
@@ -18441,7 +15521,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:8e83da5a-f176-427d-8a77-91c13601cf32:2027-01-18",
+     "id": "sch-martinsville:0e17fdc4-a56a-416e-9fde-74404b983deb:2027-01-18",
      "name": "Schools Closed: Martin Luther King, Jr. Holiday",
      "url": null,
      "date": "2027-01-18",
@@ -18612,7 +15692,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:d9405382-fea4-4cf2-9dc2-5f39717e7566:2027-02-15",
+     "id": "sch-martinsville:0dd5def3-4f0f-43bd-9529-758a541e8fe3:2027-02-15",
      "name": "No School: Parent/Teacher Conferences",
      "url": null,
      "date": "2027-02-15",
@@ -19119,7 +16199,7 @@
    ],
    "events": [
     {
-     "id": "sch-wythe:d122fca5-5f29-41ce-87b8-33aad191d360:2026-12-18",
+     "id": "sch-wythe:4412b1f8-a804-4b9a-a839-3178d58cff15:2026-12-18",
      "name": "12 p.m. Student Dismissal",
      "url": null,
      "date": "2026-12-18",
@@ -19138,7 +16218,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:0eba3eee-7642-4b49-a1b1-90eb990ab981:2026-12-18",
+     "id": "sch-wythe:7da239b0-2146-4fb0-8892-e674b957b09c:2026-12-18",
      "name": "End of Quarter 2",
      "url": null,
      "date": "2026-12-18",
@@ -19157,7 +16237,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:6f70cf4d-f905-4b84-a4cf-c18960799aaa:2026-12-21",
+     "id": "sch-wythe:80a0d2ca-f2b0-4650-8545-bd5f7cd08ba3:2026-12-21",
      "name": "Winter Break - Schools Closed (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -19176,7 +16256,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:24d559b2-9d4c-466a-94b1-c1ab962386c7:2027-01-04",
+     "id": "sch-wythe:2f7f9fbc-e8e4-48e4-89d0-57e50aaf5229:2027-01-04",
      "name": "Teacher Workday - Schools Closed",
      "url": null,
      "date": "2027-01-04",
@@ -19195,7 +16275,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:e2536534-6522-4f28-8a34-662f9c3b776a:2027-01-05",
+     "id": "sch-wythe:7ed9bbaf-d234-4bc3-82f8-c092c6a80266:2027-01-05",
      "name": "Students Return to School",
      "url": null,
      "date": "2027-01-05",
@@ -19214,7 +16294,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:ac55b279-86b5-4dcf-a3ca-7b3622a73bbf:2027-01-18",
+     "id": "sch-wythe:f3e92185-d0a1-4129-a196-3659ca13b4a1:2027-01-18",
      "name": "Martin Luther King Jr. Day - Schools Closed",
      "url": null,
      "date": "2027-01-18",
@@ -19233,7 +16313,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:e23e1f91-6eac-46b1-b5af-d8b0715dc896:2027-02-05",
+     "id": "sch-wythe:b4e35718-e68c-4332-9345-504efd6d09e3:2027-02-05",
      "name": "Quarter 3 Midterm",
      "url": null,
      "date": "2027-02-05",
@@ -19445,7 +16525,7 @@
    ],
    "events": [
     {
-     "id": "sch-cullman:7ca790ce-9098-4481-8d03-005b408205b8:2026-12-21",
+     "id": "sch-cullman:4ee6768f-ca89-45ba-8a37-1fb849dbeacf:2026-12-21",
      "name": "Christmas Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -19483,7 +16563,7 @@
      "source": "City of Cullman"
     },
     {
-     "id": "sch-cullman:22ca9894-df17-4d7d-a10a-658d5740ef87:2027-01-05",
+     "id": "sch-cullman:d9dd7927-67ca-4ffb-9b52-412f616998a7:2027-01-05",
      "name": "Students Return",
      "url": null,
      "date": "2027-01-05",
@@ -19502,7 +16582,7 @@
      "source": "Cullman County Schools"
     },
     {
-     "id": "sch-cullman:024d248d-5d5c-422c-9e2e-bb5432e0aab0:2027-01-18",
+     "id": "sch-cullman:00bd3947-d696-453e-8cf8-7c5b1d182944:2027-01-18",
      "name": "Schools & Central Office Closed- MLK Day",
      "url": null,
      "date": "2027-01-18",
@@ -19521,7 +16601,7 @@
      "source": "Cullman County Schools"
     },
     {
-     "id": "sch-cullman:3e08c065-3d52-4517-8729-376e4477bf33:2027-02-15",
+     "id": "sch-cullman:7996bf07-0b15-407e-b5e1-29679b3aff1d:2027-02-15",
      "name": "Remote Learning Day",
      "url": null,
      "date": "2027-02-15",
@@ -20029,7 +17109,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:a2bf6564-cb98-4bfb-af47-76fc9a628287:2026-12-18",
+     "id": "sch-huntsville:79a4c1a0-9b75-4b61-b677-f2eb69343d33:2026-12-18",
      "name": "Half Day for All Students",
      "url": null,
      "date": "2026-12-18",
@@ -20105,7 +17185,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:b3ee71b0-ec6b-482b-bcac-16155296565a:2026-12-21",
+     "id": "sch-huntsville:e2a2fcc6-09a2-4dc4-a8f0-507498254bc4:2026-12-21",
      "name": "Winter Holidays Observed (Teachers & Students) (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -20124,7 +17204,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:0f44f64d-b4df-4e54-b19d-e0fb9ffdfd09:2026-12-22",
+     "id": "sch-huntsville:25314ab5-95e9-49f6-9545-bd3447ca3b45:2026-12-22",
      "name": "Winter Holidays Observed (Central Office) (Dec 22 – Jan 1)",
      "url": null,
      "date": "2026-12-22",
@@ -20143,7 +17223,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:7f3bf700-eaad-4787-91c0-fc59b65d1c70:2027-01-01",
+     "id": "sch-huntsville:ccd6a766-6f67-43e1-9df0-841013a92fb6:2027-01-01",
      "name": "January Character Word(s): Respect for the Environment",
      "url": null,
      "date": "2027-01-01",
@@ -20162,7 +17242,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:81d2d50d-4e2f-4e03-9a33-2130cd9ffa52:2027-01-04",
+     "id": "sch-huntsville:d2ba349a-23f0-4c2d-be75-4b921db4084a:2027-01-04",
      "name": "Staff Development Day",
      "url": null,
      "date": "2027-01-04",
@@ -20181,7 +17261,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:39d4316a-c0bb-441f-9b03-e1e5f3003451:2027-01-05",
+     "id": "sch-huntsville:5313e62f-edeb-42b8-89e8-b16148776d57:2027-01-05",
      "name": "Students Return",
      "url": null,
      "date": "2027-01-05",
@@ -20200,7 +17280,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:4c2bdc19-f47b-47f2-a487-ade9f184212a:2027-01-12",
+     "id": "sch-huntsville:7dd6cc1b-0264-4146-9e88-be39adc5fb32:2027-01-12",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-01-12",
@@ -20219,7 +17299,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:eb87cc95-2f37-4afa-84b1-1cc814e0e27e:2027-01-18",
+     "id": "sch-huntsville:187ee2ca-250a-4b97-a501-29759fa71511:2027-01-18",
      "name": "Martin Luther King Jr. Day Observed",
      "url": null,
      "date": "2027-01-18",
@@ -20238,7 +17318,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:39235091-a886-4b0f-8d16-86d8f8b5b207:2027-01-21",
+     "id": "sch-huntsville:4a7cc313-1c98-488d-b25d-5902b8c6d780:2027-01-21",
      "name": "Parent Connections Session: Navigating the 2e Journey",
      "url": null,
      "date": "2027-01-21",
@@ -20257,7 +17337,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:d58deffd-8524-4841-9ee3-52fec8af7593:2027-01-23",
+     "id": "sch-huntsville:fc7a2742-06ab-4315-8d9c-ecc80da5751a:2027-01-23",
      "name": "2027 Curriculum Showcase",
      "url": null,
      "date": "2027-01-23",
@@ -20276,7 +17356,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:54a6e65a-8c5c-49fe-b646-a656702caefa:2027-01-26",
+     "id": "sch-huntsville:41064a14-e601-4f68-9899-b1d3a980ea2e:2027-01-26",
      "name": "Parent Connections Session: Transition Services",
      "url": null,
      "date": "2027-01-26",
@@ -20295,7 +17375,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:7914840a-7c70-426f-87d1-747b69b393a0:2027-02-01",
+     "id": "sch-huntsville:3e5246f2-bd7d-4346-906d-940b9bdf93b3:2027-02-01",
      "name": "February Character Word: Self Control",
      "url": null,
      "date": "2027-02-01",
@@ -20314,7 +17394,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:86c2dbb4-fa76-4876-b26f-fe6a3a9b8685:2027-02-09",
+     "id": "sch-huntsville:6a84d417-1d65-4de2-b899-cb0fe0255b21:2027-02-09",
      "name": "Parent Connections Session: Understanding Your Child's Vision - Why an Up-to-Date Eye Report Matters",
      "url": null,
      "date": "2027-02-09",
@@ -20333,7 +17413,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:fbeb79d8-dcb1-42bc-8d46-28d61898d098:2027-02-09",
+     "id": "sch-huntsville:7611f39c-3d1d-4422-97ca-63773a6a0829:2027-02-09",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-02-09",
@@ -20352,7 +17432,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:8c897061-ba6b-4ace-964a-4ee2f49235e9:2027-02-10",
+     "id": "sch-huntsville:07d4d797-9fc5-4d75-8d6c-9e2cdd3b4622:2027-02-10",
      "name": "Progress Reports Available",
      "url": null,
      "date": "2027-02-10",
@@ -20371,7 +17451,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:65d01fd3-ce60-49db-9543-98ea800d4a10:2027-02-15",
+     "id": "sch-huntsville:da7061ad-006a-4d27-83b6-92725f54ea29:2027-02-15",
      "name": "Presidents Day Observed",
      "url": null,
      "date": "2027-02-15",
@@ -20629,7 +17709,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:a2bf6564-cb98-4bfb-af47-76fc9a628287:2026-12-18",
+     "id": "sch-huntsville:79a4c1a0-9b75-4b61-b677-f2eb69343d33:2026-12-18",
      "name": "Half Day for All Students",
      "url": null,
      "date": "2026-12-18",
@@ -20705,7 +17785,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:b3ee71b0-ec6b-482b-bcac-16155296565a:2026-12-21",
+     "id": "sch-huntsville:e2a2fcc6-09a2-4dc4-a8f0-507498254bc4:2026-12-21",
      "name": "Winter Holidays Observed (Teachers & Students) (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -20724,7 +17804,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:0f44f64d-b4df-4e54-b19d-e0fb9ffdfd09:2026-12-22",
+     "id": "sch-huntsville:25314ab5-95e9-49f6-9545-bd3447ca3b45:2026-12-22",
      "name": "Winter Holidays Observed (Central Office) (Dec 22 – Jan 1)",
      "url": null,
      "date": "2026-12-22",
@@ -20743,7 +17823,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:7f3bf700-eaad-4787-91c0-fc59b65d1c70:2027-01-01",
+     "id": "sch-huntsville:ccd6a766-6f67-43e1-9df0-841013a92fb6:2027-01-01",
      "name": "January Character Word(s): Respect for the Environment",
      "url": null,
      "date": "2027-01-01",
@@ -20762,7 +17842,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:81d2d50d-4e2f-4e03-9a33-2130cd9ffa52:2027-01-04",
+     "id": "sch-huntsville:d2ba349a-23f0-4c2d-be75-4b921db4084a:2027-01-04",
      "name": "Staff Development Day",
      "url": null,
      "date": "2027-01-04",
@@ -20781,7 +17861,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:39d4316a-c0bb-441f-9b03-e1e5f3003451:2027-01-05",
+     "id": "sch-huntsville:5313e62f-edeb-42b8-89e8-b16148776d57:2027-01-05",
      "name": "Students Return",
      "url": null,
      "date": "2027-01-05",
@@ -20800,7 +17880,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:4c2bdc19-f47b-47f2-a487-ade9f184212a:2027-01-12",
+     "id": "sch-huntsville:7dd6cc1b-0264-4146-9e88-be39adc5fb32:2027-01-12",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-01-12",
@@ -20819,7 +17899,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:eb87cc95-2f37-4afa-84b1-1cc814e0e27e:2027-01-18",
+     "id": "sch-huntsville:187ee2ca-250a-4b97-a501-29759fa71511:2027-01-18",
      "name": "Martin Luther King Jr. Day Observed",
      "url": null,
      "date": "2027-01-18",
@@ -20838,7 +17918,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:39235091-a886-4b0f-8d16-86d8f8b5b207:2027-01-21",
+     "id": "sch-huntsville:4a7cc313-1c98-488d-b25d-5902b8c6d780:2027-01-21",
      "name": "Parent Connections Session: Navigating the 2e Journey",
      "url": null,
      "date": "2027-01-21",
@@ -20857,7 +17937,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:d58deffd-8524-4841-9ee3-52fec8af7593:2027-01-23",
+     "id": "sch-huntsville:fc7a2742-06ab-4315-8d9c-ecc80da5751a:2027-01-23",
      "name": "2027 Curriculum Showcase",
      "url": null,
      "date": "2027-01-23",
@@ -20876,7 +17956,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:54a6e65a-8c5c-49fe-b646-a656702caefa:2027-01-26",
+     "id": "sch-huntsville:41064a14-e601-4f68-9899-b1d3a980ea2e:2027-01-26",
      "name": "Parent Connections Session: Transition Services",
      "url": null,
      "date": "2027-01-26",
@@ -20895,7 +17975,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:7914840a-7c70-426f-87d1-747b69b393a0:2027-02-01",
+     "id": "sch-huntsville:3e5246f2-bd7d-4346-906d-940b9bdf93b3:2027-02-01",
      "name": "February Character Word: Self Control",
      "url": null,
      "date": "2027-02-01",
@@ -20914,7 +17994,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:86c2dbb4-fa76-4876-b26f-fe6a3a9b8685:2027-02-09",
+     "id": "sch-huntsville:6a84d417-1d65-4de2-b899-cb0fe0255b21:2027-02-09",
      "name": "Parent Connections Session: Understanding Your Child's Vision - Why an Up-to-Date Eye Report Matters",
      "url": null,
      "date": "2027-02-09",
@@ -20933,7 +18013,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:fbeb79d8-dcb1-42bc-8d46-28d61898d098:2027-02-09",
+     "id": "sch-huntsville:7611f39c-3d1d-4422-97ca-63773a6a0829:2027-02-09",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-02-09",
@@ -20952,7 +18032,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:8c897061-ba6b-4ace-964a-4ee2f49235e9:2027-02-10",
+     "id": "sch-huntsville:07d4d797-9fc5-4d75-8d6c-9e2cdd3b4622:2027-02-10",
      "name": "Progress Reports Available",
      "url": null,
      "date": "2027-02-10",
@@ -20971,7 +18051,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:65d01fd3-ce60-49db-9543-98ea800d4a10:2027-02-15",
+     "id": "sch-huntsville:da7061ad-006a-4d27-83b6-92725f54ea29:2027-02-15",
      "name": "Presidents Day Observed",
      "url": null,
      "date": "2027-02-15",
@@ -21056,7 +18136,7 @@
    ],
    "events": [
     {
-     "id": "sch-charles:bfe5f955-19ef-439a-9922-e15dbb173eb6:2026-12-21",
+     "id": "sch-charles:0bc3fd76-6cb2-47e2-99d7-3ffd135ac6ae:2026-12-21",
      "name": "First day of winter",
      "url": null,
      "date": "2026-12-21",
@@ -21075,8 +18155,8 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:daa83899-19dd-410e-86ce-f13a88b1fdc8:2026-12-21",
-     "name": "Winter break - Schools closed",
+     "id": "sch-charles:f61ea707-5f8c-4693-bbce-d15a47fd76a7:2026-12-21",
+     "name": "Winter break - Schools closed (through Dec 23)",
      "url": null,
      "date": "2026-12-21",
      "time": null,
@@ -21094,45 +18174,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:99db65c8-6a44-4c80-a524-7656b44c856f:2026-12-22",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:e03c3940-2963-4d7b-b081-93de5cc478c0:2026-12-23",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:0151af04-aedc-42c0-883f-bbc2d36d518f:2026-12-24",
+     "id": "sch-charles:f82323d7-0386-4b95-a0fb-5d7ed6790d1c:2026-12-24",
      "name": "Christmas Eve - Schools/offices closed",
      "url": null,
      "date": "2026-12-24",
@@ -21151,7 +18193,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:1dbf79ab-42a7-49de-bea7-cb433033c13f:2026-12-25",
+     "id": "sch-charles:597b4717-99dd-418d-ac0c-96aa2ee3f497:2026-12-25",
      "name": "Christmas - Schools/offices closed",
      "url": null,
      "date": "2026-12-25",
@@ -21170,7 +18212,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5ff3634a-6ce6-4b88-8de8-4948c7fec06e:2026-12-26",
+     "id": "sch-charles:0d8ce9e3-aa20-42a2-95a8-18382942ae03:2026-12-26",
      "name": "Kwanzaa (Dec. 26 - Jan. 1)",
      "url": null,
      "date": "2026-12-26",
@@ -21189,8 +18231,8 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:7fe8d834-a7c6-4d92-be69-0a5b861efa4d:2026-12-28",
-     "name": "Winter break - Schools closed",
+     "id": "sch-charles:f08937a0-d33c-4ade-aa0f-bd4ba3370dc2:2026-12-28",
+     "name": "Winter break - Schools closed (through Dec 30)",
      "url": null,
      "date": "2026-12-28",
      "time": null,
@@ -21208,45 +18250,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4ba1a849-c0af-44c7-918a-ba602e73dea0:2026-12-29",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:4e40a5eb-4583-4195-8856-a798eb858a5e:2026-12-30",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:ce854cea-2e6d-4978-b6c7-fb8ce5cdb2d4:2026-12-31",
+     "id": "sch-charles:7a467158-0349-4acf-9165-2adf5be74946:2026-12-31",
      "name": "New Year's Eve - Schools closed",
      "url": null,
      "date": "2026-12-31",
@@ -21265,7 +18269,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:d1d55c0d-a0bf-4cea-bdeb-4ec14f1dc959:2027-01-01",
+     "id": "sch-charles:8f593741-31ba-450e-b9ea-9c4918879ab2:2027-01-01",
      "name": "New Year's Day - Schools/offices closed",
      "url": null,
      "date": "2027-01-01",
@@ -21284,7 +18288,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9ddcb074-0179-4afe-b1a5-213fe7a1c6bb:2027-01-04",
+     "id": "sch-charles:fb7dd026-5ca3-4437-828e-8934d8f2d1d3:2027-01-04",
      "name": "Winter i-Ready assessments begin (through Feb. 5)",
      "url": null,
      "date": "2027-01-04",
@@ -21303,7 +18307,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4174d3e0-2afe-4303-bbb8-29e911ee57af:2027-01-04",
+     "id": "sch-charles:da9a1ce8-3453-4883-83d4-8176337de7c1:2027-01-04",
      "name": "Winter Star assessments begin (through Feb. 11)",
      "url": null,
      "date": "2027-01-04",
@@ -21322,7 +18326,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e68f305e-0194-4019-b16c-1217cd043861:2027-01-05",
+     "id": "sch-charles:8b04c50a-ea80-4bd4-a5d2-25c7a9265fb9:2027-01-05",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-05",
@@ -21341,7 +18345,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:47c12ec2-0bad-4fdf-9bfe-88d306a352bc:2027-01-06",
+     "id": "sch-charles:83e5f40c-a13f-4e82-a2f7-b26c46e78236:2027-01-06",
      "name": "English Language Proficiency Assessment begins (through March 3)",
      "url": null,
      "date": "2027-01-06",
@@ -21360,7 +18364,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:fa65e31d-6256-4c46-a194-2d45ed60649a:2027-01-06",
+     "id": "sch-charles:4055ab35-752b-491e-bfc9-b2aaf1594817:2027-01-06",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-01-06",
@@ -21379,7 +18383,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2319684e-9fb8-499e-a0f8-8aca9e2af41c:2027-01-07",
+     "id": "sch-charles:d8742d38-d73a-48df-a4ed-a374b3b89e00:2027-01-07",
      "name": "SMOB virtual town hall, 6 p.m.",
      "url": null,
      "date": "2027-01-07",
@@ -21398,8 +18402,8 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f20d1489-4a88-4177-9c99-b3fff60546fa:2027-01-08",
-     "name": "Tri-County Orchestra rehearsal",
+     "id": "sch-charles:2727c4e9-9969-4231-aa0e-0a6a2b68f23d:2027-01-08",
+     "name": "Tri-County Orchestra rehearsal (through Jan 9)",
      "url": null,
      "date": "2027-01-08",
      "time": null,
@@ -21417,7 +18421,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3649ba43-07bb-41d9-b61f-928b60c90ff3:2027-01-09",
+     "id": "sch-charles:5d3cb327-8ef5-4208-a3ca-e3a1bc4146c0:2027-01-09",
      "name": "Choir Instant Concert @ Westlake",
      "url": null,
      "date": "2027-01-09",
@@ -21436,7 +18440,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b3879625-56ae-49ef-851b-65dbb14af8e9:2027-01-09",
+     "id": "sch-charles:5560e4b2-47a1-4bf4-9f7a-18c0156e646d:2027-01-09",
      "name": "Destination Imagination Blue Crab Instant Challenge Day",
      "url": null,
      "date": "2027-01-09",
@@ -21455,26 +18459,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:390b93aa-493c-4b89-b23c-398d4d38ef81:2027-01-09",
-     "name": "Tri-County Orchestra rehearsal",
-     "url": null,
-     "date": "2027-01-09",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:4cc5a9df-6363-4ad6-a632-044de1480e29:2027-01-10",
+     "id": "sch-charles:9ac6d09b-c208-4663-96d8-70d169ef48ec:2027-01-10",
      "name": "Tri-County Orchestra concert, 2 p.m. @ Calvert HS",
      "url": null,
      "date": "2027-01-10",
@@ -21493,7 +18478,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6604ff97-134b-4526-bd2d-1167ff2e5049:2027-01-12",
+     "id": "sch-charles:612b1f92-6daa-4adc-8c37-68976f56832b:2027-01-12",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-12",
@@ -21512,7 +18497,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f529217b-35e4-40dd-a99f-ba4948a6f8b7:2027-01-13",
+     "id": "sch-charles:d53b236c-15aa-466d-87cd-001c45578f82:2027-01-13",
      "name": "Special Education: Building Focus: ADHD",
      "url": null,
      "date": "2027-01-13",
@@ -21531,7 +18516,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:bfb1a04d-d303-4426-a593-c8e4446110ac:2027-01-14",
+     "id": "sch-charles:e4da44dc-2b8b-4128-b74d-c729fa632043:2027-01-14",
      "name": "2027 Charles County Scholarship Fair",
      "url": null,
      "date": "2027-01-14",
@@ -21550,7 +18535,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:dfa1a98a-20fb-4cca-9ff7-07cf2f47fcc8:2027-01-18",
+     "id": "sch-charles:3f4f8480-8239-411f-bbdb-f5603d26f981:2027-01-18",
      "name": "Dr. Martin Luther King Jr. Birthday observed - Schools/offices closed",
      "url": null,
      "date": "2027-01-18",
@@ -21569,7 +18554,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a87f224f-6c11-4dcd-8f7f-fa5c329a5deb:2027-01-19",
+     "id": "sch-charles:0770ee9a-dc64-47b8-a275-29390f37f5c7:2027-01-19",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-19",
@@ -21588,7 +18573,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2f9fc814-8228-4da8-bd19-f218eab025a1:2027-01-19",
+     "id": "sch-charles:87441ba9-9ee0-49cc-ba89-2253c82ac904:2027-01-19",
      "name": "Seventh-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-19",
@@ -21607,7 +18592,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:d0718090-ec3c-41b9-8980-7a30b7d2a58c:2027-01-21",
+     "id": "sch-charles:103e2c68-fda1-4ba0-b627-af9087f6de27:2027-01-21",
      "name": "Eighth-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-21",
@@ -21626,7 +18611,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b73a8a51-506f-499c-8a34-34a2b54a4ac3:2027-01-22",
+     "id": "sch-charles:fb946ae3-8e4c-4c35-bf4c-072c7388dc28:2027-01-22",
      "name": "Maryland Thespian Festival (March 22-23)",
      "url": null,
      "date": "2027-01-22",
@@ -21645,7 +18630,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:50fb1bed-214f-467d-8952-1bb9e53470cf:2027-01-22",
+     "id": "sch-charles:fc4ee935-f34d-4b0e-8329-07f5c654facd:2027-01-22",
      "name": "Semester Break - Schools closed for students only",
      "url": null,
      "date": "2027-01-22",
@@ -21664,7 +18649,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:825ac4ee-2015-420d-bede-a8cbd47f15d3:2027-01-23",
+     "id": "sch-charles:4e6d44a2-67a5-4162-a0c1-a8cf4f6e30b4:2027-01-23",
      "name": "VEX IQ Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-23",
@@ -21683,7 +18668,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:eb73dd50-ff76-4604-a242-df2cc72ab80f:2027-01-25",
+     "id": "sch-charles:dbfe04a3-3984-4cc1-baa3-10f3485d2029:2027-01-25",
      "name": "HS math team meet",
      "url": null,
      "date": "2027-01-25",
@@ -21702,7 +18687,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:73996321-afd6-4230-ad97-6bbf8daff12a:2027-01-25",
+     "id": "sch-charles:0d01fa1b-6b5c-4def-8bf5-32eebf5ff926:2027-01-25",
      "name": "NAEP (Grade 8 science pilot) assessment begins (through March 19)",
      "url": null,
      "date": "2027-01-25",
@@ -21721,7 +18706,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e56da964-a591-4674-ab45-bcf104538129:2027-01-26",
+     "id": "sch-charles:0cd493a4-e542-4704-921c-f72d0383085a:2027-01-26",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-26",
@@ -21740,7 +18725,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9126aa6b-30a3-4af8-be92-5c5d4529a4d2:2027-01-27",
+     "id": "sch-charles:ece9306a-b94d-40fb-95a6-daf0aab2476a:2027-01-27",
      "name": "MSP Polar Plunge @ Sandy Point State Park",
      "url": null,
      "date": "2027-01-27",
@@ -21759,7 +18744,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:bbaee99c-a680-4de7-9aad-ca4a297ebf6d:2027-01-28",
+     "id": "sch-charles:1e4ca6af-8ec6-41e2-aa71-33c64d31c2e6:2027-01-28",
      "name": "Two-hour early dismissal for students",
      "url": null,
      "date": "2027-01-28",
@@ -21778,7 +18763,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:57c46fcb-63c8-43b6-a6d1-ca7022be72b0:2027-01-30",
+     "id": "sch-charles:6da5b327-239e-4323-bc29-8f031a9a8bea:2027-01-30",
      "name": "Elementary Band and Strings Instant Concert @ St. Charles",
      "url": null,
      "date": "2027-01-30",
@@ -21797,7 +18782,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5bbddf88-5ef5-47a4-ab12-db7c04fc4beb:2027-01-30",
+     "id": "sch-charles:22a029c6-0e71-46e9-b9ce-47a38f1d2d2d:2027-01-30",
      "name": "MASC Legislative Session",
      "url": null,
      "date": "2027-01-30",
@@ -21816,7 +18801,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:36b20220-e9cf-4a6c-a556-978a5a95cf56:2027-01-30",
+     "id": "sch-charles:29884118-ea08-4306-bdd6-989989cde97d:2027-01-30",
      "name": "SkillsUSA regional competition @ North Point, Stethem",
      "url": null,
      "date": "2027-01-30",
@@ -21835,7 +18820,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:7f6890d1-357a-4f17-b1fa-674172330ee8:2027-01-30",
+     "id": "sch-charles:9e6d7419-3f59-44f8-b92f-67ea33bcd967:2027-01-30",
      "name": "VEX V5 Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-30",
@@ -21854,7 +18839,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:44511623-5f88-4124-acd9-8897cfe98468:2027-02-01",
+     "id": "sch-charles:2aac7fc7-5a6b-4e8b-848c-4d648254d0de:2027-02-01",
      "name": "National Freedom Day",
      "url": null,
      "date": "2027-02-01",
@@ -21873,7 +18858,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:406da3a9-aa37-4a27-8668-205b1b6c5746:2027-02-02",
+     "id": "sch-charles:1662554c-4d6f-49ce-bef3-09055033f020:2027-02-02",
      "name": "Elementary All-County Chorus concert, 6:30 p.m. @ North Point",
      "url": null,
      "date": "2027-02-02",
@@ -21892,7 +18877,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:95274ec3-678a-4f0a-906b-fb7dfd634795:2027-02-02",
+     "id": "sch-charles:93de455f-2b15-4542-b837-7f3faed20ca2:2027-02-02",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-02-02",
@@ -21911,7 +18896,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:78f772b6-855f-46ad-8755-3ee4013508e1:2027-02-02",
+     "id": "sch-charles:af6a8e93-4b33-472d-856d-b89eb7cfd95e:2027-02-02",
      "name": "Groundhog Day",
      "url": null,
      "date": "2027-02-02",
@@ -21930,7 +18915,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:177d2898-d29c-4efb-be7c-3aea1c3ce0ce:2027-02-03",
+     "id": "sch-charles:c7caee40-2ee0-42ea-aa84-2b558e0290ff:2027-02-03",
      "name": "Spanish speaking Parent Advocacy Group",
      "url": null,
      "date": "2027-02-03",
@@ -21949,7 +18934,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:655fb5c2-b1a0-4208-9c8d-30fbc4965de7:2027-02-03",
+     "id": "sch-charles:95a15c9f-a09e-49b6-b690-b5ce5d64a87a:2027-02-03",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-02-03",
@@ -21968,7 +18953,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3ce4cd76-cf31-4432-bede-e35620c30237:2027-02-06",
+     "id": "sch-charles:8de01ca1-6b17-4b16-8e1a-e630005eceb1:2027-02-06",
      "name": "CCPS Winter Chess Tournament @ Lackey",
      "url": null,
      "date": "2027-02-06",
@@ -21987,7 +18972,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b0ad7934-4c37-4f71-b7c5-cc394bd43a08:2027-02-06",
+     "id": "sch-charles:58999820-f3bc-4d96-9ee0-c0785d2b22e0:2027-02-06",
      "name": "Tri-County Math Counts event",
      "url": null,
      "date": "2027-02-06",
@@ -22006,7 +18991,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:79daca3c-d246-4b80-8e73-066ff4eaf604:2027-02-07",
+     "id": "sch-charles:64c105e0-b4d1-475a-b02e-f6eed8977a63:2027-02-07",
      "name": "National Girls and Women in Sports Day",
      "url": null,
      "date": "2027-02-07",
@@ -22025,7 +19010,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:d6822e9b-ddf4-470a-8527-da1965377b58:2027-02-08",
+     "id": "sch-charles:78f3c7f0-999c-4820-9155-8ed9b68836e1:2027-02-08",
      "name": "First day of Ramadan",
      "url": null,
      "date": "2027-02-08",
@@ -22044,7 +19029,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:207a6dab-60d3-466f-9d34-63651ac3aaeb:2027-02-10",
+     "id": "sch-charles:935dfe9d-fb05-4e6c-8425-8244d8061595:2027-02-10",
      "name": "100th day of school",
      "url": null,
      "date": "2027-02-10",
@@ -22063,7 +19048,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2c5619b8-b1ae-40bd-b1f2-8bfd248f8d21:2027-02-11",
+     "id": "sch-charles:40d1717a-da34-4531-9cf9-c645cde92235:2027-02-11",
      "name": "International Day of Women and Girls in Science",
      "url": null,
      "date": "2027-02-11",
@@ -22082,7 +19067,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b325e0cf-fd87-4279-bdb8-d898fa7f7c21:2027-02-12",
+     "id": "sch-charles:6d044532-b7ff-48c8-94f9-2a918a9e4364:2027-02-12",
      "name": "Parent/teacher conferences - Schools closed for students only",
      "url": null,
      "date": "2027-02-12",
@@ -22101,7 +19086,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4ba13247-b8f4-41c1-8844-d1044b014b77:2027-02-14",
+     "id": "sch-charles:40818047-79d0-4196-b2e8-95efbf6f0632:2027-02-14",
      "name": "Valentine's Day",
      "url": null,
      "date": "2027-02-14",
@@ -22120,7 +19105,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f69c2d16-9c5e-48e3-8f24-361a578acb72:2027-02-15",
+     "id": "sch-charles:6942df4b-da29-4b97-b55f-50d0efed152d:2027-02-15",
      "name": "National School Resource Officer Day",
      "url": null,
      "date": "2027-02-15",
@@ -22139,7 +19124,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:591c9e36-8af7-43be-85ed-2c016f82b472:2027-02-15",
+     "id": "sch-charles:62d6c7e6-0372-4629-a8d4-82d5d20f7cfb:2027-02-15",
      "name": "Presidents Day - Schools/offices closed",
      "url": null,
      "date": "2027-02-15",
@@ -22488,7 +19473,7 @@
    ],
    "events": [
     {
-     "id": "sch-charles:bfe5f955-19ef-439a-9922-e15dbb173eb6:2026-12-21",
+     "id": "sch-charles:0bc3fd76-6cb2-47e2-99d7-3ffd135ac6ae:2026-12-21",
      "name": "First day of winter",
      "url": null,
      "date": "2026-12-21",
@@ -22507,8 +19492,8 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:daa83899-19dd-410e-86ce-f13a88b1fdc8:2026-12-21",
-     "name": "Winter break - Schools closed",
+     "id": "sch-charles:f61ea707-5f8c-4693-bbce-d15a47fd76a7:2026-12-21",
+     "name": "Winter break - Schools closed (through Dec 23)",
      "url": null,
      "date": "2026-12-21",
      "time": null,
@@ -22526,45 +19511,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:99db65c8-6a44-4c80-a524-7656b44c856f:2026-12-22",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-22",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:e03c3940-2963-4d7b-b081-93de5cc478c0:2026-12-23",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-23",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:0151af04-aedc-42c0-883f-bbc2d36d518f:2026-12-24",
+     "id": "sch-charles:f82323d7-0386-4b95-a0fb-5d7ed6790d1c:2026-12-24",
      "name": "Christmas Eve - Schools/offices closed",
      "url": null,
      "date": "2026-12-24",
@@ -22583,7 +19530,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:1dbf79ab-42a7-49de-bea7-cb433033c13f:2026-12-25",
+     "id": "sch-charles:597b4717-99dd-418d-ac0c-96aa2ee3f497:2026-12-25",
      "name": "Christmas - Schools/offices closed",
      "url": null,
      "date": "2026-12-25",
@@ -22602,7 +19549,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5ff3634a-6ce6-4b88-8de8-4948c7fec06e:2026-12-26",
+     "id": "sch-charles:0d8ce9e3-aa20-42a2-95a8-18382942ae03:2026-12-26",
      "name": "Kwanzaa (Dec. 26 - Jan. 1)",
      "url": null,
      "date": "2026-12-26",
@@ -22621,8 +19568,8 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:7fe8d834-a7c6-4d92-be69-0a5b861efa4d:2026-12-28",
-     "name": "Winter break - Schools closed",
+     "id": "sch-charles:f08937a0-d33c-4ade-aa0f-bd4ba3370dc2:2026-12-28",
+     "name": "Winter break - Schools closed (through Dec 30)",
      "url": null,
      "date": "2026-12-28",
      "time": null,
@@ -22640,45 +19587,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4ba1a849-c0af-44c7-918a-ba602e73dea0:2026-12-29",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-29",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:4e40a5eb-4583-4195-8856-a798eb858a5e:2026-12-30",
-     "name": "Winter break - Schools closed",
-     "url": null,
-     "date": "2026-12-30",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 3,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:ce854cea-2e6d-4978-b6c7-fb8ce5cdb2d4:2026-12-31",
+     "id": "sch-charles:7a467158-0349-4acf-9165-2adf5be74946:2026-12-31",
      "name": "New Year's Eve - Schools closed",
      "url": null,
      "date": "2026-12-31",
@@ -22697,7 +19606,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:d1d55c0d-a0bf-4cea-bdeb-4ec14f1dc959:2027-01-01",
+     "id": "sch-charles:8f593741-31ba-450e-b9ea-9c4918879ab2:2027-01-01",
      "name": "New Year's Day - Schools/offices closed",
      "url": null,
      "date": "2027-01-01",
@@ -22716,7 +19625,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9ddcb074-0179-4afe-b1a5-213fe7a1c6bb:2027-01-04",
+     "id": "sch-charles:fb7dd026-5ca3-4437-828e-8934d8f2d1d3:2027-01-04",
      "name": "Winter i-Ready assessments begin (through Feb. 5)",
      "url": null,
      "date": "2027-01-04",
@@ -22735,7 +19644,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4174d3e0-2afe-4303-bbb8-29e911ee57af:2027-01-04",
+     "id": "sch-charles:da9a1ce8-3453-4883-83d4-8176337de7c1:2027-01-04",
      "name": "Winter Star assessments begin (through Feb. 11)",
      "url": null,
      "date": "2027-01-04",
@@ -22754,7 +19663,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e68f305e-0194-4019-b16c-1217cd043861:2027-01-05",
+     "id": "sch-charles:8b04c50a-ea80-4bd4-a5d2-25c7a9265fb9:2027-01-05",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-05",
@@ -22773,7 +19682,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:47c12ec2-0bad-4fdf-9bfe-88d306a352bc:2027-01-06",
+     "id": "sch-charles:83e5f40c-a13f-4e82-a2f7-b26c46e78236:2027-01-06",
      "name": "English Language Proficiency Assessment begins (through March 3)",
      "url": null,
      "date": "2027-01-06",
@@ -22792,7 +19701,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:fa65e31d-6256-4c46-a194-2d45ed60649a:2027-01-06",
+     "id": "sch-charles:4055ab35-752b-491e-bfc9-b2aaf1594817:2027-01-06",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-01-06",
@@ -22811,7 +19720,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2319684e-9fb8-499e-a0f8-8aca9e2af41c:2027-01-07",
+     "id": "sch-charles:d8742d38-d73a-48df-a4ed-a374b3b89e00:2027-01-07",
      "name": "SMOB virtual town hall, 6 p.m.",
      "url": null,
      "date": "2027-01-07",
@@ -22830,8 +19739,8 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f20d1489-4a88-4177-9c99-b3fff60546fa:2027-01-08",
-     "name": "Tri-County Orchestra rehearsal",
+     "id": "sch-charles:2727c4e9-9969-4231-aa0e-0a6a2b68f23d:2027-01-08",
+     "name": "Tri-County Orchestra rehearsal (through Jan 9)",
      "url": null,
      "date": "2027-01-08",
      "time": null,
@@ -22849,7 +19758,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3649ba43-07bb-41d9-b61f-928b60c90ff3:2027-01-09",
+     "id": "sch-charles:5d3cb327-8ef5-4208-a3ca-e3a1bc4146c0:2027-01-09",
      "name": "Choir Instant Concert @ Westlake",
      "url": null,
      "date": "2027-01-09",
@@ -22868,7 +19777,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b3879625-56ae-49ef-851b-65dbb14af8e9:2027-01-09",
+     "id": "sch-charles:5560e4b2-47a1-4bf4-9f7a-18c0156e646d:2027-01-09",
      "name": "Destination Imagination Blue Crab Instant Challenge Day",
      "url": null,
      "date": "2027-01-09",
@@ -22887,26 +19796,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:390b93aa-493c-4b89-b23c-398d4d38ef81:2027-01-09",
-     "name": "Tri-County Orchestra rehearsal",
-     "url": null,
-     "date": "2027-01-09",
-     "time": null,
-     "dateTBA": false,
-     "status": null,
-     "segment": "Schools",
-     "genre": null,
-     "venue": null,
-     "venueAddress": null,
-     "distanceMiles": null,
-     "priceMin": null,
-     "priceMax": null,
-     "image": null,
-     "draw": 1,
-     "source": "Charles County Public Schools"
-    },
-    {
-     "id": "sch-charles:4cc5a9df-6363-4ad6-a632-044de1480e29:2027-01-10",
+     "id": "sch-charles:9ac6d09b-c208-4663-96d8-70d169ef48ec:2027-01-10",
      "name": "Tri-County Orchestra concert, 2 p.m. @ Calvert HS",
      "url": null,
      "date": "2027-01-10",
@@ -22925,7 +19815,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6604ff97-134b-4526-bd2d-1167ff2e5049:2027-01-12",
+     "id": "sch-charles:612b1f92-6daa-4adc-8c37-68976f56832b:2027-01-12",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-12",
@@ -22944,7 +19834,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f529217b-35e4-40dd-a99f-ba4948a6f8b7:2027-01-13",
+     "id": "sch-charles:d53b236c-15aa-466d-87cd-001c45578f82:2027-01-13",
      "name": "Special Education: Building Focus: ADHD",
      "url": null,
      "date": "2027-01-13",
@@ -22963,7 +19853,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:bfb1a04d-d303-4426-a593-c8e4446110ac:2027-01-14",
+     "id": "sch-charles:e4da44dc-2b8b-4128-b74d-c729fa632043:2027-01-14",
      "name": "2027 Charles County Scholarship Fair",
      "url": null,
      "date": "2027-01-14",
@@ -22982,7 +19872,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:dfa1a98a-20fb-4cca-9ff7-07cf2f47fcc8:2027-01-18",
+     "id": "sch-charles:3f4f8480-8239-411f-bbdb-f5603d26f981:2027-01-18",
      "name": "Dr. Martin Luther King Jr. Birthday observed - Schools/offices closed",
      "url": null,
      "date": "2027-01-18",
@@ -23001,7 +19891,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a87f224f-6c11-4dcd-8f7f-fa5c329a5deb:2027-01-19",
+     "id": "sch-charles:0770ee9a-dc64-47b8-a275-29390f37f5c7:2027-01-19",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-19",
@@ -23020,7 +19910,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2f9fc814-8228-4da8-bd19-f218eab025a1:2027-01-19",
+     "id": "sch-charles:87441ba9-9ee0-49cc-ba89-2253c82ac904:2027-01-19",
      "name": "Seventh-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-19",
@@ -23039,7 +19929,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:d0718090-ec3c-41b9-8980-7a30b7d2a58c:2027-01-21",
+     "id": "sch-charles:103e2c68-fda1-4ba0-b627-af9087f6de27:2027-01-21",
      "name": "Eighth-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-21",
@@ -23058,7 +19948,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b73a8a51-506f-499c-8a34-34a2b54a4ac3:2027-01-22",
+     "id": "sch-charles:fb946ae3-8e4c-4c35-bf4c-072c7388dc28:2027-01-22",
      "name": "Maryland Thespian Festival (March 22-23)",
      "url": null,
      "date": "2027-01-22",
@@ -23077,7 +19967,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:50fb1bed-214f-467d-8952-1bb9e53470cf:2027-01-22",
+     "id": "sch-charles:fc4ee935-f34d-4b0e-8329-07f5c654facd:2027-01-22",
      "name": "Semester Break - Schools closed for students only",
      "url": null,
      "date": "2027-01-22",
@@ -23096,7 +19986,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:825ac4ee-2015-420d-bede-a8cbd47f15d3:2027-01-23",
+     "id": "sch-charles:4e6d44a2-67a5-4162-a0c1-a8cf4f6e30b4:2027-01-23",
      "name": "VEX IQ Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-23",
@@ -23115,7 +20005,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:eb73dd50-ff76-4604-a242-df2cc72ab80f:2027-01-25",
+     "id": "sch-charles:dbfe04a3-3984-4cc1-baa3-10f3485d2029:2027-01-25",
      "name": "HS math team meet",
      "url": null,
      "date": "2027-01-25",
@@ -23134,7 +20024,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:73996321-afd6-4230-ad97-6bbf8daff12a:2027-01-25",
+     "id": "sch-charles:0d01fa1b-6b5c-4def-8bf5-32eebf5ff926:2027-01-25",
      "name": "NAEP (Grade 8 science pilot) assessment begins (through March 19)",
      "url": null,
      "date": "2027-01-25",
@@ -23153,7 +20043,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e56da964-a591-4674-ab45-bcf104538129:2027-01-26",
+     "id": "sch-charles:0cd493a4-e542-4704-921c-f72d0383085a:2027-01-26",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-26",
@@ -23172,7 +20062,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9126aa6b-30a3-4af8-be92-5c5d4529a4d2:2027-01-27",
+     "id": "sch-charles:ece9306a-b94d-40fb-95a6-daf0aab2476a:2027-01-27",
      "name": "MSP Polar Plunge @ Sandy Point State Park",
      "url": null,
      "date": "2027-01-27",
@@ -23191,7 +20081,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:bbaee99c-a680-4de7-9aad-ca4a297ebf6d:2027-01-28",
+     "id": "sch-charles:1e4ca6af-8ec6-41e2-aa71-33c64d31c2e6:2027-01-28",
      "name": "Two-hour early dismissal for students",
      "url": null,
      "date": "2027-01-28",
@@ -23210,7 +20100,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:57c46fcb-63c8-43b6-a6d1-ca7022be72b0:2027-01-30",
+     "id": "sch-charles:6da5b327-239e-4323-bc29-8f031a9a8bea:2027-01-30",
      "name": "Elementary Band and Strings Instant Concert @ St. Charles",
      "url": null,
      "date": "2027-01-30",
@@ -23229,7 +20119,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5bbddf88-5ef5-47a4-ab12-db7c04fc4beb:2027-01-30",
+     "id": "sch-charles:22a029c6-0e71-46e9-b9ce-47a38f1d2d2d:2027-01-30",
      "name": "MASC Legislative Session",
      "url": null,
      "date": "2027-01-30",
@@ -23248,7 +20138,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:36b20220-e9cf-4a6c-a556-978a5a95cf56:2027-01-30",
+     "id": "sch-charles:29884118-ea08-4306-bdd6-989989cde97d:2027-01-30",
      "name": "SkillsUSA regional competition @ North Point, Stethem",
      "url": null,
      "date": "2027-01-30",
@@ -23267,7 +20157,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:7f6890d1-357a-4f17-b1fa-674172330ee8:2027-01-30",
+     "id": "sch-charles:9e6d7419-3f59-44f8-b92f-67ea33bcd967:2027-01-30",
      "name": "VEX V5 Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-30",
@@ -23286,7 +20176,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:44511623-5f88-4124-acd9-8897cfe98468:2027-02-01",
+     "id": "sch-charles:2aac7fc7-5a6b-4e8b-848c-4d648254d0de:2027-02-01",
      "name": "National Freedom Day",
      "url": null,
      "date": "2027-02-01",
@@ -23305,7 +20195,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:406da3a9-aa37-4a27-8668-205b1b6c5746:2027-02-02",
+     "id": "sch-charles:1662554c-4d6f-49ce-bef3-09055033f020:2027-02-02",
      "name": "Elementary All-County Chorus concert, 6:30 p.m. @ North Point",
      "url": null,
      "date": "2027-02-02",
@@ -23324,7 +20214,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:95274ec3-678a-4f0a-906b-fb7dfd634795:2027-02-02",
+     "id": "sch-charles:93de455f-2b15-4542-b837-7f3faed20ca2:2027-02-02",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-02-02",
@@ -23343,7 +20233,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:78f772b6-855f-46ad-8755-3ee4013508e1:2027-02-02",
+     "id": "sch-charles:af6a8e93-4b33-472d-856d-b89eb7cfd95e:2027-02-02",
      "name": "Groundhog Day",
      "url": null,
      "date": "2027-02-02",
@@ -23362,7 +20252,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:177d2898-d29c-4efb-be7c-3aea1c3ce0ce:2027-02-03",
+     "id": "sch-charles:c7caee40-2ee0-42ea-aa84-2b558e0290ff:2027-02-03",
      "name": "Spanish speaking Parent Advocacy Group",
      "url": null,
      "date": "2027-02-03",
@@ -23381,7 +20271,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:655fb5c2-b1a0-4208-9c8d-30fbc4965de7:2027-02-03",
+     "id": "sch-charles:95a15c9f-a09e-49b6-b690-b5ce5d64a87a:2027-02-03",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-02-03",
@@ -23400,7 +20290,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3ce4cd76-cf31-4432-bede-e35620c30237:2027-02-06",
+     "id": "sch-charles:8de01ca1-6b17-4b16-8e1a-e630005eceb1:2027-02-06",
      "name": "CCPS Winter Chess Tournament @ Lackey",
      "url": null,
      "date": "2027-02-06",
@@ -23419,7 +20309,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b0ad7934-4c37-4f71-b7c5-cc394bd43a08:2027-02-06",
+     "id": "sch-charles:58999820-f3bc-4d96-9ee0-c0785d2b22e0:2027-02-06",
      "name": "Tri-County Math Counts event",
      "url": null,
      "date": "2027-02-06",
@@ -23438,7 +20328,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:79daca3c-d246-4b80-8e73-066ff4eaf604:2027-02-07",
+     "id": "sch-charles:64c105e0-b4d1-475a-b02e-f6eed8977a63:2027-02-07",
      "name": "National Girls and Women in Sports Day",
      "url": null,
      "date": "2027-02-07",
@@ -23457,7 +20347,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:d6822e9b-ddf4-470a-8527-da1965377b58:2027-02-08",
+     "id": "sch-charles:78f3c7f0-999c-4820-9155-8ed9b68836e1:2027-02-08",
      "name": "First day of Ramadan",
      "url": null,
      "date": "2027-02-08",
@@ -23476,7 +20366,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:207a6dab-60d3-466f-9d34-63651ac3aaeb:2027-02-10",
+     "id": "sch-charles:935dfe9d-fb05-4e6c-8425-8244d8061595:2027-02-10",
      "name": "100th day of school",
      "url": null,
      "date": "2027-02-10",
@@ -23495,7 +20385,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2c5619b8-b1ae-40bd-b1f2-8bfd248f8d21:2027-02-11",
+     "id": "sch-charles:40d1717a-da34-4531-9cf9-c645cde92235:2027-02-11",
      "name": "International Day of Women and Girls in Science",
      "url": null,
      "date": "2027-02-11",
@@ -23514,7 +20404,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:b325e0cf-fd87-4279-bdb8-d898fa7f7c21:2027-02-12",
+     "id": "sch-charles:6d044532-b7ff-48c8-94f9-2a918a9e4364:2027-02-12",
      "name": "Parent/teacher conferences - Schools closed for students only",
      "url": null,
      "date": "2027-02-12",
@@ -23533,7 +20423,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4ba13247-b8f4-41c1-8844-d1044b014b77:2027-02-14",
+     "id": "sch-charles:40818047-79d0-4196-b2e8-95efbf6f0632:2027-02-14",
      "name": "Valentine's Day",
      "url": null,
      "date": "2027-02-14",
@@ -23552,7 +20442,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f69c2d16-9c5e-48e3-8f24-361a578acb72:2027-02-15",
+     "id": "sch-charles:6942df4b-da29-4b97-b55f-50d0efed152d:2027-02-15",
      "name": "National School Resource Officer Day",
      "url": null,
      "date": "2027-02-15",
@@ -23571,7 +20461,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:591c9e36-8af7-43be-85ed-2c016f82b472:2027-02-15",
+     "id": "sch-charles:62d6c7e6-0372-4629-a8d4-82d5d20f7cfb:2027-02-15",
      "name": "Presidents Day - Schools/offices closed",
      "url": null,
      "date": "2027-02-15",
