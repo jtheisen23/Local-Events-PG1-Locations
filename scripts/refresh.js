@@ -1,52 +1,102 @@
 #!/usr/bin/env node
-// Daily job: geocode each restaurant and save upcoming nearby events
-// to data/events.json, which the dashboard reads.
+// Daily job: for each restaurant, collect upcoming nearby events from
+// Ticketmaster and from the city/tourism calendars in feeds.json, then
+// save everything to data/events.json, which the dashboard reads.
 const fs = require('fs');
 const path = require('path');
 const { geocode, fetchEvents } = require('../lib/events');
+const { fetchFeed } = require('../lib/calendars');
 
 const ROOT = path.join(__dirname, '..');
 const CONFIG = path.join(ROOT, 'locations.json');
+const FEEDS = path.join(ROOT, 'feeds.json');
 const GEOCACHE = path.join(ROOT, 'data', 'geocache.json');
 const OUT = path.join(ROOT, 'data', 'events.json');
 
 const readJson = (p, fallback) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : fallback);
+const norm = (s) => (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+function feedMatches(feed, loc) {
+  if (feed.locations && feed.locations.includes(loc.id)) return true;
+  const addr = loc.address.toLowerCase();
+  return (feed.cities || []).some((c) => {
+    const [city, st] = c.split(',').map((x) => x.trim().toLowerCase());
+    return addr.includes(`, ${city},`) && (!st || addr.includes(`, ${st}`));
+  });
+}
+
+function dedupe(events) {
+  const seen = new Map();
+  for (const e of events) {
+    const key = `${norm(e.name).slice(0, 40)}|${e.date}`;
+    const prev = seen.get(key);
+    // Prefer the Ticketmaster copy (it has distance and prices), else the first seen.
+    if (!prev || (prev.source !== 'Ticketmaster' && e.source === 'Ticketmaster')) seen.set(key, e);
+  }
+  return [...seen.values()].sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+}
 
 async function main() {
   const apiKey = process.env.TICKETMASTER_API_KEY;
-  if (!apiKey) {
-    console.error('TICKETMASTER_API_KEY is not set');
-    process.exit(1);
-  }
+  if (!apiKey) console.warn('TICKETMASTER_API_KEY is not set; skipping Ticketmaster and using calendars only.');
   const cfg = readJson(CONFIG);
+  const feeds = readJson(FEEDS, { feeds: [] }).feeds.filter((f) => !f.disabled);
+  const days = cfg.lookaheadDays || 60;
   const cache = readJson(GEOCACHE, {});
   const prev = readJson(OUT, { locations: [] });
-  const results = [];
-  let failures = 0;
+  const feedStatus = [];
 
+  // 1. Calendars: fetch each feed once.
+  const feedEvents = new Map();
+  for (const feed of feeds) {
+    try {
+      const evs = await fetchFeed(feed, { days, timeZone: feed.timeZone || 'America/New_York' });
+      feedEvents.set(feed.id, evs);
+      feedStatus.push({ id: feed.id, name: feed.name, ok: true, events: evs.length });
+      console.log(`feed ${feed.name}: ${evs.length} events`);
+    } catch (err) {
+      feedStatus.push({ id: feed.id, name: feed.name, ok: false, error: err.message });
+      console.error(`feed ${feed.name}: ${err.message}`);
+    }
+  }
+
+  // 2. Per location: Ticketmaster + matching calendars.
+  const results = [];
+  let tmFailures = 0;
   for (const loc of cfg.locations) {
     const radius = loc.radiusMiles || cfg.defaultRadiusMiles || 10;
-    const row = { ...loc, radiusMiles: radius };
-    try {
-      let geo = loc.lat && loc.lng ? { lat: loc.lat, lng: loc.lng, source: 'config' } : cache[loc.geocodeAddress || loc.address];
-      if (!geo) {
+    const row = { ...loc, radiusMiles: radius, sources: [] };
+    const old = prev.locations.find((p) => p.id === loc.id);
+    let events = [];
+    if (apiKey) {
+      try {
         const q = loc.geocodeAddress || loc.address;
-        geo = await geocode(q);
-        if (!geo) throw new Error(`Could not find coordinates for "${q}"`);
-        cache[q] = geo;
+        let geo = loc.lat && loc.lng ? { lat: loc.lat, lng: loc.lng, source: 'config' } : cache[q];
+        if (!geo) {
+          geo = await geocode(q);
+          if (!geo) throw new Error(`Could not find coordinates for "${q}"`);
+          cache[q] = geo;
+        }
+        Object.assign(row, { lat: geo.lat, lng: geo.lng });
+        const tm = await fetchEvents({ apiKey, lat: geo.lat, lng: geo.lng, radiusMiles: radius, days });
+        tm.forEach((e) => { e.source = 'Ticketmaster'; });
+        events.push(...tm);
+        row.sources.push('Ticketmaster');
+      } catch (err) {
+        tmFailures++;
+        console.error(`${loc.name}: ${err.message}`);
+        row.error = err.message;
+        events.push(...(old?.events || []).filter((e) => e.source === 'Ticketmaster' || !e.source));
       }
-      Object.assign(row, { lat: geo.lat, lng: geo.lng, matchedAddress: geo.matched || null });
-      row.events = await fetchEvents({ apiKey, lat: geo.lat, lng: geo.lng, radiusMiles: radius, days: cfg.lookaheadDays || 60 });
-      console.log(`${loc.name}: ${row.events.length} events`);
-    } catch (err) {
-      failures++;
-      console.error(`${loc.name}: ${err.message}`);
-      // Keep yesterday's events rather than showing an empty location.
-      const old = prev.locations.find((p) => p.id === loc.id);
-      row.events = old?.events || [];
-      row.error = err.message;
-      if (old?.lat) Object.assign(row, { lat: old.lat, lng: old.lng });
     }
+    for (const feed of feeds) {
+      if (!feedMatches(feed, loc)) continue;
+      const evs = feedEvents.get(feed.id);
+      if (evs) { events.push(...evs); row.sources.push(feed.name); }
+      else events.push(...(old?.events || []).filter((e) => e.source === feed.name)); // keep yesterday's on failure
+    }
+    row.events = dedupe(events);
+    console.log(`${loc.name}: ${row.events.length} events`);
     results.push(row);
   }
 
@@ -54,10 +104,17 @@ async function main() {
   fs.writeFileSync(GEOCACHE, JSON.stringify(cache, null, 2) + '\n');
   fs.writeFileSync(
     OUT,
-    JSON.stringify({ brand: cfg.brand || null, generatedAt: new Date().toISOString(), source: 'Ticketmaster Discovery API', lookaheadDays: cfg.lookaheadDays || 60, locations: results }, null, 1) + '\n'
+    JSON.stringify({
+      brand: cfg.brand || null,
+      generatedAt: new Date().toISOString(),
+      source: ['Ticketmaster', ...new Set(feeds.map((f) => f.name))].join(', '),
+      lookaheadDays: days,
+      feeds: feedStatus,
+      locations: results,
+    }, null, 1) + '\n'
   );
   console.log(`Wrote ${OUT}`);
-  if (failures === cfg.locations.length) process.exit(1);
+  if (apiKey && tmFailures === cfg.locations.length) process.exit(1);
 }
 
 main().catch((e) => {
