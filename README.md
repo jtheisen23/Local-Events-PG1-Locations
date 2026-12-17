@@ -5,7 +5,8 @@ A dashboard of concerts, sports, theater and other ticketed events near each Jer
 - **Dashboard:** `index.html` reads `data/events.json`. Pick a location, filter by date window and category, click a day on the chart, export a CSV.
 - **Any address:** type an address in the search box. `api/events.js` (a Vercel function) geocodes it and pulls live events within 10 miles.
 - **Daily refresh:** `.github/workflows/refresh.yml` runs `scripts/refresh.js` every day at 10:00 UTC and commits the new `data/events.json`.
-- **Data source:** [Ticketmaster Discovery API](https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/) (free key, 5,000 calls/day). Geocoding uses the US Census geocoder, falling back to OpenStreetMap.
+- **Data sources:** [Ticketmaster Discovery API](https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/) (free key, 5,000 calls/day), plus the public city, tourism and community calendar feeds listed in `feeds.json`. Geocoding uses the US Census geocoder, falling back to OpenStreetMap.
+- **Finding more calendars:** add domains to `scripts/probe-domains.txt` and run the "Probe calendar feeds" workflow; it reports which sites publish a usable feed. Eventbrite is not used: it has no public search API and its terms forbid scraping.
 
 ## Setup
 

@@ -1,0 +1,297 @@
+{
+  "_comment": "City, tourism and community calendars. type: ics | tribe | localist | civicplus | simpleview | evrss. cities: locations whose address has ', City, ST'. bigOnly: keep only markets, festivals, concerts and other larger events.",
+  "feeds": [
+    {
+      "id": "ws-city",
+      "name": "City of Winston-Salem",
+      "type": "civicplus",
+      "url": "https://www.cityofws.org",
+      "cities": [
+        "Winston-Salem, NC"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "salisbury-downtown",
+      "name": "Downtown Salisbury",
+      "type": "tribe",
+      "url": "https://www.downtownsalisburync.com",
+      "cities": [
+        "Salisbury, NC"
+      ]
+    },
+    {
+      "id": "salisbury-city",
+      "name": "City of Salisbury",
+      "type": "evrss",
+      "url": "https://salisburync.gov/Government/Community-Engagement/Event-Calendar/Events/ctl/RSS/mid/875/rsstype/calevents",
+      "cities": [
+        "Salisbury, NC"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "rowan-county",
+      "name": "Rowan County",
+      "type": "civicplus",
+      "url": "https://www.rowancountync.gov",
+      "cities": [
+        "Salisbury, NC",
+        "Kannapolis, NC"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "gaston-county",
+      "name": "Gaston County",
+      "type": "civicplus",
+      "url": "https://www.gastongov.com",
+      "cities": [
+        "Gastonia, NC"
+      ]
+    },
+    {
+      "id": "gaston-library",
+      "name": "Gaston County Library",
+      "type": "civicplus",
+      "url": "https://www.gastonlibrary.org",
+      "cities": [
+        "Gastonia, NC"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "lincoln-county",
+      "name": "Lincoln County",
+      "type": "civicplus",
+      "url": "https://www.lincolncounty.org",
+      "cities": [
+        "Denver, NC"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "stanly-county",
+      "name": "Stanly County",
+      "type": "civicplus",
+      "url": "https://www.stanlycountync.gov",
+      "cities": [
+        "Albemarle, NC"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "mount-airy",
+      "name": "City of Mount Airy",
+      "type": "civicplus",
+      "url": "https://www.mountairy.org",
+      "cities": [
+        "Mount Airy, NC"
+      ]
+    },
+    {
+      "id": "randolph-county",
+      "name": "Randolph County",
+      "type": "civicplus",
+      "url": "https://www.randolphcountync.gov",
+      "cities": [
+        "Asheboro, NC"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "visit-chattanooga",
+      "name": "Visit Chattanooga",
+      "type": "simpleview",
+      "url": "https://www.chattanoogafun.com/event/rss/",
+      "cities": [
+        "Chattanooga, TN",
+        "Hixson, TN",
+        "Ooltewah, TN",
+        "Fort Oglethorpe, GA"
+      ]
+    },
+    {
+      "id": "chatt-library",
+      "name": "Chattanooga Public Library",
+      "type": "tribe",
+      "url": "https://www.chattlibrary.org",
+      "cities": [
+        "Chattanooga, TN",
+        "Hixson, TN",
+        "Ooltewah, TN"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "alexandria-city",
+      "name": "City of Alexandria",
+      "type": "ics",
+      "url": "https://apps.alexandriava.gov/Calendar/iCal.aspx?id=1&ss={TODAY_MDY}",
+      "cities": [
+        "Alexandria, VA"
+      ]
+    },
+    {
+      "id": "visit-fairfax",
+      "name": "Visit Fairfax",
+      "type": "simpleview",
+      "url": "https://www.fxva.com/event/rss/",
+      "cities": [
+        "Alexandria, VA",
+        "Springfield, VA",
+        "Annandale, VA",
+        "Vienna, VA",
+        "Falls Church, VA"
+      ]
+    },
+    {
+      "id": "falls-church",
+      "name": "City of Falls Church",
+      "type": "civicplus",
+      "url": "https://www.fallschurchva.gov",
+      "cities": [
+        "Falls Church, VA"
+      ]
+    },
+    {
+      "id": "fredericksburg",
+      "name": "City of Fredericksburg",
+      "type": "civicplus",
+      "url": "https://www.fredericksburgva.gov",
+      "cities": [
+        "Stafford, VA"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "charlottesville",
+      "name": "City of Charlottesville",
+      "type": "civicplus",
+      "url": "https://www.charlottesville.gov",
+      "cities": [
+        "Charlottesville, VA"
+      ]
+    },
+    {
+      "id": "christiansburg",
+      "name": "Town of Christiansburg",
+      "type": "civicplus",
+      "url": "https://www.christiansburg.org",
+      "cities": [
+        "Christiansburg, VA",
+        "Blacksburg, VA"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "montgomery-va",
+      "name": "Montgomery County VA",
+      "type": "civicplus",
+      "url": "https://www.montgomerycountyva.gov",
+      "cities": [
+        "Christiansburg, VA",
+        "Blacksburg, VA"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "danville",
+      "name": "City of Danville",
+      "type": "civicplus",
+      "url": "https://www.danville-va.gov",
+      "cities": [
+        "Danville, VA"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "salem-va",
+      "name": "City of Salem",
+      "type": "civicplus",
+      "url": "https://www.salemva.gov",
+      "cities": [
+        "Salem, VA"
+      ]
+    },
+    {
+      "id": "visit-roanoke",
+      "name": "Visit Roanoke",
+      "type": "simpleview",
+      "url": "https://www.visitroanokeva.com/events/rss/",
+      "cities": [
+        "Salem, VA"
+      ]
+    },
+    {
+      "id": "visit-martinsville",
+      "name": "Visit Martinsville",
+      "type": "tribe",
+      "url": "https://visitmartinsville.com",
+      "cities": [
+        "Martinsville, VA"
+      ]
+    },
+    {
+      "id": "visit-farmville",
+      "name": "Visit Farmville",
+      "type": "ics",
+      "url": "https://visitfarmville.com/events/?ical=1",
+      "cities": [
+        "Farmville, VA"
+      ]
+    },
+    {
+      "id": "huntsville-city",
+      "name": "City of Huntsville",
+      "type": "tribe",
+      "url": "https://huntsvilleal.gov",
+      "cities": [
+        "Huntsville, AL"
+      ],
+      "bigOnly": true,
+      "timeZone": "America/Chicago"
+    },
+    {
+      "id": "visit-huntsville",
+      "name": "Visit Huntsville",
+      "type": "simpleview",
+      "url": "https://www.huntsville.org/event/rss/",
+      "cities": [
+        "Huntsville, AL"
+      ],
+      "timeZone": "America/Chicago"
+    },
+    {
+      "id": "cullman",
+      "name": "City of Cullman",
+      "type": "civicplus",
+      "url": "https://www.cullmanal.gov",
+      "cities": [
+        "Cullman, AL"
+      ],
+      "timeZone": "America/Chicago"
+    },
+    {
+      "id": "calvert-county",
+      "name": "Calvert County",
+      "type": "civicplus",
+      "url": "https://www.calvertcountymd.gov",
+      "cities": [
+        "Dunkirk, MD",
+        "Prince Frederick, MD"
+      ],
+      "bigOnly": true
+    },
+    {
+      "id": "pg-parks",
+      "name": "Prince George's Parks",
+      "type": "tribe",
+      "url": "https://www.pgparks.com",
+      "cities": [
+        "Clinton, MD"
+      ],
+      "bigOnly": true
+    }
+  ]
+}
