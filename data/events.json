@@ -1,7 +1,7 @@
 {
  "brand": "Jersey Mike's",
  "ticketmaster": false,
- "generatedAt": "2026-12-17T23:03:48.271Z",
+ "generatedAt": "2026-12-17T23:09:02.106Z",
  "source": "Ticketmaster, City of Winston-Salem, Downtown Salisbury, City of Salisbury, Rowan County, Gaston County, Gaston County Library, Lincoln County, Stanly County, City of Mount Airy, Randolph County, Visit Chattanooga, Chattanooga Public Library, City of Alexandria, Visit Fairfax, City of Falls Church, City of Fredericksburg, City of Charlottesville, Town of Christiansburg, Montgomery County VA, City of Danville, City of Salem, Visit Roanoke, Visit Martinsville, Visit Farmville, City of Huntsville, Visit Huntsville, City of Cullman, Calvert County, Prince George's Parks, Winston-Salem/Forsyth Schools, Lincoln County Schools, Lexington City Schools, Surry County Schools, Stokes County Schools, Hamilton County Schools, Cleveland City Schools, Falls Church City Schools, Prince William County Schools, Charlottesville City Schools, Charlottesville High athletics, Montgomery County (VA) Schools, Martinsville City Schools, Wythe County Schools, Huntsville City Schools, Cullman County Schools, Charles County Public Schools",
  "lookaheadDays": 90,
  "feeds": [
@@ -298,10 +298,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 47,
+     "high": null,
      "low": 27,
-     "summary": "Chance Light Rain",
-     "precip": 25
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 20
     },
     {
      "date": "2026-12-18",
@@ -348,7 +348,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:4de097e2-b6b8-44a0-bba7-6992be45dc96:2026-12-18",
+     "id": "sch-wsfcs:beeb8955-d5a0-4e1c-a100-20796983b960:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -367,7 +367,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:1f9807b6-d24c-426c-aa17-17adf95bda34:2026-12-21",
+     "id": "sch-wsfcs:04d8c1b8-4a66-45f5-a161-9bca04c3bfa3:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -386,7 +386,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ca205c4f-7fbb-4b74-8904-7fb70bc611d7:2026-12-21",
+     "id": "sch-wsfcs:5241caa3-77de-40fa-8faa-b949aac3dc78:2026-12-21",
      "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
@@ -405,7 +405,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:de3c7ac9-1200-440f-a035-07b1ee091ec8:2026-12-22",
+     "id": "sch-wsfcs:1c5ae932-706d-4a9e-a64e-3996b044784e:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -424,7 +424,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:afa0541a-5131-400f-bfcc-57a88eb5e459:2026-12-23",
+     "id": "sch-wsfcs:4718150a-518e-4b01-8116-9a153145c471:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -443,7 +443,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:7587a042-5216-42bd-b259-0d0493f72c09:2026-12-24",
+     "id": "sch-wsfcs:75007a67-0d65-4eaf-8f15-5ef1d62b97ae:2026-12-24",
      "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
@@ -462,7 +462,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ffb2fd49-c1ea-46ff-8be8-d626c1ff4f85:2026-12-29",
+     "id": "sch-wsfcs:613551e9-7f8c-4e6c-8bb6-db5e5fb1e798:2026-12-29",
      "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
@@ -481,7 +481,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9b296a00-f2f4-4118-9237-6d6e54aaa888:2027-01-01",
+     "id": "sch-wsfcs:1c502ed4-a543-41b1-b70e-d45c85cd3785:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -500,7 +500,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:f441df4f-cf4a-4335-8138-f5b8779690e6:2027-01-04",
+     "id": "sch-wsfcs:7a8f47c0-5da4-4e8e-a8e0-9e0781231abf:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -519,7 +519,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:23be88f5-18cc-4e43-8d76-09196290793d:2027-01-07",
+     "id": "sch-wsfcs:b47e997b-2229-4d83-9bed-517530636b62:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -538,7 +538,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a7082df8-ef51-4c8c-bb74-5cc68fb0fa62:2027-01-18",
+     "id": "sch-wsfcs:6ffaf674-4609-4227-b0f8-0b1941c71f66:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -557,7 +557,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a1d7c0bb-ec49-47d7-b734-969111fcf06b:2027-02-10",
+     "id": "sch-wsfcs:757b1902-62d3-4832-a7aa-009f869341b6:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -576,7 +576,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cd1f59a5-7f44-4bf7-9c60-2c029cf220de:2027-02-15",
+     "id": "sch-wsfcs:dbe4e8cc-c5d5-4be9-bb8f-19397b717bbb:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -595,7 +595,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:5a30b1c0-e4de-4ec5-912d-2412aebd7007:2027-03-09",
+     "id": "sch-wsfcs:ff900c8d-cb02-434b-b626-ac35f68d4d87:2027-03-09",
      "name": "End of 3rd Quarter",
      "url": null,
      "date": "2027-03-09",
@@ -614,7 +614,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cc8709cc-dab8-4d54-bd3c-3bae777b4944:2027-03-10",
+     "id": "sch-wsfcs:401e2201-367a-48b3-9d50-b7d5dba86580:2027-03-10",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2027-03-10",
@@ -633,6 +633,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -703,10 +704,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 49,
+     "high": null,
      "low": 29,
-     "summary": "Slight Chance Rain Showers",
-     "precip": 21
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 20
     },
     {
      "date": "2026-12-18",
@@ -752,6 +753,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -769,10 +771,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 47,
+     "high": null,
      "low": 28,
-     "summary": "Slight Chance Light Rain",
-     "precip": 24
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 19
     },
     {
      "date": "2026-12-18",
@@ -819,7 +821,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:4de097e2-b6b8-44a0-bba7-6992be45dc96:2026-12-18",
+     "id": "sch-wsfcs:beeb8955-d5a0-4e1c-a100-20796983b960:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -838,7 +840,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:1f9807b6-d24c-426c-aa17-17adf95bda34:2026-12-21",
+     "id": "sch-wsfcs:04d8c1b8-4a66-45f5-a161-9bca04c3bfa3:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -857,7 +859,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ca205c4f-7fbb-4b74-8904-7fb70bc611d7:2026-12-21",
+     "id": "sch-wsfcs:5241caa3-77de-40fa-8faa-b949aac3dc78:2026-12-21",
      "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
@@ -876,7 +878,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:de3c7ac9-1200-440f-a035-07b1ee091ec8:2026-12-22",
+     "id": "sch-wsfcs:1c5ae932-706d-4a9e-a64e-3996b044784e:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -895,7 +897,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:afa0541a-5131-400f-bfcc-57a88eb5e459:2026-12-23",
+     "id": "sch-wsfcs:4718150a-518e-4b01-8116-9a153145c471:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -914,7 +916,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:7587a042-5216-42bd-b259-0d0493f72c09:2026-12-24",
+     "id": "sch-wsfcs:75007a67-0d65-4eaf-8f15-5ef1d62b97ae:2026-12-24",
      "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
@@ -933,7 +935,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ffb2fd49-c1ea-46ff-8be8-d626c1ff4f85:2026-12-29",
+     "id": "sch-wsfcs:613551e9-7f8c-4e6c-8bb6-db5e5fb1e798:2026-12-29",
      "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
@@ -952,7 +954,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9b296a00-f2f4-4118-9237-6d6e54aaa888:2027-01-01",
+     "id": "sch-wsfcs:1c502ed4-a543-41b1-b70e-d45c85cd3785:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -971,7 +973,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:f441df4f-cf4a-4335-8138-f5b8779690e6:2027-01-04",
+     "id": "sch-wsfcs:7a8f47c0-5da4-4e8e-a8e0-9e0781231abf:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -990,7 +992,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:23be88f5-18cc-4e43-8d76-09196290793d:2027-01-07",
+     "id": "sch-wsfcs:b47e997b-2229-4d83-9bed-517530636b62:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -1009,7 +1011,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a7082df8-ef51-4c8c-bb74-5cc68fb0fa62:2027-01-18",
+     "id": "sch-wsfcs:6ffaf674-4609-4227-b0f8-0b1941c71f66:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -1028,7 +1030,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a1d7c0bb-ec49-47d7-b734-969111fcf06b:2027-02-10",
+     "id": "sch-wsfcs:757b1902-62d3-4832-a7aa-009f869341b6:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -1047,7 +1049,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cd1f59a5-7f44-4bf7-9c60-2c029cf220de:2027-02-15",
+     "id": "sch-wsfcs:dbe4e8cc-c5d5-4be9-bb8f-19397b717bbb:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -1066,7 +1068,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:5a30b1c0-e4de-4ec5-912d-2412aebd7007:2027-03-09",
+     "id": "sch-wsfcs:ff900c8d-cb02-434b-b626-ac35f68d4d87:2027-03-09",
      "name": "End of 3rd Quarter",
      "url": null,
      "date": "2027-03-09",
@@ -1085,7 +1087,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cc8709cc-dab8-4d54-bd3c-3bae777b4944:2027-03-10",
+     "id": "sch-wsfcs:401e2201-367a-48b3-9d50-b7d5dba86580:2027-03-10",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2027-03-10",
@@ -1104,6 +1106,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -1176,10 +1179,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 48,
+     "high": null,
      "low": 27,
-     "summary": "Slight Chance Rain Showers",
-     "precip": 23
+     "summary": "Mostly Clear",
+     "precip": 6
     },
     {
      "date": "2026-12-18",
@@ -2157,6 +2160,7 @@
      "source": "Gaston County"
     }
    ],
+   "roads": [],
    "news": []
   },
   {
@@ -2171,10 +2175,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 49,
+     "high": null,
      "low": 27,
-     "summary": "Slight Chance Rain Showers",
-     "precip": 20
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 19
     },
     {
      "date": "2026-12-18",
@@ -2220,6 +2224,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Poll: Rising prices top North Carolinians’ priorities for the new Congress",
@@ -2286,16 +2291,16 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 48,
+     "high": null,
      "low": 26,
-     "summary": "Slight Chance Rain Showers",
-     "precip": 19
+     "summary": "Mostly Clear",
+     "precip": 11
     },
     {
      "date": "2026-12-18",
      "high": 54,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Patchy Fog then Sunny",
      "precip": 0
     },
     {
@@ -2336,7 +2341,7 @@
    ],
    "events": [
     {
-     "id": "sch-lincoln:a0d8c682-3b2b-4ed7-b076-a2cd9a154485:2026-12-21",
+     "id": "sch-lincoln:3c089009-f966-41b1-855d-830b27ef1145:2026-12-21",
      "name": "Optional Workdays (Dec 21 – Dec 22)",
      "url": null,
      "date": "2026-12-21",
@@ -2355,7 +2360,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:e8dd8a3f-8800-4ffc-9b7b-15a7f63d5d6d:2026-12-23",
+     "id": "sch-lincoln:bcd7be87-3722-4c9d-a8aa-91ea6bd52233:2026-12-23",
      "name": "Mandatory Vacation",
      "url": null,
      "date": "2026-12-23",
@@ -2374,7 +2379,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:85e752d3-71e7-4a49-976e-4987f92b064f:2026-12-24",
+     "id": "sch-lincoln:a4e4ab99-1d4b-4788-a928-958c4194b324:2026-12-24",
      "name": "Winter Break (Dec 24 – Dec 28)",
      "url": null,
      "date": "2026-12-24",
@@ -2393,7 +2398,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:f0136aee-596f-46d1-a3de-11df5791c675:2027-01-01",
+     "id": "sch-lincoln:ea3962c9-bf0f-46d6-836c-550a2324728f:2027-01-01",
      "name": "New Year's  Holiday",
      "url": null,
      "date": "2027-01-01",
@@ -2412,7 +2417,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:2511a888-6586-4f29-b8c5-9a2729033777:2027-01-04",
+     "id": "sch-lincoln:1bda5af5-340b-4825-a3e6-ff48683a3f99:2027-01-04",
      "name": "Optional Workday",
      "url": null,
      "date": "2027-01-04",
@@ -2431,7 +2436,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:c4d644ec-218d-458b-b452-4566bc8fa74d:2027-01-05",
+     "id": "sch-lincoln:15c0bf60-c3d9-4722-a729-835867fd18b4:2027-01-05",
      "name": "Mandatory Workday",
      "url": null,
      "date": "2027-01-05",
@@ -2450,7 +2455,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:0190f1f4-2f70-4d7c-8851-a7afe9a8323e:2027-01-06",
+     "id": "sch-lincoln:fc8cc2ff-e75c-4a67-9c40-3ff3513eb437:2027-01-06",
      "name": "First Day of Second Semester",
      "url": null,
      "date": "2027-01-06",
@@ -2469,7 +2474,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:d778707b-3d52-4fdb-9609-44cd2d26b7f9:2027-01-18",
+     "id": "sch-lincoln:a8d6ebea-3002-4187-a883-d2c60682048d:2027-01-18",
      "name": "Martin Luther King Jr. Day Holiday",
      "url": null,
      "date": "2027-01-18",
@@ -2488,7 +2493,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:6bef623a-191c-4af6-812d-32e5b908601e:2027-01-29",
+     "id": "sch-lincoln:d671a19f-51fc-4f67-9a7a-ce1339f26b40:2027-01-29",
      "name": "District Spelling Bee",
      "url": null,
      "date": "2027-01-29",
@@ -2507,7 +2512,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:babca88f-7c60-4175-a7e0-e6ee21b2743e:2027-02-08",
+     "id": "sch-lincoln:56e32882-8be8-4416-becb-466f84f03ce8:2027-02-08",
      "name": "Progress Reports Sent Home",
      "url": null,
      "date": "2027-02-08",
@@ -2526,7 +2531,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:b9cbc48b-910a-4ef2-a139-6f202427f3a8:2027-02-15",
+     "id": "sch-lincoln:df7eac05-58c8-4b0e-8fb6-112eb16e07f5:2027-02-15",
      "name": "Workdays (Feb 15 – Feb 16)",
      "url": null,
      "date": "2027-02-15",
@@ -2545,7 +2550,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:b98a8001-aa3d-4717-92a3-40dd301d8040:2027-02-24",
+     "id": "sch-lincoln:e29f976a-8126-4816-9d38-402b9289c440:2027-02-24",
      "name": "High School Battle of the Books",
      "url": null,
      "date": "2027-02-24",
@@ -2564,7 +2569,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:daa42d83-3541-4677-9d26-66b23fbf171e:2027-02-26",
+     "id": "sch-lincoln:95ecec61-6825-4872-b1b5-ffa6a00abe41:2027-02-26",
      "name": "Elementary Battle of the Books",
      "url": null,
      "date": "2027-02-26",
@@ -2583,7 +2588,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:5c64973b-6e3c-4c01-b69e-e595ccafaa29:2027-03-02",
+     "id": "sch-lincoln:51510ab9-1472-4657-b2bf-31d67da6252b:2027-03-02",
      "name": "Middle School Battle of the Books",
      "url": null,
      "date": "2027-03-02",
@@ -2602,7 +2607,7 @@
      "source": "Lincoln County Schools"
     },
     {
-     "id": "sch-lincoln:f239d838-91c4-481b-ab5b-ba3b370bef99:2027-03-08",
+     "id": "sch-lincoln:29601c42-7f41-4213-b570-c0e7c147d361:2027-03-08",
      "name": "Mandatory Workday",
      "url": null,
      "date": "2027-03-08",
@@ -2621,6 +2626,7 @@
      "source": "Lincoln County Schools"
     }
    ],
+   "roads": [],
    "news": []
   },
   {
@@ -2635,10 +2641,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 49,
+     "high": null,
      "low": 26,
-     "summary": "Slight Chance Rain Showers",
-     "precip": 21
+     "summary": "Slight Chance Light Rain then Mostly Clear",
+     "precip": 20
     },
     {
      "date": "2026-12-18",
@@ -2684,6 +2690,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Poll: Rising prices top North Carolinians’ priorities for the new Congress",
@@ -2750,10 +2757,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 48,
+     "high": null,
      "low": 27,
-     "summary": "Chance Light Rain",
-     "precip": 25
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 19
     },
     {
      "date": "2026-12-18",
@@ -2800,7 +2807,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:4de097e2-b6b8-44a0-bba7-6992be45dc96:2026-12-18",
+     "id": "sch-wsfcs:beeb8955-d5a0-4e1c-a100-20796983b960:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -2819,7 +2826,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:1f9807b6-d24c-426c-aa17-17adf95bda34:2026-12-21",
+     "id": "sch-wsfcs:04d8c1b8-4a66-45f5-a161-9bca04c3bfa3:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -2838,7 +2845,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ca205c4f-7fbb-4b74-8904-7fb70bc611d7:2026-12-21",
+     "id": "sch-wsfcs:5241caa3-77de-40fa-8faa-b949aac3dc78:2026-12-21",
      "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
@@ -2857,7 +2864,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:de3c7ac9-1200-440f-a035-07b1ee091ec8:2026-12-22",
+     "id": "sch-wsfcs:1c5ae932-706d-4a9e-a64e-3996b044784e:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -2876,7 +2883,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:afa0541a-5131-400f-bfcc-57a88eb5e459:2026-12-23",
+     "id": "sch-wsfcs:4718150a-518e-4b01-8116-9a153145c471:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -2895,7 +2902,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:7587a042-5216-42bd-b259-0d0493f72c09:2026-12-24",
+     "id": "sch-wsfcs:75007a67-0d65-4eaf-8f15-5ef1d62b97ae:2026-12-24",
      "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
@@ -2914,7 +2921,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ffb2fd49-c1ea-46ff-8be8-d626c1ff4f85:2026-12-29",
+     "id": "sch-wsfcs:613551e9-7f8c-4e6c-8bb6-db5e5fb1e798:2026-12-29",
      "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
@@ -2933,7 +2940,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9b296a00-f2f4-4118-9237-6d6e54aaa888:2027-01-01",
+     "id": "sch-wsfcs:1c502ed4-a543-41b1-b70e-d45c85cd3785:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -2952,7 +2959,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:f441df4f-cf4a-4335-8138-f5b8779690e6:2027-01-04",
+     "id": "sch-wsfcs:7a8f47c0-5da4-4e8e-a8e0-9e0781231abf:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -2971,7 +2978,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:23be88f5-18cc-4e43-8d76-09196290793d:2027-01-07",
+     "id": "sch-wsfcs:b47e997b-2229-4d83-9bed-517530636b62:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -2990,7 +2997,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a7082df8-ef51-4c8c-bb74-5cc68fb0fa62:2027-01-18",
+     "id": "sch-wsfcs:6ffaf674-4609-4227-b0f8-0b1941c71f66:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -3009,7 +3016,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a1d7c0bb-ec49-47d7-b734-969111fcf06b:2027-02-10",
+     "id": "sch-wsfcs:757b1902-62d3-4832-a7aa-009f869341b6:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -3028,7 +3035,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cd1f59a5-7f44-4bf7-9c60-2c029cf220de:2027-02-15",
+     "id": "sch-wsfcs:dbe4e8cc-c5d5-4be9-bb8f-19397b717bbb:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -3047,7 +3054,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:5a30b1c0-e4de-4ec5-912d-2412aebd7007:2027-03-09",
+     "id": "sch-wsfcs:ff900c8d-cb02-434b-b626-ac35f68d4d87:2027-03-09",
      "name": "End of 3rd Quarter",
      "url": null,
      "date": "2027-03-09",
@@ -3066,7 +3073,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cc8709cc-dab8-4d54-bd3c-3bae777b4944:2027-03-10",
+     "id": "sch-wsfcs:401e2201-367a-48b3-9d50-b7d5dba86580:2027-03-10",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2027-03-10",
@@ -3085,6 +3092,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -3158,10 +3166,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 49,
+     "high": null,
      "low": 25,
-     "summary": "Slight Chance Rain Showers",
-     "precip": 20
+     "summary": "Slight Chance Light Rain then Mostly Clear",
+     "precip": 18
     },
     {
      "date": "2026-12-18",
@@ -3531,6 +3539,7 @@
      "source": "Downtown Salisbury"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Poll: Rising prices top North Carolinians’ priorities for the new Congress",
@@ -3647,7 +3656,7 @@
    ],
    "events": [
     {
-     "id": "sch-surry:90da1ff1-a751-4e13-9d67-1a7c12290b28:2026-12-17",
+     "id": "sch-surry:181b6baa-64d6-4bc2-856c-b8d8f0137106:2026-12-17",
      "name": "GMS Winter Concert",
      "url": null,
      "date": "2026-12-17",
@@ -3666,7 +3675,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:8eb7b35c-a2c5-4e98-8216-26e8330966ae:2026-12-18",
+     "id": "sch-surry:aa23c72c-fe50-4d22-9850-1599ecc1e13a:2026-12-18",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2026-12-18",
@@ -3685,7 +3694,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:75d86db3-e4d8-42e8-96e2-2a5e1585f67d:2026-12-21",
+     "id": "sch-surry:d3357896-dcfb-4fbd-8d18-62f16d282564:2026-12-21",
      "name": "Winter Break - No School for Students (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -3723,7 +3732,7 @@
      "source": "City of Mount Airy"
     },
     {
-     "id": "sch-surry:cb5afbaa-42a5-4195-9afe-ec0a07c7da65:2027-01-04",
+     "id": "sch-surry:5b6c302a-1b5f-461a-be1b-02f38abbc272:2027-01-04",
      "name": "Staff Development - No School for Students",
      "url": null,
      "date": "2027-01-04",
@@ -3742,7 +3751,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:55eb071b-dd4f-4c6c-a948-5485838c0fae:2027-01-18",
+     "id": "sch-surry:cae42cb3-8bdb-4bd6-8433-3aed25201300:2027-01-18",
      "name": "Martin Luther King Jr. Day - No School for Students",
      "url": null,
      "date": "2027-01-18",
@@ -3761,7 +3770,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:30b4edde-b41b-447e-bdc3-cc5629d25674:2027-02-05",
+     "id": "sch-surry:364dfcf5-df2e-4790-9de7-e4cf2ce53f6b:2027-02-05",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2027-02-05",
@@ -3780,7 +3789,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:35a5aa90-5e50-411a-a9a7-c24b001e372b:2027-02-26",
+     "id": "sch-surry:9861e33c-e308-42e9-941b-aede73f0917e:2027-02-26",
      "name": "Required Workday / Parent Conferences",
      "url": null,
      "date": "2027-02-26",
@@ -3799,7 +3808,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:c74494f0-d72a-4732-9e3c-109a28795d01:2027-03-08",
+     "id": "sch-surry:5a616153-c3b1-4bd4-9ad2-587545c41a01:2027-03-08",
      "name": "Spring Break - No School for Students (Mar 8 – Mar 12)",
      "url": null,
      "date": "2027-03-08",
@@ -3818,6 +3827,7 @@
      "source": "Surry County Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -3889,9 +3899,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 49,
+     "high": null,
      "low": 27,
-     "summary": "Slight Chance Light Rain",
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
      "precip": 21
     },
     {
@@ -3939,7 +3949,7 @@
    ],
    "events": [
     {
-     "id": "sch-lexington:ceea2fd8-7dc4-4fce-b283-71dfa8333f2a:2026-12-21",
+     "id": "sch-lexington:6760947a-e848-4416-95cb-585fccdb9bed:2026-12-21",
      "name": "Optional Teacher Workday",
      "url": null,
      "date": "2026-12-21",
@@ -3958,7 +3968,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:56836ade-7b30-455e-9e42-208d46e402bd:2026-12-22",
+     "id": "sch-lexington:4e349e0b-a709-4ea0-9e75-b5829bb906f7:2026-12-22",
      "name": "Annual Leave Day",
      "url": null,
      "date": "2026-12-22",
@@ -3977,7 +3987,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:e49d7417-412b-49cd-8d8a-37224b110c62:2026-12-23",
+     "id": "sch-lexington:d679cc05-ed5c-4c6c-80bf-a473f227dc37:2026-12-23",
      "name": "Holiday",
      "url": null,
      "date": "2026-12-23",
@@ -3996,7 +4006,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:b764cae9-c322-4d91-b9c1-5369da0045eb:2026-12-24",
+     "id": "sch-lexington:c232e413-2688-4a0d-8def-bb469f714356:2026-12-24",
      "name": "Christmas Eve",
      "url": null,
      "date": "2026-12-24",
@@ -4015,7 +4025,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:dc61af86-adb3-44a0-93a0-0b039ec7c1f5:2026-12-25",
+     "id": "sch-lexington:4020edbb-0434-491a-bbb4-dcbc1d1a9ac7:2026-12-25",
      "name": "Christmas Day",
      "url": null,
      "date": "2026-12-25",
@@ -4034,7 +4044,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:f0d78edc-0c3e-43f9-a5cd-80c962c1239c:2027-01-18",
+     "id": "sch-lexington:43931847-f34d-406d-b740-ce7c40084b65:2027-01-18",
      "name": "Holiday",
      "url": null,
      "date": "2027-01-18",
@@ -4053,7 +4063,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:726f7b9b-b981-4e14-b254-efeccf7fa70c:2027-01-18",
+     "id": "sch-lexington:38c563c0-d2f0-4241-a2f4-16bb2f1919b6:2027-01-18",
      "name": "Martin Luther King Jr. Day",
      "url": null,
      "date": "2027-01-18",
@@ -4072,7 +4082,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:f0c891e3-c7ae-4486-b6b6-cd6eb5fea990:2027-02-03",
+     "id": "sch-lexington:5cfb61b1-76eb-4eb3-83f2-2cc4faaa3946:2027-02-03",
      "name": "Early Release Day",
      "url": null,
      "date": "2027-02-03",
@@ -4091,7 +4101,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:5792b6d6-23f1-4341-af69-f24df2723431:2027-02-08",
+     "id": "sch-lexington:84bdabc2-d5f8-4a17-b455-0cb7cf9d8f70:2027-02-08",
      "name": "CogAT - Gr 3 (Feb 8 – Feb 26)",
      "url": null,
      "date": "2027-02-08",
@@ -4110,7 +4120,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:19b9c7de-ff70-4e3a-ae1d-40f6344c7104:2027-02-15",
+     "id": "sch-lexington:e237b965-2dce-4145-998b-471fbf4a7dd5:2027-02-15",
      "name": "Presidents’ Day",
      "url": null,
      "date": "2027-02-15",
@@ -4129,7 +4139,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:8618dfa3-8fa6-4053-888b-a3897b15defb:2027-03-01",
+     "id": "sch-lexington:d71c5a99-d879-46f5-b449-ad43fb5615cf:2027-03-01",
      "name": "District Battle of the Books Competition",
      "url": null,
      "date": "2027-03-01",
@@ -4148,7 +4158,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:3a14ec12-fb8a-4a53-89a4-29c4ad0d2df0:2027-03-11",
+     "id": "sch-lexington:1fca0f4f-7208-4b56-a54b-a31bb14b72d7:2027-03-11",
      "name": "End Q3",
      "url": null,
      "date": "2027-03-11",
@@ -4167,7 +4177,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:1212cebb-c6f8-4659-9c4b-75ab56ada6f4:2027-03-14",
+     "id": "sch-lexington:9c9f938b-814d-46b1-badc-ac2981125a1d:2027-03-14",
      "name": "Daylight Saving Time starts",
      "url": null,
      "date": "2027-03-14",
@@ -4186,7 +4196,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:535a9f57-c2e5-4821-88f4-1d34ab451288:2027-03-15",
+     "id": "sch-lexington:ce4c8df1-341b-4f9d-8906-c41ac38b7b10:2027-03-15",
      "name": "Begin Q4",
      "url": null,
      "date": "2027-03-15",
@@ -4205,7 +4215,7 @@
      "source": "Lexington City Schools"
     },
     {
-     "id": "sch-lexington:ab219210-436e-4828-acaf-ce08c9a950fe:2027-03-17",
+     "id": "sch-lexington:b51e2e4b-65b8-4d29-b009-a26c4e691452:2027-03-17",
      "name": "St. Patrick's Day",
      "url": null,
      "date": "2027-03-17",
@@ -4224,6 +4234,7 @@
      "source": "Lexington City Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -4295,9 +4306,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 50,
+     "high": null,
      "low": 27,
-     "summary": "Mostly Cloudy",
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
      "precip": 19
     },
     {
@@ -4344,6 +4355,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -4358,9 +4370,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 48,
+     "high": null,
      "low": 29,
-     "summary": "Slight Chance Light Rain",
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
      "precip": 21
     },
     {
@@ -4407,6 +4419,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -4479,10 +4492,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 47,
+     "high": null,
      "low": 27,
-     "summary": "Chance Light Rain",
-     "precip": 26
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 19
     },
     {
      "date": "2026-12-18",
@@ -4529,7 +4542,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:4de097e2-b6b8-44a0-bba7-6992be45dc96:2026-12-18",
+     "id": "sch-wsfcs:beeb8955-d5a0-4e1c-a100-20796983b960:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -4548,7 +4561,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:1f9807b6-d24c-426c-aa17-17adf95bda34:2026-12-21",
+     "id": "sch-wsfcs:04d8c1b8-4a66-45f5-a161-9bca04c3bfa3:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -4567,7 +4580,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ca205c4f-7fbb-4b74-8904-7fb70bc611d7:2026-12-21",
+     "id": "sch-wsfcs:5241caa3-77de-40fa-8faa-b949aac3dc78:2026-12-21",
      "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
@@ -4586,7 +4599,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:de3c7ac9-1200-440f-a035-07b1ee091ec8:2026-12-22",
+     "id": "sch-wsfcs:1c5ae932-706d-4a9e-a64e-3996b044784e:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -4605,7 +4618,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:afa0541a-5131-400f-bfcc-57a88eb5e459:2026-12-23",
+     "id": "sch-wsfcs:4718150a-518e-4b01-8116-9a153145c471:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -4624,7 +4637,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:7587a042-5216-42bd-b259-0d0493f72c09:2026-12-24",
+     "id": "sch-wsfcs:75007a67-0d65-4eaf-8f15-5ef1d62b97ae:2026-12-24",
      "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
@@ -4643,7 +4656,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ffb2fd49-c1ea-46ff-8be8-d626c1ff4f85:2026-12-29",
+     "id": "sch-wsfcs:613551e9-7f8c-4e6c-8bb6-db5e5fb1e798:2026-12-29",
      "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
@@ -4662,7 +4675,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9b296a00-f2f4-4118-9237-6d6e54aaa888:2027-01-01",
+     "id": "sch-wsfcs:1c502ed4-a543-41b1-b70e-d45c85cd3785:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -4681,7 +4694,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:f441df4f-cf4a-4335-8138-f5b8779690e6:2027-01-04",
+     "id": "sch-wsfcs:7a8f47c0-5da4-4e8e-a8e0-9e0781231abf:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -4700,7 +4713,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:23be88f5-18cc-4e43-8d76-09196290793d:2027-01-07",
+     "id": "sch-wsfcs:b47e997b-2229-4d83-9bed-517530636b62:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -4719,7 +4732,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a7082df8-ef51-4c8c-bb74-5cc68fb0fa62:2027-01-18",
+     "id": "sch-wsfcs:6ffaf674-4609-4227-b0f8-0b1941c71f66:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -4738,7 +4751,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a1d7c0bb-ec49-47d7-b734-969111fcf06b:2027-02-10",
+     "id": "sch-wsfcs:757b1902-62d3-4832-a7aa-009f869341b6:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -4757,7 +4770,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cd1f59a5-7f44-4bf7-9c60-2c029cf220de:2027-02-15",
+     "id": "sch-wsfcs:dbe4e8cc-c5d5-4be9-bb8f-19397b717bbb:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -4776,7 +4789,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:5a30b1c0-e4de-4ec5-912d-2412aebd7007:2027-03-09",
+     "id": "sch-wsfcs:ff900c8d-cb02-434b-b626-ac35f68d4d87:2027-03-09",
      "name": "End of 3rd Quarter",
      "url": null,
      "date": "2027-03-09",
@@ -4795,7 +4808,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cc8709cc-dab8-4d54-bd3c-3bae777b4944:2027-03-10",
+     "id": "sch-wsfcs:401e2201-367a-48b3-9d50-b7d5dba86580:2027-03-10",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2027-03-10",
@@ -4814,6 +4827,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -4883,16 +4897,16 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 28,
-     "summary": "Mostly Cloudy",
-     "precip": 10
+     "summary": "Mostly Clear",
+     "precip": 3
     },
     {
      "date": "2026-12-18",
      "high": 52,
      "low": 29,
-     "summary": "Patchy Fog then Sunny",
+     "summary": "Sunny",
      "precip": 0
     },
     {
@@ -4932,6 +4946,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -4948,10 +4963,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 43,
+     "high": null,
      "low": 28,
-     "summary": "Slight Chance Light Rain",
-     "precip": 24
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 20
     },
     {
      "date": "2026-12-18",
@@ -4998,7 +5013,7 @@
    ],
    "events": [
     {
-     "id": "sch-surry:90da1ff1-a751-4e13-9d67-1a7c12290b28:2026-12-17",
+     "id": "sch-surry:181b6baa-64d6-4bc2-856c-b8d8f0137106:2026-12-17",
      "name": "GMS Winter Concert",
      "url": null,
      "date": "2026-12-17",
@@ -5017,7 +5032,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:8eb7b35c-a2c5-4e98-8216-26e8330966ae:2026-12-18",
+     "id": "sch-surry:aa23c72c-fe50-4d22-9850-1599ecc1e13a:2026-12-18",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2026-12-18",
@@ -5036,7 +5051,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:75d86db3-e4d8-42e8-96e2-2a5e1585f67d:2026-12-21",
+     "id": "sch-surry:d3357896-dcfb-4fbd-8d18-62f16d282564:2026-12-21",
      "name": "Winter Break - No School for Students (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -5055,7 +5070,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:cb5afbaa-42a5-4195-9afe-ec0a07c7da65:2027-01-04",
+     "id": "sch-surry:5b6c302a-1b5f-461a-be1b-02f38abbc272:2027-01-04",
      "name": "Staff Development - No School for Students",
      "url": null,
      "date": "2027-01-04",
@@ -5074,7 +5089,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:55eb071b-dd4f-4c6c-a948-5485838c0fae:2027-01-18",
+     "id": "sch-surry:cae42cb3-8bdb-4bd6-8433-3aed25201300:2027-01-18",
      "name": "Martin Luther King Jr. Day - No School for Students",
      "url": null,
      "date": "2027-01-18",
@@ -5093,7 +5108,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:30b4edde-b41b-447e-bdc3-cc5629d25674:2027-02-05",
+     "id": "sch-surry:364dfcf5-df2e-4790-9de7-e4cf2ce53f6b:2027-02-05",
      "name": "Early Dismissal at 1:00 PM - Staff Development",
      "url": null,
      "date": "2027-02-05",
@@ -5112,7 +5127,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:35a5aa90-5e50-411a-a9a7-c24b001e372b:2027-02-26",
+     "id": "sch-surry:9861e33c-e308-42e9-941b-aede73f0917e:2027-02-26",
      "name": "Required Workday / Parent Conferences",
      "url": null,
      "date": "2027-02-26",
@@ -5131,7 +5146,7 @@
      "source": "Surry County Schools"
     },
     {
-     "id": "sch-surry:c74494f0-d72a-4732-9e3c-109a28795d01:2027-03-08",
+     "id": "sch-surry:5a616153-c3b1-4bd4-9ad2-587545c41a01:2027-03-08",
      "name": "Spring Break - No School for Students (Mar 8 – Mar 12)",
      "url": null,
      "date": "2027-03-08",
@@ -5150,6 +5165,7 @@
      "source": "Surry County Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -5222,10 +5238,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 48,
+     "high": null,
      "low": 27,
-     "summary": "Slight Chance Light Rain",
-     "precip": 24
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 20
     },
     {
      "date": "2026-12-18",
@@ -5272,7 +5288,7 @@
    ],
    "events": [
     {
-     "id": "sch-wsfcs:4de097e2-b6b8-44a0-bba7-6992be45dc96:2026-12-18",
+     "id": "sch-wsfcs:beeb8955-d5a0-4e1c-a100-20796983b960:2026-12-18",
      "name": "End of 2nd Quarter, 1st Semester (All Schools)",
      "url": null,
      "date": "2026-12-18",
@@ -5291,7 +5307,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:1f9807b6-d24c-426c-aa17-17adf95bda34:2026-12-21",
+     "id": "sch-wsfcs:04d8c1b8-4a66-45f5-a161-9bca04c3bfa3:2026-12-21",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2026-12-21",
@@ -5310,7 +5326,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ca205c4f-7fbb-4b74-8904-7fb70bc611d7:2026-12-21",
+     "id": "sch-wsfcs:5241caa3-77de-40fa-8faa-b949aac3dc78:2026-12-21",
      "name": "Winter Break for Students (through Jan 4)",
      "url": null,
      "date": "2026-12-21",
@@ -5329,7 +5345,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:de3c7ac9-1200-440f-a035-07b1ee091ec8:2026-12-22",
+     "id": "sch-wsfcs:1c5ae932-706d-4a9e-a64e-3996b044784e:2026-12-22",
      "name": "(B)reak Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-22",
@@ -5348,7 +5364,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:afa0541a-5131-400f-bfcc-57a88eb5e459:2026-12-23",
+     "id": "sch-wsfcs:4718150a-518e-4b01-8116-9a153145c471:2026-12-23",
      "name": "(L)eave Day for Staff (All Schools)",
      "url": null,
      "date": "2026-12-23",
@@ -5367,7 +5383,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:7587a042-5216-42bd-b259-0d0493f72c09:2026-12-24",
+     "id": "sch-wsfcs:75007a67-0d65-4eaf-8f15-5ef1d62b97ae:2026-12-24",
      "name": "Christmas (H)oliday Observed (through Dec 28)",
      "url": null,
      "date": "2026-12-24",
@@ -5386,7 +5402,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:ffb2fd49-c1ea-46ff-8be8-d626c1ff4f85:2026-12-29",
+     "id": "sch-wsfcs:613551e9-7f8c-4e6c-8bb6-db5e5fb1e798:2026-12-29",
      "name": "(L)eave Day for Staff (All Schools) (through Dec 31)",
      "url": null,
      "date": "2026-12-29",
@@ -5405,7 +5421,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:9b296a00-f2f4-4118-9237-6d6e54aaa888:2027-01-01",
+     "id": "sch-wsfcs:1c502ed4-a543-41b1-b70e-d45c85cd3785:2027-01-01",
      "name": "New Year's (H)oliday Observed",
      "url": null,
      "date": "2027-01-01",
@@ -5424,7 +5440,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:f441df4f-cf4a-4335-8138-f5b8779690e6:2027-01-04",
+     "id": "sch-wsfcs:7a8f47c0-5da4-4e8e-a8e0-9e0781231abf:2027-01-04",
      "name": "RS: Reserve for Schools Day",
      "url": null,
      "date": "2027-01-04",
@@ -5443,7 +5459,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:23be88f5-18cc-4e43-8d76-09196290793d:2027-01-07",
+     "id": "sch-wsfcs:b47e997b-2229-4d83-9bed-517530636b62:2027-01-07",
      "name": "Reynolds Revue and Magnet Showcase",
      "url": null,
      "date": "2027-01-07",
@@ -5462,7 +5478,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a7082df8-ef51-4c8c-bb74-5cc68fb0fa62:2027-01-18",
+     "id": "sch-wsfcs:6ffaf674-4609-4227-b0f8-0b1941c71f66:2027-01-18",
      "name": "Martin Luther King Jr. Day Obersved, (H)oliday (No School for Students)",
      "url": null,
      "date": "2027-01-18",
@@ -5481,7 +5497,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:a1d7c0bb-ec49-47d7-b734-969111fcf06b:2027-02-10",
+     "id": "sch-wsfcs:757b1902-62d3-4832-a7aa-009f869341b6:2027-02-10",
      "name": "Quarter 3 Progress Reports",
      "url": null,
      "date": "2027-02-10",
@@ -5500,7 +5516,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cd1f59a5-7f44-4bf7-9c60-2c029cf220de:2027-02-15",
+     "id": "sch-wsfcs:dbe4e8cc-c5d5-4be9-bb8f-19397b717bbb:2027-02-15",
      "name": "PD: Professional Day for Teachers (No School for Students)",
      "url": null,
      "date": "2027-02-15",
@@ -5519,7 +5535,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:5a30b1c0-e4de-4ec5-912d-2412aebd7007:2027-03-09",
+     "id": "sch-wsfcs:ff900c8d-cb02-434b-b626-ac35f68d4d87:2027-03-09",
      "name": "End of 3rd Quarter",
      "url": null,
      "date": "2027-03-09",
@@ -5538,7 +5554,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     },
     {
-     "id": "sch-wsfcs:cc8709cc-dab8-4d54-bd3c-3bae777b4944:2027-03-10",
+     "id": "sch-wsfcs:401e2201-367a-48b3-9d50-b7d5dba86580:2027-03-10",
      "name": "RT: Reserve for Teachers Day (No School for Students)",
      "url": null,
      "date": "2027-03-10",
@@ -5557,6 +5573,7 @@
      "source": "Winston-Salem/Forsyth Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -5628,10 +5645,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 28,
-     "summary": "Chance Light Rain",
-     "precip": 27
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 21
     },
     {
      "date": "2026-12-18",
@@ -5677,6 +5694,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Krispy Kreme offers free doughnut Friday to Triad ugly sweater wearers",
@@ -5748,9 +5766,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 48,
+     "high": null,
      "low": 28,
-     "summary": "Mostly Cloudy",
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
      "precip": 18
     },
     {
@@ -5797,6 +5815,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "2 Asheboro men arrested in sting operation",
@@ -5886,10 +5905,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 49,
+     "high": null,
      "low": 27,
-     "summary": "Slight Chance Rain Showers",
-     "precip": 21
+     "summary": "Slight Chance Light Rain then Mostly Clear",
+     "precip": 19
     },
     {
      "date": "2026-12-18",
@@ -5935,6 +5954,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Poll: Rising prices top North Carolinians’ priorities for the new Congress",
@@ -6002,9 +6022,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 34,
-     "summary": "Partly Sunny",
+     "summary": "Partly Cloudy",
      "precip": 0
     },
     {
@@ -6698,6 +6718,7 @@
      "source": "Hamilton County Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Red Bank Police Department receives fifth accreditation award",
@@ -7473,6 +7494,7 @@
      "source": "Hamilton County Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Red Bank Police Department receives fifth accreditation award",
@@ -7550,10 +7572,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 42,
+     "high": null,
      "low": 31,
      "summary": "Mostly Cloudy",
-     "precip": 2
+     "precip": 0
     },
     {
      "date": "2026-12-18",
@@ -7600,7 +7622,7 @@
    ],
    "events": [
     {
-     "id": "sch-cleveland:429d49f0-c7e6-448f-8857-b9ee58c9ed56:2026-12-18",
+     "id": "sch-cleveland:5f94949e-ffc7-468b-8416-b39c10eb0229:2026-12-18",
      "name": "Abbreviated Day",
      "url": null,
      "date": "2026-12-18",
@@ -7619,7 +7641,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:8779841f-28b5-4129-8886-d722da955acf:2026-12-21",
+     "id": "sch-cleveland:576123b5-6f0d-40f3-b10b-a6a12cc41be9:2026-12-21",
      "name": "Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -7638,7 +7660,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:7d251e9f-c910-4f88-910a-2e1d4c3015b3:2027-01-04",
+     "id": "sch-cleveland:fe25b261-ff5b-4eed-b286-c7a6e504b4aa:2027-01-04",
      "name": "Teacher In-Service Day (through Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -7657,7 +7679,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:c4e95d6a-4244-4084-ad08-89112a04befa:2027-01-18",
+     "id": "sch-cleveland:786798ab-31d5-42b5-8204-4f1d2b7101da:2027-01-18",
      "name": "Martin Luther King Jr. Day",
      "url": null,
      "date": "2027-01-18",
@@ -7676,7 +7698,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:4faec8a4-e358-4127-ad35-d7dd4f9acf5f:2027-02-15",
+     "id": "sch-cleveland:d8a4d85c-50b7-4959-9a1b-1174e62e74d8:2027-02-15",
      "name": "President's Day",
      "url": null,
      "date": "2027-02-15",
@@ -7695,7 +7717,7 @@
      "source": "Cleveland City Schools"
     },
     {
-     "id": "sch-cleveland:3257659a-4c5f-4272-a755-5cbad2afab06:2027-03-08",
+     "id": "sch-cleveland:937f7d93-ce78-4d54-b7e2-eb8e91f10612:2027-03-08",
      "name": "Spring Break (Mar 8 – Mar 12)",
      "url": null,
      "date": "2027-03-08",
@@ -7714,6 +7736,7 @@
      "source": "Cleveland City Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Red Bank Police Department receives fifth accreditation award",
@@ -7805,9 +7828,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 43,
+     "high": null,
      "low": 33,
-     "summary": "Partly Sunny",
+     "summary": "Partly Cloudy",
      "precip": 0
     },
     {
@@ -8501,6 +8524,7 @@
      "source": "Hamilton County Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Red Bank Police Department receives fifth accreditation award",
@@ -8580,9 +8604,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 33,
-     "summary": "Partly Sunny",
+     "summary": "Partly Cloudy",
      "precip": 0
     },
     {
@@ -9276,6 +9300,7 @@
      "source": "Hamilton County Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Red Bank Police Department receives fifth accreditation award",
@@ -9353,16 +9378,16 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 50,
+     "high": null,
      "low": 33,
-     "summary": "Partly Sunny",
+     "summary": "Mostly Cloudy",
      "precip": 0
     },
     {
      "date": "2026-12-18",
      "high": 49,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Mostly Sunny",
      "precip": 0
     },
     {
@@ -9650,6 +9675,7 @@
      "source": "Visit Chattanooga"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Red Bank Police Department receives fifth accreditation award",
@@ -9729,9 +9755,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 46,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -10596,6 +10622,7 @@
      "source": "City of Alexandria"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "JUST IN: Man charged with sexual assault of child at Fairfax City gym",
@@ -10686,9 +10713,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 25,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 11
     },
     {
@@ -10735,6 +10762,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "FCPS students among thousands impacted by Hazel Health data breach",
@@ -10826,9 +10854,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 46,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -11693,6 +11721,7 @@
      "source": "City of Alexandria"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "JUST IN: Man charged with sexual assault of child at Fairfax City gym",
@@ -11784,9 +11813,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 29,
-     "summary": "Sunny",
+     "summary": "Mostly Clear",
      "precip": 13
     },
     {
@@ -12271,6 +12300,7 @@
      "source": "Charlottesville City Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph",
@@ -12362,9 +12392,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 13
     },
     {
@@ -12849,6 +12879,7 @@
      "source": "Charlottesville City Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph",
@@ -12939,9 +12970,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 46,
+     "high": null,
      "low": 31,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -13806,6 +13837,7 @@
      "source": "City of Alexandria"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "JUST IN: Man charged with sexual assault of child at Fairfax City gym",
@@ -13896,9 +13928,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 13
     },
     {
@@ -13965,6 +13997,7 @@
      "source": "Visit Fairfax"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "JUST IN: Man charged with sexual assault of child at Fairfax City gym",
@@ -14054,9 +14087,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -14389,6 +14422,7 @@
      "source": "Prince William County Schools"
     }
    ],
+   "roads": [],
    "news": []
   },
   {
@@ -14403,9 +14437,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 46,
+     "high": null,
      "low": 32,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 11
     },
     {
@@ -14452,6 +14486,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "FCPS students among thousands impacted by Hazel Health data breach",
@@ -14539,9 +14574,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 39,
+     "high": null,
      "low": 25,
-     "summary": "Mostly Sunny",
+     "summary": "Partly Cloudy",
      "precip": 14
     },
     {
@@ -14588,6 +14623,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -14606,10 +14642,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 40,
+     "high": null,
      "low": 31,
-     "summary": "Chance Light Rain",
-     "precip": 46
+     "summary": "Chance Rain And Snow then Mostly Cloudy",
+     "precip": 41
     },
     {
      "date": "2026-12-18",
@@ -14675,7 +14711,7 @@
      "source": "Town of Christiansburg"
     },
     {
-     "id": "sch-mcps-va:b043eca7-d776-4eb4-9391-6855d76b670a:2026-12-21",
+     "id": "sch-mcps-va:f1ec7a05-6835-4277-83be-7c8ea33eb15b:2026-12-21",
      "name": "School Closed - Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -14694,7 +14730,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:fb67591d-e8f5-46f2-b6a5-c6c8937101f2:2026-12-21",
+     "id": "sch-mcps-va:8585f2a1-cc8f-4dd2-9182-971a3c82589f:2026-12-21",
      "name": "Winter Break (Closed) (through Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -14713,7 +14749,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:169bd89d-526d-4f44-8d16-a642f7aaa9e5:2027-01-04",
+     "id": "sch-mcps-va:a156ae34-210f-4d44-941e-59cea8896ee4:2027-01-04",
      "name": "Teacher Work Days (Jan 4 – Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -14732,7 +14768,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:e85de3bd-a7f8-4dac-a645-3071ead6312d:2027-01-04",
+     "id": "sch-mcps-va:35e769f9-e14f-4c0f-903d-eb9a5f7ba566:2027-01-04",
      "name": "Teacher Workday (through Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -14751,7 +14787,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ac85ff41-bc6d-471b-a379-677deed33dc3:2027-01-18",
+     "id": "sch-mcps-va:eeb49129-5af7-433e-9421-1e17b1e4e89f:2027-01-18",
      "name": "School Closed - MLK Day",
      "url": null,
      "date": "2027-01-18",
@@ -14770,7 +14806,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:1b0288ac-b6f1-4b41-8194-ce24426e4cc3:2027-01-18",
+     "id": "sch-mcps-va:b49a1341-6c0b-4cf5-aca7-5fb17a756343:2027-01-18",
      "name": "Martin Luther King Jr. Day (Closed)",
      "url": null,
      "date": "2027-01-18",
@@ -14789,7 +14825,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:81929938-b4b3-4dde-8469-a7919e024f76:2027-02-15",
+     "id": "sch-mcps-va:dab5017e-698b-4923-99b0-1630fad2808e:2027-02-15",
      "name": "School Closed - President's Day",
      "url": null,
      "date": "2027-02-15",
@@ -14808,7 +14844,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:bef1b1b7-cea0-4678-90ac-9d47c67e1159:2027-02-15",
+     "id": "sch-mcps-va:b72c0521-e665-4489-a279-386b6fdfcfb3:2027-02-15",
      "name": "Presidents' Day (Closed)",
      "url": null,
      "date": "2027-02-15",
@@ -14827,7 +14863,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ff98def5-b4b8-40a8-a8d0-06dc44d7d905:2027-03-10",
+     "id": "sch-mcps-va:93622211-ef7e-4ec1-b613-bf310f5861b2:2027-03-10",
      "name": "Teacher Work Day",
      "url": null,
      "date": "2027-03-10",
@@ -14846,7 +14882,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ff315f05-ef3f-4e2d-88ed-075500e45dde:2027-03-10",
+     "id": "sch-mcps-va:328a5cba-5b40-4619-b62e-954980cb1ca6:2027-03-10",
      "name": "Teacher Workday",
      "url": null,
      "date": "2027-03-10",
@@ -14865,7 +14901,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:2b8ab385-e296-4c58-897e-9afeba93b572:2027-03-15",
+     "id": "sch-mcps-va:adaf6fa0-5075-4f33-9102-c61c8353c14d:2027-03-15",
      "name": "Conference Week (Mar 15 – Mar 19)",
      "url": null,
      "date": "2027-03-15",
@@ -14884,7 +14920,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ef959ed5-7562-435b-a9dd-af8edfe1d0fc:2027-03-16",
+     "id": "sch-mcps-va:234f3d84-7fb8-4007-b2b5-d6c7e94888cd:2027-03-16",
      "name": "Parent/Teacher Conferences (through Mar 17)",
      "url": null,
      "date": "2027-03-16",
@@ -14903,7 +14939,51 @@
      "source": "Montgomery County (VA) Schools"
     }
    ],
-   "news": []
+   "roads": [],
+   "news": [
+    {
+     "title": "Holiday Heroes: Musicians to band together Saturday to fight regional hunger",
+     "url": "https://roanoke.com/news/local/article_de914018-81bf-436a-8c5f-3eea4ff4a9c2.html",
+     "published": "2026-12-17T11:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "VDOT delays changes to I-81's Exit 150 in Botetourt",
+     "url": "https://roanoke.com/news/local/article_88d509cb-10be-4c7e-992a-2a8eb6652594.html",
+     "published": "2026-12-15T01:08:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Rocky Mount pursues term limits for a fourth time",
+     "url": "https://roanoke.com/news/local/article_71b951ca-6094-4546-9560-f5305644129e.html",
+     "published": "2026-12-14T20:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Paying for true love's Twelve Days of Christmas gifts costs how much? 👀",
+     "url": "https://roanoke.com/news/local/article_ce05e113-4fdb-524d-a106-986a298043b4.html",
+     "published": "2026-12-13T17:30:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Franklin County association works to support fire and EMS volunteers",
+     "url": "https://roanoke.com/news/local/article_470c6d1f-a05c-4fbe-bb64-779c456cc6b4.html",
+     "published": "2026-12-13T11:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Epic Roanoke Valley Taco Bell run covers 34 miles, 3,800 calories of fast food",
+     "url": "https://roanoke.com/news/local/article_cbaf2417-0012-455f-a05e-2efcbef39fd2.html",
+     "published": "2026-12-12T10:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "I-81 southbound Exit 150A closing, new traffic signal at Exit 150B, VDOT says",
+     "url": "https://roanoke.com/news/local/article_2a0850c6-dd97-4a02-a9ae-da0e4eabd7b4.html",
+     "published": "2026-12-12T09:45:00.000Z",
+     "source": "Roanoke Times"
+    }
+   ]
   },
   {
    "id": "va-springfield-5250-g-port-royal-rd",
@@ -14920,9 +15000,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 29,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 11
     },
     {
@@ -14989,6 +15069,7 @@
      "source": "Visit Fairfax"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "JUST IN: Man charged with sexual assault of child at Fairfax City gym",
@@ -15078,9 +15159,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 51,
+     "high": null,
      "low": 27,
-     "summary": "Partly Sunny",
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
      "precip": 16
     },
     {
@@ -15127,6 +15208,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -15146,9 +15228,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 11
     },
     {
@@ -15234,7 +15316,7 @@
      "source": "City of Falls Church"
     },
     {
-     "id": "sch-fccps:e9b74d13-e2f0-4732-967b-90956889c734:2026-12-21",
+     "id": "sch-fccps:6c48d587-bcfb-4eb9-b23c-5cb05f608512:2026-12-21",
      "name": "Winter Break (FCCPS Closed) (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -15253,7 +15335,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:93d40f9e-9598-471c-a1ea-0f0280116887:2026-12-25",
+     "id": "sch-fccps:9313bd47-5205-40b7-82e8-a39e494a6402:2026-12-25",
      "name": "Christmas (Information)",
      "url": null,
      "date": "2026-12-25",
@@ -15272,7 +15354,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:a8165c95-42b1-43e2-a6fb-bc7f9db4b911:2026-12-26",
+     "id": "sch-fccps:4d8559fb-1df8-4c35-8edd-49227f797398:2026-12-26",
      "name": "Kwanzaa (Information) (Dec 26 – Jan 1)",
      "url": null,
      "date": "2026-12-26",
@@ -15329,7 +15411,7 @@
      "source": "City of Falls Church"
     },
     {
-     "id": "sch-fccps:535e4822-e736-4c51-9455-db12e8f8b549:2027-01-01",
+     "id": "sch-fccps:4f2df3a5-4ecd-4d6e-8111-e3febdd02faa:2027-01-01",
      "name": "New Year's Day (FCCPS CLOSED)",
      "url": null,
      "date": "2027-01-01",
@@ -15367,7 +15449,7 @@
      "source": "City of Falls Church"
     },
     {
-     "id": "sch-fccps:2a2195d5-c6cd-44a0-a358-79867f065eaa:2027-01-04",
+     "id": "sch-fccps:b844c5bd-a4d5-4cf9-97c3-34f9fe2f892d:2027-01-04",
      "name": "School Reopens",
      "url": null,
      "date": "2027-01-04",
@@ -15386,7 +15468,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:d31215db-57c8-45da-9022-cf650dc29e1b:2027-01-10",
+     "id": "sch-fccps:61590c18-2211-4dad-9553-8adf8b32ebd5:2027-01-10",
      "name": "Technology Use in Schools Town Hall",
      "url": null,
      "date": "2027-01-10",
@@ -15405,7 +15487,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:77970af3-775f-4ea5-82bb-6a82b6f15555:2027-01-11",
+     "id": "sch-fccps:d1e3aa3e-d2b1-4882-9758-673ef8a141df:2027-01-11",
      "name": "Virginia School Principal Appreciation Week (Jan 11 – Jan 15)",
      "url": null,
      "date": "2027-01-11",
@@ -15424,7 +15506,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:d2a6331d-a29e-44c1-adb1-cd5b42bce999:2027-01-18",
+     "id": "sch-fccps:f9b18f65-68a2-4899-8812-792924f752f7:2027-01-18",
      "name": "Martin Luther King Jr's Birthday - No School for Students and Staff",
      "url": null,
      "date": "2027-01-18",
@@ -15443,7 +15525,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:34822908-5fe0-448e-bac3-2aec2cf3bbb2:2027-01-22",
+     "id": "sch-fccps:f5351cde-6bf0-4594-ae06-2affbd220d46:2027-01-22",
      "name": "End of Q2",
      "url": null,
      "date": "2027-01-22",
@@ -15462,7 +15544,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:bb63c29d-5766-43fe-be3a-5e1a1f51dc70:2027-01-25",
+     "id": "sch-fccps:ca8e4dd6-a3ad-4ccf-a99a-0e54e0c3aecc:2027-01-25",
      "name": "Teacher Workday - No School for Students",
      "url": null,
      "date": "2027-01-25",
@@ -15481,7 +15563,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:7de23d6e-d67b-4af9-8e76-cbde64dbcf8b:2027-02-01",
+     "id": "sch-fccps:653d4508-6728-45e9-a779-7d770bcd7d67:2027-02-01",
      "name": "Black History Month (Feb 1 – Feb 28)",
      "url": null,
      "date": "2027-02-01",
@@ -15500,7 +15582,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:18f47867-c1b5-473b-a3c4-d67b926fee45:2027-02-01",
+     "id": "sch-fccps:4eeabebc-11b7-489b-8297-ecff8f480a72:2027-02-01",
      "name": "National School Counseling Week (Feb 1 – Feb 5)",
      "url": null,
      "date": "2027-02-01",
@@ -15519,7 +15601,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:04fd08d5-f7f1-4be3-94ff-a5e6d70e4497:2027-02-06",
+     "id": "sch-fccps:6f55adf0-c269-4981-8dd4-8d0037e7a82e:2027-02-06",
      "name": "Lunar New Year",
      "url": null,
      "date": "2027-02-06",
@@ -15538,7 +15620,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:58bab10a-a66c-4aaa-bc93-848661ab20ae:2027-02-07",
+     "id": "sch-fccps:1f17ce1c-1f80-418e-a858-d9e504d2067d:2027-02-07",
      "name": "Ramadan (Information) (Feb 7 – Mar 8)",
      "url": null,
      "date": "2027-02-07",
@@ -15557,7 +15639,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:17962202-3853-47fb-a512-dbf9e5a5c60a:2027-02-08",
+     "id": "sch-fccps:8904c5a3-5c33-4ebb-9a26-c92f19b6b7e4:2027-02-08",
      "name": "Crossing Guard Appreciation Week (Feb 8 – Feb 12)",
      "url": null,
      "date": "2027-02-08",
@@ -15576,7 +15658,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:9ef5aab5-7e80-48e3-97c3-2b5c43e613f7:2027-02-08",
+     "id": "sch-fccps:a655a6f9-fdd0-4ecf-aaa0-6dc13f924a14:2027-02-08",
      "name": "Virginia Kindness Week (Feb 8 – Feb 12)",
      "url": null,
      "date": "2027-02-08",
@@ -15595,7 +15677,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:36d94dcc-0cbc-4e6a-9bb9-5aed0d73fdc2:2027-02-15",
+     "id": "sch-fccps:314e7968-f5ce-4399-aeb2-3399bf6b9bb8:2027-02-15",
      "name": "President's Day (FCCPS Closed)",
      "url": null,
      "date": "2027-02-15",
@@ -15614,7 +15696,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:0bcc0ec6-02d2-44f5-80e4-0e96c503c866:2027-02-15",
+     "id": "sch-fccps:9cba1308-6733-4690-bb17-178415373236:2027-02-15",
      "name": "School Resource Officer Appreciation Day",
      "url": null,
      "date": "2027-02-15",
@@ -15633,7 +15715,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:9d9b9e1b-2c65-42f6-b208-f9132c790c2a:2027-02-27",
+     "id": "sch-fccps:d9bbb20b-eda8-48ae-99fc-526b56be1cb7:2027-02-27",
      "name": "FCEF Bingo Night",
      "url": null,
      "date": "2027-02-27",
@@ -15652,7 +15734,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:05e8b722-47f2-429b-bbab-7c81358a7ead:2027-03-01",
+     "id": "sch-fccps:9d5b2f0f-8f71-4777-a744-212e62f402cd:2027-03-01",
      "name": "Developmental Disabilities Awareness Month (Mar 1 – Mar 31)",
      "url": null,
      "date": "2027-03-01",
@@ -15671,7 +15753,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:1efd490e-45b4-42bc-bdd1-bc1348c0be33:2027-03-01",
+     "id": "sch-fccps:281e3ca6-d43e-42be-bff2-f7b40c2b616e:2027-03-01",
      "name": "Irish American Heritage Month (Mar 1 – Mar 31)",
      "url": null,
      "date": "2027-03-01",
@@ -15690,7 +15772,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:0a599d05-84ec-4fd1-aa36-83e45da76648:2027-03-01",
+     "id": "sch-fccps:e997d4a9-d5ba-48f0-8df0-4294a3dfb97f:2027-03-01",
      "name": "Music in Our Schools Month (Mar 1 – Mar 31)",
      "url": null,
      "date": "2027-03-01",
@@ -15709,7 +15791,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:1aeadc44-d8d2-44e9-b437-6d5fc2b2b49a:2027-03-01",
+     "id": "sch-fccps:0f270841-e470-4302-a4cd-976b7831feab:2027-03-01",
      "name": "School Social Work Week (Mar 1 – Mar 5)",
      "url": null,
      "date": "2027-03-01",
@@ -15728,7 +15810,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:f2d5b2ff-b0e4-45ee-8a3f-1664ea81d01a:2027-03-01",
+     "id": "sch-fccps:8f7fcbc2-7837-4554-8064-a8dec49db2cf:2027-03-01",
      "name": "Women’s History Month (Mar 1 – Mar 31)",
      "url": null,
      "date": "2027-03-01",
@@ -15747,7 +15829,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:82a78532-f4e9-4025-bdec-04fb52c5a34f:2027-03-04",
+     "id": "sch-fccps:67e68f48-88d0-41c3-8b8c-8aeb2166faab:2027-03-04",
      "name": "School Maintenance Worker Appreciation Day",
      "url": null,
      "date": "2027-03-04",
@@ -15766,7 +15848,7 @@
      "source": "Falls Church City Schools"
     },
     {
-     "id": "sch-fccps:b7202334-d4d4-4614-b835-765bcdf9e270:2027-03-10",
+     "id": "sch-fccps:8a4d289f-2ee3-4195-967d-c037bac8b577:2027-03-10",
      "name": "Eid al Fitr (Religious Observance) Predicted",
      "url": null,
      "date": "2027-03-10",
@@ -15785,6 +15867,7 @@
      "source": "Falls Church City Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "JUST IN: Man charged with sexual assault of child at Fairfax City gym",
@@ -15872,9 +15955,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 41,
+     "high": null,
      "low": 26,
-     "summary": "Mostly Sunny",
+     "summary": "Partly Cloudy",
      "precip": 14
     },
     {
@@ -15921,6 +16004,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -16008,7 +16092,7 @@
      "source": "Town of Christiansburg"
     },
     {
-     "id": "sch-mcps-va:b043eca7-d776-4eb4-9391-6855d76b670a:2026-12-21",
+     "id": "sch-mcps-va:f1ec7a05-6835-4277-83be-7c8ea33eb15b:2026-12-21",
      "name": "School Closed - Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -16027,7 +16111,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:fb67591d-e8f5-46f2-b6a5-c6c8937101f2:2026-12-21",
+     "id": "sch-mcps-va:8585f2a1-cc8f-4dd2-9182-971a3c82589f:2026-12-21",
      "name": "Winter Break (Closed) (through Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -16046,7 +16130,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:169bd89d-526d-4f44-8d16-a642f7aaa9e5:2027-01-04",
+     "id": "sch-mcps-va:a156ae34-210f-4d44-941e-59cea8896ee4:2027-01-04",
      "name": "Teacher Work Days (Jan 4 – Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -16065,7 +16149,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:e85de3bd-a7f8-4dac-a645-3071ead6312d:2027-01-04",
+     "id": "sch-mcps-va:35e769f9-e14f-4c0f-903d-eb9a5f7ba566:2027-01-04",
      "name": "Teacher Workday (through Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -16084,7 +16168,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ac85ff41-bc6d-471b-a379-677deed33dc3:2027-01-18",
+     "id": "sch-mcps-va:eeb49129-5af7-433e-9421-1e17b1e4e89f:2027-01-18",
      "name": "School Closed - MLK Day",
      "url": null,
      "date": "2027-01-18",
@@ -16103,7 +16187,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:1b0288ac-b6f1-4b41-8194-ce24426e4cc3:2027-01-18",
+     "id": "sch-mcps-va:b49a1341-6c0b-4cf5-aca7-5fb17a756343:2027-01-18",
      "name": "Martin Luther King Jr. Day (Closed)",
      "url": null,
      "date": "2027-01-18",
@@ -16122,7 +16206,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:81929938-b4b3-4dde-8469-a7919e024f76:2027-02-15",
+     "id": "sch-mcps-va:dab5017e-698b-4923-99b0-1630fad2808e:2027-02-15",
      "name": "School Closed - President's Day",
      "url": null,
      "date": "2027-02-15",
@@ -16141,7 +16225,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:bef1b1b7-cea0-4678-90ac-9d47c67e1159:2027-02-15",
+     "id": "sch-mcps-va:b72c0521-e665-4489-a279-386b6fdfcfb3:2027-02-15",
      "name": "Presidents' Day (Closed)",
      "url": null,
      "date": "2027-02-15",
@@ -16160,7 +16244,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ff98def5-b4b8-40a8-a8d0-06dc44d7d905:2027-03-10",
+     "id": "sch-mcps-va:93622211-ef7e-4ec1-b613-bf310f5861b2:2027-03-10",
      "name": "Teacher Work Day",
      "url": null,
      "date": "2027-03-10",
@@ -16179,7 +16263,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ff315f05-ef3f-4e2d-88ed-075500e45dde:2027-03-10",
+     "id": "sch-mcps-va:328a5cba-5b40-4619-b62e-954980cb1ca6:2027-03-10",
      "name": "Teacher Workday",
      "url": null,
      "date": "2027-03-10",
@@ -16198,7 +16282,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:2b8ab385-e296-4c58-897e-9afeba93b572:2027-03-15",
+     "id": "sch-mcps-va:adaf6fa0-5075-4f33-9102-c61c8353c14d:2027-03-15",
      "name": "Conference Week (Mar 15 – Mar 19)",
      "url": null,
      "date": "2027-03-15",
@@ -16217,7 +16301,7 @@
      "source": "Montgomery County (VA) Schools"
     },
     {
-     "id": "sch-mcps-va:ef959ed5-7562-435b-a9dd-af8edfe1d0fc:2027-03-16",
+     "id": "sch-mcps-va:234f3d84-7fb8-4007-b2b5-d6c7e94888cd:2027-03-16",
      "name": "Parent/Teacher Conferences (through Mar 17)",
      "url": null,
      "date": "2027-03-16",
@@ -16236,7 +16320,51 @@
      "source": "Montgomery County (VA) Schools"
     }
    ],
-   "news": []
+   "roads": [],
+   "news": [
+    {
+     "title": "Holiday Heroes: Musicians to band together Saturday to fight regional hunger",
+     "url": "https://roanoke.com/news/local/article_de914018-81bf-436a-8c5f-3eea4ff4a9c2.html",
+     "published": "2026-12-17T11:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "VDOT delays changes to I-81's Exit 150 in Botetourt",
+     "url": "https://roanoke.com/news/local/article_88d509cb-10be-4c7e-992a-2a8eb6652594.html",
+     "published": "2026-12-15T01:08:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Rocky Mount pursues term limits for a fourth time",
+     "url": "https://roanoke.com/news/local/article_71b951ca-6094-4546-9560-f5305644129e.html",
+     "published": "2026-12-14T20:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Paying for true love's Twelve Days of Christmas gifts costs how much? 👀",
+     "url": "https://roanoke.com/news/local/article_ce05e113-4fdb-524d-a106-986a298043b4.html",
+     "published": "2026-12-13T17:30:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Franklin County association works to support fire and EMS volunteers",
+     "url": "https://roanoke.com/news/local/article_470c6d1f-a05c-4fbe-bb64-779c456cc6b4.html",
+     "published": "2026-12-13T11:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Epic Roanoke Valley Taco Bell run covers 34 miles, 3,800 calories of fast food",
+     "url": "https://roanoke.com/news/local/article_cbaf2417-0012-455f-a05e-2efcbef39fd2.html",
+     "published": "2026-12-12T10:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "I-81 southbound Exit 150A closing, new traffic signal at Exit 150B, VDOT says",
+     "url": "https://roanoke.com/news/local/article_2a0850c6-dd97-4a02-a9ae-da0e4eabd7b4.html",
+     "published": "2026-12-12T09:45:00.000Z",
+     "source": "Roanoke Times"
+    }
+   ]
   },
   {
    "id": "va-staunton-102-crossing-way",
@@ -16250,9 +16378,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 39,
+     "high": null,
      "low": 27,
-     "summary": "Mostly Sunny",
+     "summary": "Partly Cloudy then Slight Chance Snow Showers",
      "precip": 15
     },
     {
@@ -16299,6 +16427,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -16651,7 +16780,51 @@
      "source": "City of Salem"
     }
    ],
-   "news": []
+   "roads": [],
+   "news": [
+    {
+     "title": "Holiday Heroes: Musicians to band together Saturday to fight regional hunger",
+     "url": "https://roanoke.com/news/local/article_de914018-81bf-436a-8c5f-3eea4ff4a9c2.html",
+     "published": "2026-12-17T11:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "VDOT delays changes to I-81's Exit 150 in Botetourt",
+     "url": "https://roanoke.com/news/local/article_88d509cb-10be-4c7e-992a-2a8eb6652594.html",
+     "published": "2026-12-15T01:08:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Rocky Mount pursues term limits for a fourth time",
+     "url": "https://roanoke.com/news/local/article_71b951ca-6094-4546-9560-f5305644129e.html",
+     "published": "2026-12-14T20:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Paying for true love's Twelve Days of Christmas gifts costs how much? 👀",
+     "url": "https://roanoke.com/news/local/article_ce05e113-4fdb-524d-a106-986a298043b4.html",
+     "published": "2026-12-13T17:30:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Franklin County association works to support fire and EMS volunteers",
+     "url": "https://roanoke.com/news/local/article_470c6d1f-a05c-4fbe-bb64-779c456cc6b4.html",
+     "published": "2026-12-13T11:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "Epic Roanoke Valley Taco Bell run covers 34 miles, 3,800 calories of fast food",
+     "url": "https://roanoke.com/news/local/article_cbaf2417-0012-455f-a05e-2efcbef39fd2.html",
+     "published": "2026-12-12T10:00:00.000Z",
+     "source": "Roanoke Times"
+    },
+    {
+     "title": "I-81 southbound Exit 150A closing, new traffic signal at Exit 150B, VDOT says",
+     "url": "https://roanoke.com/news/local/article_2a0850c6-dd97-4a02-a9ae-da0e4eabd7b4.html",
+     "published": "2026-12-12T09:45:00.000Z",
+     "source": "Roanoke Times"
+    }
+   ]
   },
   {
    "id": "va-martinsville-101-commonwealth-blvd-w",
@@ -16668,10 +16841,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 43,
+     "high": null,
      "low": 29,
-     "summary": "Chance Light Rain",
-     "precip": 25
+     "summary": "Slight Chance Light Rain then Partly Cloudy",
+     "precip": 21
     },
     {
      "date": "2026-12-18",
@@ -16718,7 +16891,7 @@
    ],
    "events": [
     {
-     "id": "sch-martinsville:b386f142-57bd-4e06-a9f7-5b34023d1225:2026-12-18",
+     "id": "sch-martinsville:bd9b59a2-1ba8-446f-85dd-8fc41130ceac:2026-12-18",
      "name": "3-Hour Early Dismissal",
      "url": null,
      "date": "2026-12-18",
@@ -16889,7 +17062,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:1051b11f-8faa-4c60-947c-485787ee24b7:2026-12-21",
+     "id": "sch-martinsville:ffad3da3-c5fa-4765-90e1-89dc6949490c:2026-12-21",
      "name": "Schools Closed: Winter Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -17022,7 +17195,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:0c0a6ee6-fc2b-49cb-87d0-ea032ba13cf9:2027-01-04",
+     "id": "sch-martinsville:c15dbd9e-f003-4886-827b-0a24487c27c9:2027-01-04",
      "name": "No School: Teacher Professional Day (Jan 4 – Jan 5)",
      "url": null,
      "date": "2027-01-04",
@@ -17041,7 +17214,7 @@
      "source": "Martinsville City Schools"
     },
     {
-     "id": "sch-martinsville:5fec918d-8ab8-4544-a6bb-00eb44f80749:2027-01-06",
+     "id": "sch-martinsville:732e7a40-025c-4ab3-b8c7-6ec7e7eb23a8:2027-01-06",
      "name": "Classes Resume",
      "url": null,
      "date": "2027-01-06",
@@ -17155,7 +17328,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:76b01348-0ef9-467e-a3af-5c7d9db6aa75:2027-01-18",
+     "id": "sch-martinsville:7683e645-4d08-4c77-988d-8428027fbc32:2027-01-18",
      "name": "Schools Closed: Martin Luther King, Jr. Holiday",
      "url": null,
      "date": "2027-01-18",
@@ -17326,7 +17499,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:f457cfdd-dbb7-4304-ac35-f411a4e13ae5:2027-02-15",
+     "id": "sch-martinsville:c8a9aea6-be9a-4bde-bca3-236378783181:2027-02-15",
      "name": "No School: Parent/Teacher Conferences (Feb 15 – Feb 16)",
      "url": null,
      "date": "2027-02-15",
@@ -17478,7 +17651,7 @@
      "source": "Visit Martinsville"
     },
     {
-     "id": "sch-martinsville:d315c0b9-78a6-4431-a71b-118e67965cdd:2027-03-15",
+     "id": "sch-martinsville:0729a839-c737-4d93-b224-a2b2b84b187c:2027-03-15",
      "name": "No School: Teacher Professional Day",
      "url": null,
      "date": "2027-03-15",
@@ -17516,6 +17689,7 @@
      "source": "Visit Martinsville"
     }
    ],
+   "roads": [],
    "news": []
   },
   {
@@ -17531,16 +17705,16 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 26,
-     "summary": "Partly Sunny",
+     "summary": "Slight Chance Rain And Snow then Mostly Cloudy",
      "precip": 17
     },
     {
      "date": "2026-12-18",
      "high": 46,
      "low": 21,
-     "summary": "Sunny",
+     "summary": "Mostly Sunny",
      "precip": 3
     },
     {
@@ -17580,6 +17754,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Parkland invests in robotic welding training, sets hearing on $4.5 million bond sale",
@@ -17670,9 +17845,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 44,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 11
     },
     {
@@ -17739,6 +17914,7 @@
      "source": "Visit Fairfax"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "JUST IN: Man charged with sexual assault of child at Fairfax City gym",
@@ -17828,9 +18004,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 47,
+     "high": null,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Slight Chance Rain And Snow Showers then Partly Cloudy",
      "precip": 15
     },
     {
@@ -17877,6 +18053,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Christmas cheer on parade",
@@ -17954,10 +18131,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 40,
+     "high": null,
      "low": 29,
-     "summary": "Light Rain Likely",
-     "precip": 64
+     "summary": "Rain And Snow Likely then Chance Snow Showers",
+     "precip": 57
     },
     {
      "date": "2026-12-18",
@@ -18004,7 +18181,7 @@
    ],
    "events": [
     {
-     "id": "sch-wythe:cdad6ebb-c1d2-4a02-99af-4477aeed9adb:2026-12-18",
+     "id": "sch-wythe:5089bbb4-8e9e-4944-acfe-10a1c0d54528:2026-12-18",
      "name": "12 p.m. Student Dismissal",
      "url": null,
      "date": "2026-12-18",
@@ -18023,7 +18200,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:2d212d48-93f3-4284-ba4d-52d2e1203687:2026-12-18",
+     "id": "sch-wythe:13daa078-fba7-41bb-96ac-71470f900854:2026-12-18",
      "name": "End of Quarter 2",
      "url": null,
      "date": "2026-12-18",
@@ -18042,7 +18219,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:0dcdc736-595c-4d3f-ad58-e41d7d597271:2026-12-21",
+     "id": "sch-wythe:baeb95d2-86e3-45bc-9a9a-57a4b837b283:2026-12-21",
      "name": "Winter Break - Schools Closed (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -18061,7 +18238,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:307ff495-3e0a-4062-b05d-240a05594f72:2027-01-04",
+     "id": "sch-wythe:fe408854-bf1e-471f-a1c8-bafbab5e44c9:2027-01-04",
      "name": "Teacher Workday - Schools Closed",
      "url": null,
      "date": "2027-01-04",
@@ -18080,7 +18257,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:f6b7c5be-f00d-490f-a11a-8aec15dc7957:2027-01-05",
+     "id": "sch-wythe:d1b0f62e-bb64-4105-9bef-96ab2465a1c3:2027-01-05",
      "name": "Students Return to School",
      "url": null,
      "date": "2027-01-05",
@@ -18099,7 +18276,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:8aacd322-25aa-4f8b-9efe-5378faaee4ab:2027-01-18",
+     "id": "sch-wythe:af5b8823-9b50-4fe5-8639-a3f6278f01f1:2027-01-18",
      "name": "Martin Luther King Jr. Day - Schools Closed",
      "url": null,
      "date": "2027-01-18",
@@ -18118,7 +18295,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:f6ed1237-28c3-47c6-8100-6c0b2817a3f6:2027-02-05",
+     "id": "sch-wythe:939f7f64-7bc7-46dd-99a2-4c3d957045b5:2027-02-05",
      "name": "Quarter 3 Midterm",
      "url": null,
      "date": "2027-02-05",
@@ -18137,7 +18314,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:31a40073-6f85-4ea0-b94b-a2fad3c9d9f4:2027-02-24",
+     "id": "sch-wythe:252120c1-381e-43d6-99ee-98baad094da8:2027-02-24",
      "name": "12 p.m. Student Dismissal for Teacher PD",
      "url": null,
      "date": "2027-02-24",
@@ -18156,7 +18333,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:65379bec-7d20-43fb-a9cc-504cb2de9c27:2027-03-09",
+     "id": "sch-wythe:f9160668-fef7-4a6e-9bde-ee7290659a97:2027-03-09",
      "name": "End of Quarter 3",
      "url": null,
      "date": "2027-03-09",
@@ -18175,7 +18352,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:cfa01cd0-d73a-4192-a8c7-37379681f61d:2027-03-10",
+     "id": "sch-wythe:69d513ea-384d-4bc9-b8b5-25f8738350d3:2027-03-10",
      "name": "12 p.m. Student Dismissal",
      "url": null,
      "date": "2027-03-10",
@@ -18194,7 +18371,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:e81712ed-c869-47b6-993f-ac53714a2d2b:2027-03-10",
+     "id": "sch-wythe:529b0704-043b-4235-b77e-9d125813af66:2027-03-10",
      "name": "Parent Visitation",
      "url": null,
      "date": "2027-03-10",
@@ -18213,7 +18390,7 @@
      "source": "Wythe County Schools"
     },
     {
-     "id": "sch-wythe:2a7aee33-cb00-46a3-b330-1c1d84a170ba:2027-03-10",
+     "id": "sch-wythe:c66740b6-c107-400d-b70c-79d48e4f946f:2027-03-10",
      "name": "Parent Dismissal",
      "url": null,
      "date": "2027-03-10",
@@ -18232,6 +18409,7 @@
      "source": "Wythe County Schools"
     }
    ],
+   "roads": [],
    "news": []
   },
   {
@@ -18246,9 +18424,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 49,
+     "high": null,
      "low": 28,
-     "summary": "Mostly Sunny",
+     "summary": "Slight Chance Rain And Snow then Partly Cloudy",
      "precip": 16
     },
     {
@@ -18295,6 +18473,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -18309,10 +18488,10 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 37,
+     "high": null,
      "low": 30,
-     "summary": "Rain And Snow",
-     "precip": 78
+     "summary": "Rain And Snow Likely",
+     "precip": 70
     },
     {
      "date": "2026-12-18",
@@ -18358,6 +18537,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -18425,7 +18605,7 @@
    ],
    "events": [
     {
-     "id": "sch-cullman:75b49817-17ce-4264-9b43-ff65062313e7:2026-12-21",
+     "id": "sch-cullman:98e4f87f-3b45-4f63-afae-4791fea25025:2026-12-21",
      "name": "Christmas Break (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -18463,7 +18643,7 @@
      "source": "City of Cullman"
     },
     {
-     "id": "sch-cullman:3a36211a-252c-4e91-8be6-71d4ed79b6e3:2027-01-05",
+     "id": "sch-cullman:a7fb4bd2-5904-4c9f-8105-608e9923a8f1:2027-01-05",
      "name": "Students Return",
      "url": null,
      "date": "2027-01-05",
@@ -18482,7 +18662,7 @@
      "source": "Cullman County Schools"
     },
     {
-     "id": "sch-cullman:f12e7009-0d7c-4bb8-8171-1e604c6c9154:2027-01-18",
+     "id": "sch-cullman:dbe71e53-cf58-4988-a968-d5fa2ef430f9:2027-01-18",
      "name": "Schools & Central Office Closed- MLK Day",
      "url": null,
      "date": "2027-01-18",
@@ -18501,7 +18681,7 @@
      "source": "Cullman County Schools"
     },
     {
-     "id": "sch-cullman:dd3828a6-6013-4792-82f4-d14c57402172:2027-02-15",
+     "id": "sch-cullman:90ce84cc-e9e7-4fca-a6b8-e75f19a250c8:2027-02-15",
      "name": "Remote Learning Day",
      "url": null,
      "date": "2027-02-15",
@@ -18518,6 +18698,41 @@
      "image": null,
      "draw": 1,
      "source": "Cullman County Schools"
+    }
+   ],
+   "roads": [
+    {
+     "state": "AL",
+     "type": "Roadwork",
+     "title": "ITS Device Maintenance",
+     "where": "US278 EB/WB @ MP 77.41 at I-65 in Cullman until US278 EB/WB @ MP 79.5 at US31 in Cullman",
+     "detail": "ITS device maintenance with east and westbound intermittent lane closure from 8:30 a.m. until 4:00 p.m. Please use caution when traveling through this area.",
+     "start": "2025-07-28T13:30:00.000Z",
+     "end": "2027-08-01T21:00:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 2.4
+    },
+    {
+     "state": "AL",
+     "type": "Roadwork",
+     "title": "ITS Device Maintenance",
+     "where": "AL69 NB/SB @ MP 239.46 at I-65 in Cullman until AL69 NB/SB @ MP 242.77 at US31 in Cullman",
+     "detail": "ITS device maintenance with north and southbound intermittent lane closure from 8:30 a.m. until 4:00 p.m. Please use caution when traveling through this area.",
+     "start": "2025-07-28T13:30:00.000Z",
+     "end": "2027-08-01T21:00:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 2.4
+    },
+    {
+     "state": "AL",
+     "type": "Roadwork",
+     "title": "ITS Device Maintenance",
+     "where": "AL157 NB/SB @ MP 6.31 at I-65 in Cullman until AL157 NB/SB @ MP 5.21 at US31 in Cullman",
+     "detail": "ITS device maintenance with north and southbound intermittent lane closure from 8:30 a.m. until 4:00 p.m. Please use caution when traveling through this area.",
+     "start": "2025-07-28T13:30:00.000Z",
+     "end": "2027-08-01T21:00:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 4.6
     }
    ],
    "news": [
@@ -18644,6 +18859,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -18707,6 +18923,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -18770,6 +18987,19 @@
     }
    ],
    "events": [],
+   "roads": [
+    {
+     "state": "AL",
+     "type": "Roadwork",
+     "title": "Planned Roadway Improvements",
+     "where": "US431 NB/SB @ MP 286.5 at Martling Rd in Albertville until US431 NB/SB @ MP 290.5 at Solitude Rd in Albertville",
+     "detail": "Planned roadway improvements with northbound and southbound intermittent lane closure from 7:00 am until 4:00 pm. Please use caution when traveling through this area.",
+     "start": "2026-06-24T12:00:00.000Z",
+     "end": "2026-12-28T22:00:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 0.2
+    }
+   ],
    "news": []
   },
   {
@@ -19009,7 +19239,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:bed77a03-8210-405c-a014-e5895967e563:2026-12-18",
+     "id": "sch-huntsville:80e9f9ac-addb-433b-a6ce-1573e8de986b:2026-12-18",
      "name": "Half Day for All Students",
      "url": null,
      "date": "2026-12-18",
@@ -19085,7 +19315,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:6991557f-c691-454f-93ae-a2f90c5ddc55:2026-12-21",
+     "id": "sch-huntsville:d2bdb065-b75a-435f-b762-3e279cd17bee:2026-12-21",
      "name": "Winter Holidays Observed (Teachers & Students) (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -19104,7 +19334,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a9755b94-ea0b-4409-aced-3624aba22ede:2026-12-22",
+     "id": "sch-huntsville:fa6538f0-b525-4aeb-8e5b-a25af1e80ab4:2026-12-22",
      "name": "Winter Holidays Observed (Central Office) (Dec 22 – Jan 1)",
      "url": null,
      "date": "2026-12-22",
@@ -19123,7 +19353,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:3645b9f3-d197-484d-b3a3-5d1a68b613a4:2027-01-01",
+     "id": "sch-huntsville:0a33874d-ac6c-4266-8537-34103b4cf33c:2027-01-01",
      "name": "January Character Word(s): Respect for the Environment",
      "url": null,
      "date": "2027-01-01",
@@ -19142,7 +19372,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a231ccb5-14b3-424d-99b2-844d5b8ebc76:2027-01-04",
+     "id": "sch-huntsville:a95afd81-3c32-40a8-b8b4-ee996eb4543d:2027-01-04",
      "name": "Staff Development Day",
      "url": null,
      "date": "2027-01-04",
@@ -19161,7 +19391,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:de334730-94d9-4073-b1ca-aa8741f31653:2027-01-05",
+     "id": "sch-huntsville:04c90038-239f-4fdd-adae-44fe3077f777:2027-01-05",
      "name": "Students Return",
      "url": null,
      "date": "2027-01-05",
@@ -19180,7 +19410,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:d4ac8710-9b99-4b26-9927-447bf5d8bf2c:2027-01-12",
+     "id": "sch-huntsville:758049bf-d712-4377-aefd-dd20125a1aa9:2027-01-12",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-01-12",
@@ -19199,7 +19429,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a912b15a-7b6a-4b02-b747-0930dfe326e5:2027-01-18",
+     "id": "sch-huntsville:3ff3354b-b884-4039-b202-7fc8ee3c4258:2027-01-18",
      "name": "Martin Luther King Jr. Day Observed",
      "url": null,
      "date": "2027-01-18",
@@ -19218,7 +19448,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:40d32d3d-743e-4723-8dfb-236d706ca657:2027-01-21",
+     "id": "sch-huntsville:b5bc60a7-cf30-405d-a8a3-a122f6a4f898:2027-01-21",
      "name": "Parent Connections Session: Navigating the 2e Journey",
      "url": null,
      "date": "2027-01-21",
@@ -19237,7 +19467,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:2848c273-021f-47c9-a93b-28681a9cb928:2027-01-23",
+     "id": "sch-huntsville:5794ff26-eb20-478f-9de4-8ad28db9e94e:2027-01-23",
      "name": "2027 Curriculum Showcase",
      "url": null,
      "date": "2027-01-23",
@@ -19256,7 +19486,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:05fbe598-3c7e-48a4-9dab-98124382e903:2027-01-26",
+     "id": "sch-huntsville:9eb422dc-e99d-41a4-ba13-e571c33b7e1d:2027-01-26",
      "name": "Parent Connections Session: Transition Services",
      "url": null,
      "date": "2027-01-26",
@@ -19275,7 +19505,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a615719c-d67f-44bf-ae24-53069a18e737:2027-02-01",
+     "id": "sch-huntsville:ddf2229e-9ecf-4a3f-a75d-341b4c834b6a:2027-02-01",
      "name": "February Character Word: Self Control",
      "url": null,
      "date": "2027-02-01",
@@ -19294,7 +19524,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:9c839972-b81c-40bb-a7aa-ab8143289fcb:2027-02-09",
+     "id": "sch-huntsville:8808044e-0ee7-43b4-8ed5-c79cf74f41b1:2027-02-09",
      "name": "Parent Connections Session: Understanding Your Child's Vision - Why an Up-to-Date Eye Report Matters",
      "url": null,
      "date": "2027-02-09",
@@ -19313,7 +19543,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:f251f241-8289-4ab4-9f11-055b8c201bc6:2027-02-09",
+     "id": "sch-huntsville:2c1cbc33-d0b9-4873-abaf-c4f148fd1cd1:2027-02-09",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-02-09",
@@ -19332,7 +19562,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:4d5c7cec-e041-4608-bdf7-8e44e3784547:2027-02-10",
+     "id": "sch-huntsville:74c69466-758e-4041-bf20-41dcbf8c691a:2027-02-10",
      "name": "Progress Reports Available",
      "url": null,
      "date": "2027-02-10",
@@ -19351,7 +19581,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a1202044-98a0-43b4-9890-975e694a857d:2027-02-15",
+     "id": "sch-huntsville:4f836b23-3725-4100-9e03-91cda6db7477:2027-02-15",
      "name": "Presidents Day Observed",
      "url": null,
      "date": "2027-02-15",
@@ -19370,7 +19600,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:45be3293-a2c2-42a4-845e-1e2b3a985be5:2027-03-01",
+     "id": "sch-huntsville:a18770b9-4d1b-400c-9783-4fc88f4d7890:2027-03-01",
      "name": "March Character Word(s): School Pride",
      "url": null,
      "date": "2027-03-01",
@@ -19389,7 +19619,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:17b7b020-83e2-4d07-b409-35c7a614cd34:2027-03-09",
+     "id": "sch-huntsville:35515f47-ebe4-43b9-bd73-27ae7cab7ff8:2027-03-09",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-03-09",
@@ -19408,7 +19638,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:359e41ce-991c-4ddb-803c-7cb3e2de3a3c:2027-03-15",
+     "id": "sch-huntsville:6799afed-2749-4bb4-805f-68627834b94e:2027-03-15",
      "name": "Spring Break (Teachers & Students) (Mar 15 – Mar 19)",
      "url": null,
      "date": "2027-03-15",
@@ -19425,6 +19655,19 @@
      "image": null,
      "draw": 3,
      "source": "Huntsville City Schools"
+    }
+   ],
+   "roads": [
+    {
+     "state": "AL",
+     "type": "Crash",
+     "title": "Moderate Crash",
+     "where": "US231 NB/SB @ MP 309.56 at Hobbs Rd in Huntsville",
+     "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+     "start": "2026-12-17T20:53:23.000Z",
+     "end": "2026-12-17T23:30:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 2.2
     }
    ],
    "news": []
@@ -19666,7 +19909,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:bed77a03-8210-405c-a014-e5895967e563:2026-12-18",
+     "id": "sch-huntsville:80e9f9ac-addb-433b-a6ce-1573e8de986b:2026-12-18",
      "name": "Half Day for All Students",
      "url": null,
      "date": "2026-12-18",
@@ -19742,7 +19985,7 @@
      "source": "Visit Huntsville"
     },
     {
-     "id": "sch-huntsville:6991557f-c691-454f-93ae-a2f90c5ddc55:2026-12-21",
+     "id": "sch-huntsville:d2bdb065-b75a-435f-b762-3e279cd17bee:2026-12-21",
      "name": "Winter Holidays Observed (Teachers & Students) (Dec 21 – Jan 1)",
      "url": null,
      "date": "2026-12-21",
@@ -19761,7 +20004,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a9755b94-ea0b-4409-aced-3624aba22ede:2026-12-22",
+     "id": "sch-huntsville:fa6538f0-b525-4aeb-8e5b-a25af1e80ab4:2026-12-22",
      "name": "Winter Holidays Observed (Central Office) (Dec 22 – Jan 1)",
      "url": null,
      "date": "2026-12-22",
@@ -19780,7 +20023,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:3645b9f3-d197-484d-b3a3-5d1a68b613a4:2027-01-01",
+     "id": "sch-huntsville:0a33874d-ac6c-4266-8537-34103b4cf33c:2027-01-01",
      "name": "January Character Word(s): Respect for the Environment",
      "url": null,
      "date": "2027-01-01",
@@ -19799,7 +20042,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a231ccb5-14b3-424d-99b2-844d5b8ebc76:2027-01-04",
+     "id": "sch-huntsville:a95afd81-3c32-40a8-b8b4-ee996eb4543d:2027-01-04",
      "name": "Staff Development Day",
      "url": null,
      "date": "2027-01-04",
@@ -19818,7 +20061,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:de334730-94d9-4073-b1ca-aa8741f31653:2027-01-05",
+     "id": "sch-huntsville:04c90038-239f-4fdd-adae-44fe3077f777:2027-01-05",
      "name": "Students Return",
      "url": null,
      "date": "2027-01-05",
@@ -19837,7 +20080,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:d4ac8710-9b99-4b26-9927-447bf5d8bf2c:2027-01-12",
+     "id": "sch-huntsville:758049bf-d712-4377-aefd-dd20125a1aa9:2027-01-12",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-01-12",
@@ -19856,7 +20099,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a912b15a-7b6a-4b02-b747-0930dfe326e5:2027-01-18",
+     "id": "sch-huntsville:3ff3354b-b884-4039-b202-7fc8ee3c4258:2027-01-18",
      "name": "Martin Luther King Jr. Day Observed",
      "url": null,
      "date": "2027-01-18",
@@ -19875,7 +20118,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:40d32d3d-743e-4723-8dfb-236d706ca657:2027-01-21",
+     "id": "sch-huntsville:b5bc60a7-cf30-405d-a8a3-a122f6a4f898:2027-01-21",
      "name": "Parent Connections Session: Navigating the 2e Journey",
      "url": null,
      "date": "2027-01-21",
@@ -19894,7 +20137,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:2848c273-021f-47c9-a93b-28681a9cb928:2027-01-23",
+     "id": "sch-huntsville:5794ff26-eb20-478f-9de4-8ad28db9e94e:2027-01-23",
      "name": "2027 Curriculum Showcase",
      "url": null,
      "date": "2027-01-23",
@@ -19913,7 +20156,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:05fbe598-3c7e-48a4-9dab-98124382e903:2027-01-26",
+     "id": "sch-huntsville:9eb422dc-e99d-41a4-ba13-e571c33b7e1d:2027-01-26",
      "name": "Parent Connections Session: Transition Services",
      "url": null,
      "date": "2027-01-26",
@@ -19932,7 +20175,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a615719c-d67f-44bf-ae24-53069a18e737:2027-02-01",
+     "id": "sch-huntsville:ddf2229e-9ecf-4a3f-a75d-341b4c834b6a:2027-02-01",
      "name": "February Character Word: Self Control",
      "url": null,
      "date": "2027-02-01",
@@ -19951,7 +20194,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:9c839972-b81c-40bb-a7aa-ab8143289fcb:2027-02-09",
+     "id": "sch-huntsville:8808044e-0ee7-43b4-8ed5-c79cf74f41b1:2027-02-09",
      "name": "Parent Connections Session: Understanding Your Child's Vision - Why an Up-to-Date Eye Report Matters",
      "url": null,
      "date": "2027-02-09",
@@ -19970,7 +20213,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:f251f241-8289-4ab4-9f11-055b8c201bc6:2027-02-09",
+     "id": "sch-huntsville:2c1cbc33-d0b9-4873-abaf-c4f148fd1cd1:2027-02-09",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-02-09",
@@ -19989,7 +20232,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:4d5c7cec-e041-4608-bdf7-8e44e3784547:2027-02-10",
+     "id": "sch-huntsville:74c69466-758e-4041-bf20-41dcbf8c691a:2027-02-10",
      "name": "Progress Reports Available",
      "url": null,
      "date": "2027-02-10",
@@ -20008,7 +20251,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:a1202044-98a0-43b4-9890-975e694a857d:2027-02-15",
+     "id": "sch-huntsville:4f836b23-3725-4100-9e03-91cda6db7477:2027-02-15",
      "name": "Presidents Day Observed",
      "url": null,
      "date": "2027-02-15",
@@ -20027,7 +20270,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:45be3293-a2c2-42a4-845e-1e2b3a985be5:2027-03-01",
+     "id": "sch-huntsville:a18770b9-4d1b-400c-9783-4fc88f4d7890:2027-03-01",
      "name": "March Character Word(s): School Pride",
      "url": null,
      "date": "2027-03-01",
@@ -20046,7 +20289,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:17b7b020-83e2-4d07-b409-35c7a614cd34:2027-03-09",
+     "id": "sch-huntsville:35515f47-ebe4-43b9-bd73-27ae7cab7ff8:2027-03-09",
      "name": "BOE Work Session",
      "url": null,
      "date": "2027-03-09",
@@ -20065,7 +20308,7 @@
      "source": "Huntsville City Schools"
     },
     {
-     "id": "sch-huntsville:359e41ce-991c-4ddb-803c-7cb3e2de3a3c:2027-03-15",
+     "id": "sch-huntsville:6799afed-2749-4bb4-805f-68627834b94e:2027-03-15",
      "name": "Spring Break (Teachers & Students) (Mar 15 – Mar 19)",
      "url": null,
      "date": "2027-03-15",
@@ -20084,6 +20327,41 @@
      "source": "Huntsville City Schools"
     }
    ],
+   "roads": [
+    {
+     "state": "AL",
+     "type": "Roadwork",
+     "title": "Planned Roadway Improvements",
+     "where": "US231/431 NB/SB @ MP 336.9 at Max Luther Dr in Huntsville until US231/431 NB/SB @ MP 337.5 at Mastin Lake Rd in Huntsville",
+     "detail": "Planned Roadway Improvements with intermittent lane closure. Please use caution when traveling through this area.",
+     "start": "2023-06-20T11:30:00.000Z",
+     "end": "2026-12-28T15:00:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 3.4
+    },
+    {
+     "state": "AL",
+     "type": "Roadwork",
+     "title": "Planned Roadway Improvements",
+     "where": "US231/431 NB/SB @ MP 341.63 at Bob Wade Ln in Huntsville",
+     "detail": "Planned roadway improvements with northbound and southbound intermittent lane closure. Please use caution when traveling through this area.",
+     "start": "2024-11-18T23:06:14.000Z",
+     "end": "2026-12-31T21:00:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 4
+    },
+    {
+     "state": "AL",
+     "type": "Roadwork",
+     "title": "Planned Roadway Improvements",
+     "where": "US231/431 NB/SB @ MP 335.51 at Country Club Ave in Huntsville until US231/431 NB/SB @ MP 340.83 at Meridian St in Huntsville",
+     "detail": "Planned roadway improvement with northbound and southbound intermittent lane closure from 7:00 am. until 3:00 pm. Please use caution when traveling through this area.",
+     "start": "2026-09-08T14:00:00.000Z",
+     "end": "2026-12-31T21:00:00.000Z",
+     "severity": "ModerateDelay",
+     "distanceMiles": 4.3
+    }
+   ],
    "news": []
   },
   {
@@ -20100,9 +20378,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 27,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -20150,7 +20428,7 @@
    ],
    "events": [
     {
-     "id": "sch-charles:fa05d2e1-2368-40bf-b915-203c7e1b01e6:2026-12-21",
+     "id": "sch-charles:72c1745b-44e3-43a1-9415-3311b5dc3367:2026-12-21",
      "name": "First day of winter",
      "url": null,
      "date": "2026-12-21",
@@ -20169,7 +20447,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:33c94c4d-7998-416b-9511-95e63d0a2162:2026-12-21",
+     "id": "sch-charles:2cbd6f07-093b-440b-a7ba-9350f2436e28:2026-12-21",
      "name": "Winter break - Schools closed (through Dec 23)",
      "url": null,
      "date": "2026-12-21",
@@ -20188,7 +20466,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:67daae87-9ae8-4c53-af97-3e84c955f113:2026-12-24",
+     "id": "sch-charles:d27f4bef-ecbc-4cc4-b409-13904a6e4429:2026-12-24",
      "name": "Christmas Eve - Schools/offices closed",
      "url": null,
      "date": "2026-12-24",
@@ -20207,7 +20485,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:319dd54b-0ee5-4e9d-bbd4-6128f8ba3afe:2026-12-25",
+     "id": "sch-charles:eb6327e6-28ef-4860-999a-b96265b4cd88:2026-12-25",
      "name": "Christmas - Schools/offices closed",
      "url": null,
      "date": "2026-12-25",
@@ -20226,7 +20504,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:154926e2-081e-4aaf-827c-c126dc06ac9b:2026-12-26",
+     "id": "sch-charles:fa91b33f-64f9-44e2-a2ad-c5ed7b2707f1:2026-12-26",
      "name": "Kwanzaa (Dec. 26 - Jan. 1)",
      "url": null,
      "date": "2026-12-26",
@@ -20245,7 +20523,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:04e76da8-0b48-4fb9-aef1-4e7cdf1866b9:2026-12-28",
+     "id": "sch-charles:2913bac2-bf13-492e-855f-f8833ad3e432:2026-12-28",
      "name": "Winter break - Schools closed (through Dec 30)",
      "url": null,
      "date": "2026-12-28",
@@ -20264,7 +20542,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:36733e44-ba1b-4d0e-a5e4-c53859ee5148:2026-12-31",
+     "id": "sch-charles:f9f3d4b8-4d27-468c-b6b8-fb823a468009:2026-12-31",
      "name": "New Year's Eve - Schools closed",
      "url": null,
      "date": "2026-12-31",
@@ -20283,7 +20561,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4304cd32-169b-4131-bc47-a05f475b2288:2027-01-01",
+     "id": "sch-charles:1b47f4b7-80ec-4a8e-8de6-a814fc0ea1fc:2027-01-01",
      "name": "New Year's Day - Schools/offices closed",
      "url": null,
      "date": "2027-01-01",
@@ -20302,7 +20580,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:eafea35b-2834-4b1e-adf2-dba6ae3258a0:2027-01-04",
+     "id": "sch-charles:5586c184-a538-4819-9d74-91bba0c60153:2027-01-04",
      "name": "Winter i-Ready assessments begin (through Feb. 5)",
      "url": null,
      "date": "2027-01-04",
@@ -20321,7 +20599,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:fe8a65a2-82fd-4088-b8c9-2cbc2811b90f:2027-01-04",
+     "id": "sch-charles:31de5a9e-0697-4b6a-93f1-776d090807f2:2027-01-04",
      "name": "Winter Star assessments begin (through Feb. 11)",
      "url": null,
      "date": "2027-01-04",
@@ -20340,7 +20618,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c74883fc-c1f3-4141-a809-bdc43ad3698d:2027-01-05",
+     "id": "sch-charles:ba774d48-45ba-48f8-8df7-00f4e92a7d1b:2027-01-05",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-05",
@@ -20359,7 +20637,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f55ddb42-9f67-4bbc-bbbd-873370a64e2f:2027-01-06",
+     "id": "sch-charles:3c12129a-a10d-41f7-ae6d-567f0ab99d39:2027-01-06",
      "name": "English Language Proficiency Assessment begins (through March 3)",
      "url": null,
      "date": "2027-01-06",
@@ -20378,7 +20656,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e56d9173-f498-4245-b75b-5931c608357e:2027-01-06",
+     "id": "sch-charles:67917dc3-8954-41d9-aea3-683ff57c7ada:2027-01-06",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-01-06",
@@ -20397,7 +20675,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8f29e343-04a1-4221-9509-4fee40e8a25b:2027-01-07",
+     "id": "sch-charles:eaed27c2-36d5-4597-bd2b-78adaad3fc9f:2027-01-07",
      "name": "SMOB virtual town hall, 6 p.m.",
      "url": null,
      "date": "2027-01-07",
@@ -20416,7 +20694,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2f7238a7-cf59-47a9-8dad-413ccf134870:2027-01-08",
+     "id": "sch-charles:92659526-4129-45ee-9af2-76ed61d472aa:2027-01-08",
      "name": "Tri-County Orchestra rehearsal (through Jan 9)",
      "url": null,
      "date": "2027-01-08",
@@ -20435,7 +20713,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f30fee7b-f69b-4526-b2d1-791664d7bf86:2027-01-09",
+     "id": "sch-charles:6dce30eb-a95d-4308-85ff-55b9e26220e4:2027-01-09",
      "name": "Choir Instant Concert @ Westlake",
      "url": null,
      "date": "2027-01-09",
@@ -20454,7 +20732,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c5ed9da6-918f-43db-8846-4bb28aea9036:2027-01-09",
+     "id": "sch-charles:4b8409dc-c69b-4da4-a454-b3cb0f8c3157:2027-01-09",
      "name": "Destination Imagination Blue Crab Instant Challenge Day",
      "url": null,
      "date": "2027-01-09",
@@ -20473,7 +20751,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f6104ffd-91f4-426d-80a1-25bfccb09034:2027-01-10",
+     "id": "sch-charles:c8a5a5b4-dce5-4e29-98ec-0df6d3bceb48:2027-01-10",
      "name": "Tri-County Orchestra concert, 2 p.m. @ Calvert HS",
      "url": null,
      "date": "2027-01-10",
@@ -20492,7 +20770,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:dee54d6d-3080-4704-8e75-9ea83a6a0d4d:2027-01-12",
+     "id": "sch-charles:0b8df642-4ab7-4252-aeb0-979a3d293721:2027-01-12",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-12",
@@ -20511,7 +20789,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:0c92cede-0dbc-4daf-9cab-c8edc6dcc7b1:2027-01-13",
+     "id": "sch-charles:0b4dc9f6-5b58-4f8d-b9a1-1685ee6e0915:2027-01-13",
      "name": "Special Education: Building Focus: ADHD",
      "url": null,
      "date": "2027-01-13",
@@ -20530,7 +20808,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:83721107-ece8-4b53-8233-1fbcd7d2769b:2027-01-14",
+     "id": "sch-charles:44f1f259-be2c-485e-a33c-fbeb50f65266:2027-01-14",
      "name": "2027 Charles County Scholarship Fair",
      "url": null,
      "date": "2027-01-14",
@@ -20549,7 +20827,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c26a65bf-bc15-4092-ac2c-b2788f39a937:2027-01-18",
+     "id": "sch-charles:2a59b589-a315-467a-b5cb-57d97e03dfd2:2027-01-18",
      "name": "Dr. Martin Luther King Jr. Birthday observed - Schools/offices closed",
      "url": null,
      "date": "2027-01-18",
@@ -20568,7 +20846,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6347e912-2598-42ff-b151-1195cb1392d1:2027-01-19",
+     "id": "sch-charles:1995e345-c9cc-4199-b5c7-f21a58af70cc:2027-01-19",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-19",
@@ -20587,7 +20865,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:ad7b56cc-d3da-426b-8726-de54241f23dc:2027-01-19",
+     "id": "sch-charles:7b547686-3dfe-4d43-a6dc-0d04f70a349c:2027-01-19",
      "name": "Seventh-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-19",
@@ -20606,7 +20884,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f549779d-dd63-4207-8ba4-ba253ba7b385:2027-01-21",
+     "id": "sch-charles:0e8a167d-4683-4995-a306-b8548d8e620e:2027-01-21",
      "name": "Eighth-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-21",
@@ -20625,7 +20903,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3d2ad966-e00d-41cf-9612-97a6c690228a:2027-01-22",
+     "id": "sch-charles:90cdef5a-c424-49c8-8341-3fbcd7fc9bf4:2027-01-22",
      "name": "Maryland Thespian Festival (March 22-23)",
      "url": null,
      "date": "2027-01-22",
@@ -20644,7 +20922,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:51292710-6c6d-4659-9024-8c45bcb7e094:2027-01-22",
+     "id": "sch-charles:2c985a14-deba-440a-ab81-0cb746f1ccab:2027-01-22",
      "name": "Semester Break - Schools closed for students only",
      "url": null,
      "date": "2027-01-22",
@@ -20663,7 +20941,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:7daad092-8df0-410e-b98a-42c0f45491b9:2027-01-23",
+     "id": "sch-charles:ee2d5008-51c2-4896-9d73-9e8e05871f6d:2027-01-23",
      "name": "VEX IQ Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-23",
@@ -20682,7 +20960,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9489de3b-e892-44e0-9a1a-76b20dcac85b:2027-01-25",
+     "id": "sch-charles:ced932c1-1775-41f3-91d3-9e5e4ba1bfb4:2027-01-25",
      "name": "HS math team meet",
      "url": null,
      "date": "2027-01-25",
@@ -20701,7 +20979,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:da3a7865-538d-46aa-8606-856296318b09:2027-01-25",
+     "id": "sch-charles:b6e3907e-8201-4a02-b9e3-f342916e148a:2027-01-25",
      "name": "NAEP (Grade 8 science pilot) assessment begins (through March 19)",
      "url": null,
      "date": "2027-01-25",
@@ -20720,7 +20998,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:69c8a79c-bcfe-4482-8c6d-fbf912cedded:2027-01-26",
+     "id": "sch-charles:88e7ad19-7f30-4d21-8ead-b2a923d9d1d9:2027-01-26",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-26",
@@ -20739,7 +21017,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:565e350e-5c72-4eed-b50e-55bab22b0594:2027-01-27",
+     "id": "sch-charles:818ce9f5-e624-4a21-9e88-efc2f1e575cc:2027-01-27",
      "name": "MSP Polar Plunge @ Sandy Point State Park",
      "url": null,
      "date": "2027-01-27",
@@ -20758,7 +21036,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8a08215d-a6ed-450a-9f19-e7413c721cc1:2027-01-28",
+     "id": "sch-charles:f95cdbab-e0e1-46c1-8ab7-08f6cc702654:2027-01-28",
      "name": "Two-hour early dismissal for students",
      "url": null,
      "date": "2027-01-28",
@@ -20777,7 +21055,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:bb3585c6-e3dd-47b3-8478-41e62aa5f732:2027-01-30",
+     "id": "sch-charles:96865395-aa91-4296-b185-f45be945c8e0:2027-01-30",
      "name": "Elementary Band and Strings Instant Concert @ St. Charles",
      "url": null,
      "date": "2027-01-30",
@@ -20796,7 +21074,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6e859f69-a4f3-4003-962d-d9080662f834:2027-01-30",
+     "id": "sch-charles:41a16d80-193e-49b6-9b03-114162488150:2027-01-30",
      "name": "MASC Legislative Session",
      "url": null,
      "date": "2027-01-30",
@@ -20815,7 +21093,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:0f774c9a-3369-4be9-9e86-2faa2572a1ab:2027-01-30",
+     "id": "sch-charles:33b1ffb3-93db-43f7-b301-febf1d5a9aef:2027-01-30",
      "name": "SkillsUSA regional competition @ North Point, Stethem",
      "url": null,
      "date": "2027-01-30",
@@ -20834,7 +21112,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:864aee23-0cd8-47df-bd99-df4bac114be2:2027-01-30",
+     "id": "sch-charles:dcdb9c32-0078-402c-8a7e-54d1293e4f97:2027-01-30",
      "name": "VEX V5 Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-30",
@@ -20853,7 +21131,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:18a524ca-ed90-42f4-9a27-7375f4df4c75:2027-02-01",
+     "id": "sch-charles:bb2b07eb-7aa6-4c5d-96d4-8d712b9f33b0:2027-02-01",
      "name": "National Freedom Day",
      "url": null,
      "date": "2027-02-01",
@@ -20872,7 +21150,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:80b3d90e-2de9-4cec-aa20-b733135af7d9:2027-02-02",
+     "id": "sch-charles:a2f29061-46be-4f1a-b3a0-3b7907e8ca51:2027-02-02",
      "name": "Elementary All-County Chorus concert, 6:30 p.m. @ North Point",
      "url": null,
      "date": "2027-02-02",
@@ -20891,7 +21169,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8e00e646-3cb3-4788-882e-7aa57294ff5c:2027-02-02",
+     "id": "sch-charles:6e6b88f3-efb5-408c-8ec9-e6c5bfb31c37:2027-02-02",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-02-02",
@@ -20910,7 +21188,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:caf4fe75-ebb7-45f2-97d6-402244826711:2027-02-02",
+     "id": "sch-charles:6f761381-93cd-4c6e-9c21-5a63f22f49c5:2027-02-02",
      "name": "Groundhog Day",
      "url": null,
      "date": "2027-02-02",
@@ -20929,7 +21207,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:161e9593-4dda-4116-a7b9-c64a7560ba1b:2027-02-03",
+     "id": "sch-charles:f348f713-33c9-449f-ba1c-27240526ca31:2027-02-03",
      "name": "Spanish speaking Parent Advocacy Group",
      "url": null,
      "date": "2027-02-03",
@@ -20948,7 +21226,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:85cdc249-3799-4aa2-aca2-6b2457ba2ca0:2027-02-03",
+     "id": "sch-charles:1cad1dea-91e2-45b3-94cd-1d4b567c1188:2027-02-03",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-02-03",
@@ -20967,7 +21245,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4b754b4e-63e7-49da-8821-4c828625cd98:2027-02-06",
+     "id": "sch-charles:ed549778-0ac7-4aaa-bead-5cbfe00f422b:2027-02-06",
      "name": "CCPS Winter Chess Tournament @ Lackey",
      "url": null,
      "date": "2027-02-06",
@@ -20986,7 +21264,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:754ba5d1-fb3c-4f17-91a6-ccf23fe646c3:2027-02-06",
+     "id": "sch-charles:fbfa49ce-5fdf-46f4-bb33-863ac997e98d:2027-02-06",
      "name": "Tri-County Math Counts event",
      "url": null,
      "date": "2027-02-06",
@@ -21005,7 +21283,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:dab692c5-b611-4c27-b7f0-1f2898567e4d:2027-02-07",
+     "id": "sch-charles:892e3e03-2927-4d09-9fd8-1f1ce16e4511:2027-02-07",
      "name": "National Girls and Women in Sports Day",
      "url": null,
      "date": "2027-02-07",
@@ -21024,7 +21302,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:fafca900-b095-41b0-a92f-ed832d19bca6:2027-02-08",
+     "id": "sch-charles:4aef3dfd-c11d-495c-bc9d-0adbd17ae3f3:2027-02-08",
      "name": "First day of Ramadan",
      "url": null,
      "date": "2027-02-08",
@@ -21043,7 +21321,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9e5847a6-1cc6-41b3-93ec-02f841f552b3:2027-02-10",
+     "id": "sch-charles:427252c1-e8c5-4bf1-8972-eb92b22e60f7:2027-02-10",
      "name": "100th day of school",
      "url": null,
      "date": "2027-02-10",
@@ -21062,7 +21340,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3b54682f-ba82-4feb-b69c-75c8122922f3:2027-02-11",
+     "id": "sch-charles:6e7ece32-509c-4e41-ae41-2c50d0ba1a96:2027-02-11",
      "name": "International Day of Women and Girls in Science",
      "url": null,
      "date": "2027-02-11",
@@ -21081,7 +21359,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:289681ce-20e5-4732-a6e0-1df479886a2d:2027-02-12",
+     "id": "sch-charles:edd6d5f8-6c66-4e63-bd27-c6f6a11b6719:2027-02-12",
      "name": "Parent/teacher conferences - Schools closed for students only",
      "url": null,
      "date": "2027-02-12",
@@ -21100,7 +21378,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:75567448-0fc9-4680-9420-4147f46799d0:2027-02-14",
+     "id": "sch-charles:33ce8e2d-e29b-4876-8534-4008daa1e8d2:2027-02-14",
      "name": "Valentine's Day",
      "url": null,
      "date": "2027-02-14",
@@ -21119,7 +21397,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a63dc654-268e-4e86-ab28-c89f61835e6e:2027-02-15",
+     "id": "sch-charles:d7fd128c-17fe-48ca-8207-127d403d50a1:2027-02-15",
      "name": "National School Resource Officer Day",
      "url": null,
      "date": "2027-02-15",
@@ -21138,7 +21416,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9fe7188d-a409-4919-94ff-2ebfedac4d08:2027-02-15",
+     "id": "sch-charles:1b822bba-60c7-4f0b-8d97-997feca25f6f:2027-02-15",
      "name": "Presidents Day - Schools/offices closed",
      "url": null,
      "date": "2027-02-15",
@@ -21157,7 +21435,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5f799730-d22a-4351-b285-61b43d8abf9e:2027-02-16",
+     "id": "sch-charles:1e1b621c-3d1a-4b88-bf5f-5ea859eb176c:2027-02-16",
      "name": "Maryland School Survey begins (through April 30)",
      "url": null,
      "date": "2027-02-16",
@@ -21176,7 +21454,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3e4b6ebc-f9e2-42b6-bf76-dfe1dd2923fb:2027-02-16",
+     "id": "sch-charles:5b02d72f-ce04-444b-9561-0758ab17db81:2027-02-16",
      "name": "Seal of Biliteracy testing begins (through Feb. 26)",
      "url": null,
      "date": "2027-02-16",
@@ -21195,7 +21473,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:85868217-3ff4-4bad-ab86-063c160c8ed0:2027-02-16",
+     "id": "sch-charles:9a2605c1-505e-4c35-8e1d-d2f5c8d27443:2027-02-16",
      "name": "Winter Middle and High School BASEline survey begins (through Feb. 26)",
      "url": null,
      "date": "2027-02-16",
@@ -21214,7 +21492,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5287b9b0-1300-4a9c-837a-a5e5de26b160:2027-02-17",
+     "id": "sch-charles:8c9be60c-3829-4b91-96dc-24065028ccfc:2027-02-17",
      "name": "National PTA Founders Day",
      "url": null,
      "date": "2027-02-17",
@@ -21233,7 +21511,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a197a308-a0fb-4001-9294-ec95371c1e5b:2027-02-20",
+     "id": "sch-charles:94788def-0de4-4763-a5dc-9732db350245:2027-02-20",
      "name": "District XI Solo & Ensemble @ Stone",
      "url": null,
      "date": "2027-02-20",
@@ -21252,7 +21530,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e42e5ab6-db85-4255-811c-4e6a1789ee50:2027-02-22",
+     "id": "sch-charles:e8337c25-330a-44f0-af81-79481661addd:2027-02-22",
      "name": "HS math team meet",
      "url": null,
      "date": "2027-02-22",
@@ -21271,7 +21549,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:626506f0-a666-4840-8748-1c4b809b5c62:2027-02-25",
+     "id": "sch-charles:d70ea935-f740-4831-9e4f-34be70a32c01:2027-02-25",
      "name": "Two-hour early dismissal for students",
      "url": null,
      "date": "2027-02-25",
@@ -21290,7 +21568,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:405bc7aa-2d70-4f3e-b9fd-32b438d62d75:2027-02-25",
+     "id": "sch-charles:e4c444b4-f8dc-471e-8c7c-9ad5ecd7bb97:2027-02-25",
      "name": "Charles County Spelling Bee, 6-8 p.m. @ Glymont (make up date: March 4)",
      "url": null,
      "date": "2027-02-25",
@@ -21309,7 +21587,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:17b61db1-cbce-479f-8692-c79fe4fb41fe:2027-02-26",
+     "id": "sch-charles:bb43c25f-e15d-41d1-ae4b-4283c70f43ed:2027-02-26",
      "name": "National Association of Student Councils LEAD Conference begins (through Feb. 28)",
      "url": null,
      "date": "2027-02-26",
@@ -21328,7 +21606,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:81e8a845-1e97-4850-ad5b-31465d0b4244:2027-02-27",
+     "id": "sch-charles:57bb0ddb-4653-4c86-8bb0-e7587aa06037:2027-02-27",
      "name": "ACT",
      "url": null,
      "date": "2027-02-27",
@@ -21347,7 +21625,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:12550e4c-172c-4564-8947-6d94f9e2519e:2027-02-27",
+     "id": "sch-charles:12f19299-5b99-4820-b427-8d916ee733d1:2027-02-27",
      "name": "Destination Imagination Regional (Blue Crab) Tournament @ Stoddert",
      "url": null,
      "date": "2027-02-27",
@@ -21366,7 +21644,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:cf65fe6e-e5c2-4483-bfed-92c4616492c6:2027-02-27",
+     "id": "sch-charles:ac239a20-8b6a-4b04-82e6-9b53de7eb634:2027-02-27",
      "name": "Special Education Expo. 9 a.m. to 1 p.m. @ North Point",
      "url": null,
      "date": "2027-02-27",
@@ -21385,7 +21663,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a6e69ef8-8169-4e2a-9305-0b357ba091e2:2027-03-01",
+     "id": "sch-charles:f9d52fe4-4fee-4ba7-88c0-e7d9baaa3f22:2027-03-01",
      "name": "Interims posted",
      "url": null,
      "date": "2027-03-01",
@@ -21404,7 +21682,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c50bfba9-5587-4114-bd61-0d5e4012b6dd:2027-03-01",
+     "id": "sch-charles:3590afcf-11e0-44e4-b13d-8eabbb390faf:2027-03-01",
      "name": "Spring sports begin",
      "url": null,
      "date": "2027-03-01",
@@ -21423,7 +21701,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:40448a04-5f18-4dcd-ba7d-823fca6cc52d:2027-03-02",
+     "id": "sch-charles:6f986f6b-2f99-4ea0-b939-2e9413d3f5a9:2027-03-02",
      "name": "NEA Read Across America",
      "url": null,
      "date": "2027-03-02",
@@ -21442,7 +21720,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:592ab628-8ff7-4e3b-b703-11f273cad2cb:2027-03-02",
+     "id": "sch-charles:7a71d698-5594-4ef7-bf91-461ee586b64a:2027-03-02",
      "name": "Special Education: Intro to Basic Sign Language Vocabulary (Part 1 of 4)",
      "url": null,
      "date": "2027-03-02",
@@ -21461,7 +21739,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:1eb27428-0cf9-404b-b2cd-12f05a107551:2027-03-03",
+     "id": "sch-charles:0dbecef3-01e6-46ae-bc02-c7560b5127e3:2027-03-03",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-03-03",
@@ -21480,7 +21758,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f9d2cfd8-12b2-4202-abad-6c3205db77ec:2027-03-05",
+     "id": "sch-charles:2a1d3752-0ae0-4966-a315-8d1381d9ad99:2027-03-05",
      "name": "All-County Theatre, 7 p.m. @ Westlake",
      "url": null,
      "date": "2027-03-05",
@@ -21499,7 +21777,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4ad76e7f-8560-4857-82bb-0e04524c769a:2027-03-05",
+     "id": "sch-charles:7f6242af-3f65-4cd7-b03b-f22f6e16948f:2027-03-05",
      "name": "Read Across Charles County",
      "url": null,
      "date": "2027-03-05",
@@ -21518,7 +21796,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5aff8b9b-87c3-49a1-8ac0-e9e0eaa7fd84:2027-03-06",
+     "id": "sch-charles:85cf4517-8de6-4a38-88c8-f74a14ff2670:2027-03-06",
      "name": "SAT",
      "url": null,
      "date": "2027-03-06",
@@ -21537,7 +21815,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a31e09dc-0b75-431f-91f3-27b0c6f3af94:2027-03-08",
+     "id": "sch-charles:7f180fee-bb03-4b50-86b0-9e8af94095a6:2027-03-08",
      "name": "Alternate MSTAR window (ELA, math, science) opens (through May 14)",
      "url": null,
      "date": "2027-03-08",
@@ -21556,7 +21834,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e429d2b1-4169-4cbd-9e3b-01e89e168d51:2027-03-08",
+     "id": "sch-charles:efabbaef-58f5-4ed2-97f3-5bbdfd8118e9:2027-03-08",
      "name": "AP English Literature & Language mock exams (March 8-19)",
      "url": null,
      "date": "2027-03-08",
@@ -21575,7 +21853,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6bced4f9-c784-4822-885f-c44ec1174d4b:2027-03-08",
+     "id": "sch-charles:6d315b68-0d5a-4e4d-8a59-7e1e50bd9305:2027-03-08",
      "name": "International Women's Day",
      "url": null,
      "date": "2027-03-08",
@@ -21594,7 +21872,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3717f64c-3611-4a22-bae5-650e3b9d3b69:2027-03-09",
+     "id": "sch-charles:4ae6f5f0-4a16-4224-a74e-aec1f676e780:2027-03-09",
      "name": "Orchestra Festival @ St. Charles",
      "url": null,
      "date": "2027-03-09",
@@ -21613,7 +21891,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:48d13b89-a4b6-4554-8f6b-9b7088fb4f2f:2027-03-09",
+     "id": "sch-charles:04a5cbdb-a4a8-4fff-9311-448fbaac2fc8:2027-03-09",
      "name": "Special Education: Intro to Basic Sign Language Vocabulary (Part 2 of 4)",
      "url": null,
      "date": "2027-03-09",
@@ -21632,7 +21910,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:479899cf-2ed8-4268-b30d-568f87f1fc52:2027-03-10",
+     "id": "sch-charles:1baf15fa-1a0d-4e8e-a38b-effb603df327:2027-03-10",
      "name": "Band Festival @ St. Charles",
      "url": null,
      "date": "2027-03-10",
@@ -21651,7 +21929,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5c879c26-dace-4dad-91ce-fa543213775b:2027-03-10",
+     "id": "sch-charles:75b207a9-cd10-4c56-b92a-7f2f4a38f6e2:2027-03-10",
      "name": "Eid-al-Fitr",
      "url": null,
      "date": "2027-03-10",
@@ -21670,7 +21948,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:0e9cd2fd-3126-46c7-a449-4b9483aa82c5:2027-03-11",
+     "id": "sch-charles:5e835606-410a-4a3c-9e68-3122405bb8c6:2027-03-11",
      "name": "Chorus Festival @ North Point (through Mar 12)",
      "url": null,
      "date": "2027-03-11",
@@ -21689,7 +21967,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4a7b0fba-cdad-4f29-9ebc-a5bbed92ae83:2027-03-14",
+     "id": "sch-charles:7164f4f0-3895-4cc8-8d7b-ecfbadf6bd56:2027-03-14",
      "name": "Daylight Saving Time (turn clocks ahead one hour)",
      "url": null,
      "date": "2027-03-14",
@@ -21708,7 +21986,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f9f55c83-2a01-4afc-b670-e725442faf0d:2027-03-14",
+     "id": "sch-charles:44ef9ba7-d99b-4206-a1ae-2993f37b41e3:2027-03-14",
      "name": "Pi Day",
      "url": null,
      "date": "2027-03-14",
@@ -21727,7 +22005,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9bd0af37-178f-4900-9cc3-5d4f99761a6c:2027-03-14",
+     "id": "sch-charles:416ee564-6a63-46c4-9e50-af266f5ee40e:2027-03-14",
      "name": "Middle School Mattawoman Creek Art Show, 1 - 3 p.m.",
      "url": null,
      "date": "2027-03-14",
@@ -21746,7 +22024,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e05fa996-7742-43d3-beb2-f06c6c965212:2027-03-15",
+     "id": "sch-charles:c5ef31e1-72cb-4ee0-9b1a-5df91a0e3fb7:2027-03-15",
      "name": "Elementary Math Challenge assessments (through March 22)",
      "url": null,
      "date": "2027-03-15",
@@ -21765,7 +22043,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:ab264a24-c783-4018-b0fb-df581fe364a0:2027-03-15",
+     "id": "sch-charles:ca5fbd05-b164-4793-984d-2f0dbc1911e8:2027-03-15",
      "name": "World Language placement testing begins (through April 2)",
      "url": null,
      "date": "2027-03-15",
@@ -21784,7 +22062,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8dec4e97-8e1c-4ecc-af86-c48940c5968b:2027-03-16",
+     "id": "sch-charles:6a04680c-d610-4d76-8b56-99583aece5e8:2027-03-16",
      "name": "Special Education: Intro to Basic Sign Language Vocabulary (Part 3 of 4)",
      "url": null,
      "date": "2027-03-16",
@@ -21803,7 +22081,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:98b270fd-dc52-4d1b-9c06-5f3227098064:2027-03-17",
+     "id": "sch-charles:74550a0d-45b8-4ebc-b19c-1eb5b5377898:2027-03-17",
      "name": "St. Patrick's Day",
      "url": null,
      "date": "2027-03-17",
@@ -21822,6 +22100,7 @@
      "source": "Charles County Public Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Congress Overrides Trump Veto On Epstein Files Bill, All Maryland Lawmakers Vote Yes",
@@ -21899,9 +22178,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 11
     },
     {
@@ -22025,6 +22304,7 @@
      "source": "Calvert County"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Congress Overrides Trump Veto On Epstein Files Bill, All Maryland Lawmakers Vote Yes",
@@ -22102,9 +22382,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -22152,7 +22432,7 @@
    ],
    "events": [
     {
-     "id": "sch-charles:fa05d2e1-2368-40bf-b915-203c7e1b01e6:2026-12-21",
+     "id": "sch-charles:72c1745b-44e3-43a1-9415-3311b5dc3367:2026-12-21",
      "name": "First day of winter",
      "url": null,
      "date": "2026-12-21",
@@ -22171,7 +22451,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:33c94c4d-7998-416b-9511-95e63d0a2162:2026-12-21",
+     "id": "sch-charles:2cbd6f07-093b-440b-a7ba-9350f2436e28:2026-12-21",
      "name": "Winter break - Schools closed (through Dec 23)",
      "url": null,
      "date": "2026-12-21",
@@ -22190,7 +22470,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:67daae87-9ae8-4c53-af97-3e84c955f113:2026-12-24",
+     "id": "sch-charles:d27f4bef-ecbc-4cc4-b409-13904a6e4429:2026-12-24",
      "name": "Christmas Eve - Schools/offices closed",
      "url": null,
      "date": "2026-12-24",
@@ -22209,7 +22489,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:319dd54b-0ee5-4e9d-bbd4-6128f8ba3afe:2026-12-25",
+     "id": "sch-charles:eb6327e6-28ef-4860-999a-b96265b4cd88:2026-12-25",
      "name": "Christmas - Schools/offices closed",
      "url": null,
      "date": "2026-12-25",
@@ -22228,7 +22508,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:154926e2-081e-4aaf-827c-c126dc06ac9b:2026-12-26",
+     "id": "sch-charles:fa91b33f-64f9-44e2-a2ad-c5ed7b2707f1:2026-12-26",
      "name": "Kwanzaa (Dec. 26 - Jan. 1)",
      "url": null,
      "date": "2026-12-26",
@@ -22247,7 +22527,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:04e76da8-0b48-4fb9-aef1-4e7cdf1866b9:2026-12-28",
+     "id": "sch-charles:2913bac2-bf13-492e-855f-f8833ad3e432:2026-12-28",
      "name": "Winter break - Schools closed (through Dec 30)",
      "url": null,
      "date": "2026-12-28",
@@ -22266,7 +22546,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:36733e44-ba1b-4d0e-a5e4-c53859ee5148:2026-12-31",
+     "id": "sch-charles:f9f3d4b8-4d27-468c-b6b8-fb823a468009:2026-12-31",
      "name": "New Year's Eve - Schools closed",
      "url": null,
      "date": "2026-12-31",
@@ -22285,7 +22565,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4304cd32-169b-4131-bc47-a05f475b2288:2027-01-01",
+     "id": "sch-charles:1b47f4b7-80ec-4a8e-8de6-a814fc0ea1fc:2027-01-01",
      "name": "New Year's Day - Schools/offices closed",
      "url": null,
      "date": "2027-01-01",
@@ -22304,7 +22584,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:eafea35b-2834-4b1e-adf2-dba6ae3258a0:2027-01-04",
+     "id": "sch-charles:5586c184-a538-4819-9d74-91bba0c60153:2027-01-04",
      "name": "Winter i-Ready assessments begin (through Feb. 5)",
      "url": null,
      "date": "2027-01-04",
@@ -22323,7 +22603,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:fe8a65a2-82fd-4088-b8c9-2cbc2811b90f:2027-01-04",
+     "id": "sch-charles:31de5a9e-0697-4b6a-93f1-776d090807f2:2027-01-04",
      "name": "Winter Star assessments begin (through Feb. 11)",
      "url": null,
      "date": "2027-01-04",
@@ -22342,7 +22622,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c74883fc-c1f3-4141-a809-bdc43ad3698d:2027-01-05",
+     "id": "sch-charles:ba774d48-45ba-48f8-8df7-00f4e92a7d1b:2027-01-05",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-05",
@@ -22361,7 +22641,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f55ddb42-9f67-4bbc-bbbd-873370a64e2f:2027-01-06",
+     "id": "sch-charles:3c12129a-a10d-41f7-ae6d-567f0ab99d39:2027-01-06",
      "name": "English Language Proficiency Assessment begins (through March 3)",
      "url": null,
      "date": "2027-01-06",
@@ -22380,7 +22660,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e56d9173-f498-4245-b75b-5931c608357e:2027-01-06",
+     "id": "sch-charles:67917dc3-8954-41d9-aea3-683ff57c7ada:2027-01-06",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-01-06",
@@ -22399,7 +22679,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8f29e343-04a1-4221-9509-4fee40e8a25b:2027-01-07",
+     "id": "sch-charles:eaed27c2-36d5-4597-bd2b-78adaad3fc9f:2027-01-07",
      "name": "SMOB virtual town hall, 6 p.m.",
      "url": null,
      "date": "2027-01-07",
@@ -22418,7 +22698,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:2f7238a7-cf59-47a9-8dad-413ccf134870:2027-01-08",
+     "id": "sch-charles:92659526-4129-45ee-9af2-76ed61d472aa:2027-01-08",
      "name": "Tri-County Orchestra rehearsal (through Jan 9)",
      "url": null,
      "date": "2027-01-08",
@@ -22437,7 +22717,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f30fee7b-f69b-4526-b2d1-791664d7bf86:2027-01-09",
+     "id": "sch-charles:6dce30eb-a95d-4308-85ff-55b9e26220e4:2027-01-09",
      "name": "Choir Instant Concert @ Westlake",
      "url": null,
      "date": "2027-01-09",
@@ -22456,7 +22736,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c5ed9da6-918f-43db-8846-4bb28aea9036:2027-01-09",
+     "id": "sch-charles:4b8409dc-c69b-4da4-a454-b3cb0f8c3157:2027-01-09",
      "name": "Destination Imagination Blue Crab Instant Challenge Day",
      "url": null,
      "date": "2027-01-09",
@@ -22475,7 +22755,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f6104ffd-91f4-426d-80a1-25bfccb09034:2027-01-10",
+     "id": "sch-charles:c8a5a5b4-dce5-4e29-98ec-0df6d3bceb48:2027-01-10",
      "name": "Tri-County Orchestra concert, 2 p.m. @ Calvert HS",
      "url": null,
      "date": "2027-01-10",
@@ -22494,7 +22774,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:dee54d6d-3080-4704-8e75-9ea83a6a0d4d:2027-01-12",
+     "id": "sch-charles:0b8df642-4ab7-4252-aeb0-979a3d293721:2027-01-12",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-12",
@@ -22513,7 +22793,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:0c92cede-0dbc-4daf-9cab-c8edc6dcc7b1:2027-01-13",
+     "id": "sch-charles:0b4dc9f6-5b58-4f8d-b9a1-1685ee6e0915:2027-01-13",
      "name": "Special Education: Building Focus: ADHD",
      "url": null,
      "date": "2027-01-13",
@@ -22532,7 +22812,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:83721107-ece8-4b53-8233-1fbcd7d2769b:2027-01-14",
+     "id": "sch-charles:44f1f259-be2c-485e-a33c-fbeb50f65266:2027-01-14",
      "name": "2027 Charles County Scholarship Fair",
      "url": null,
      "date": "2027-01-14",
@@ -22551,7 +22831,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c26a65bf-bc15-4092-ac2c-b2788f39a937:2027-01-18",
+     "id": "sch-charles:2a59b589-a315-467a-b5cb-57d97e03dfd2:2027-01-18",
      "name": "Dr. Martin Luther King Jr. Birthday observed - Schools/offices closed",
      "url": null,
      "date": "2027-01-18",
@@ -22570,7 +22850,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6347e912-2598-42ff-b151-1195cb1392d1:2027-01-19",
+     "id": "sch-charles:1995e345-c9cc-4199-b5c7-f21a58af70cc:2027-01-19",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-19",
@@ -22589,7 +22869,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:ad7b56cc-d3da-426b-8726-de54241f23dc:2027-01-19",
+     "id": "sch-charles:7b547686-3dfe-4d43-a6dc-0d04f70a349c:2027-01-19",
      "name": "Seventh-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-19",
@@ -22608,7 +22888,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f549779d-dd63-4207-8ba4-ba253ba7b385:2027-01-21",
+     "id": "sch-charles:0e8a167d-4683-4995-a306-b8548d8e620e:2027-01-21",
      "name": "Eighth-grade volleyball tournament, 9 a.m. Boys @ Lackey - Girls @ La Plata",
      "url": null,
      "date": "2027-01-21",
@@ -22627,7 +22907,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3d2ad966-e00d-41cf-9612-97a6c690228a:2027-01-22",
+     "id": "sch-charles:90cdef5a-c424-49c8-8341-3fbcd7fc9bf4:2027-01-22",
      "name": "Maryland Thespian Festival (March 22-23)",
      "url": null,
      "date": "2027-01-22",
@@ -22646,7 +22926,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:51292710-6c6d-4659-9024-8c45bcb7e094:2027-01-22",
+     "id": "sch-charles:2c985a14-deba-440a-ab81-0cb746f1ccab:2027-01-22",
      "name": "Semester Break - Schools closed for students only",
      "url": null,
      "date": "2027-01-22",
@@ -22665,7 +22945,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:7daad092-8df0-410e-b98a-42c0f45491b9:2027-01-23",
+     "id": "sch-charles:ee2d5008-51c2-4896-9d73-9e8e05871f6d:2027-01-23",
      "name": "VEX IQ Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-23",
@@ -22684,7 +22964,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9489de3b-e892-44e0-9a1a-76b20dcac85b:2027-01-25",
+     "id": "sch-charles:ced932c1-1775-41f3-91d3-9e5e4ba1bfb4:2027-01-25",
      "name": "HS math team meet",
      "url": null,
      "date": "2027-01-25",
@@ -22703,7 +22983,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:da3a7865-538d-46aa-8606-856296318b09:2027-01-25",
+     "id": "sch-charles:b6e3907e-8201-4a02-b9e3-f342916e148a:2027-01-25",
      "name": "NAEP (Grade 8 science pilot) assessment begins (through March 19)",
      "url": null,
      "date": "2027-01-25",
@@ -22722,7 +23002,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:69c8a79c-bcfe-4482-8c6d-fbf912cedded:2027-01-26",
+     "id": "sch-charles:88e7ad19-7f30-4d21-8ead-b2a923d9d1d9:2027-01-26",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-01-26",
@@ -22741,7 +23021,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:565e350e-5c72-4eed-b50e-55bab22b0594:2027-01-27",
+     "id": "sch-charles:818ce9f5-e624-4a21-9e88-efc2f1e575cc:2027-01-27",
      "name": "MSP Polar Plunge @ Sandy Point State Park",
      "url": null,
      "date": "2027-01-27",
@@ -22760,7 +23040,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8a08215d-a6ed-450a-9f19-e7413c721cc1:2027-01-28",
+     "id": "sch-charles:f95cdbab-e0e1-46c1-8ab7-08f6cc702654:2027-01-28",
      "name": "Two-hour early dismissal for students",
      "url": null,
      "date": "2027-01-28",
@@ -22779,7 +23059,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:bb3585c6-e3dd-47b3-8478-41e62aa5f732:2027-01-30",
+     "id": "sch-charles:96865395-aa91-4296-b185-f45be945c8e0:2027-01-30",
      "name": "Elementary Band and Strings Instant Concert @ St. Charles",
      "url": null,
      "date": "2027-01-30",
@@ -22798,7 +23078,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6e859f69-a4f3-4003-962d-d9080662f834:2027-01-30",
+     "id": "sch-charles:41a16d80-193e-49b6-9b03-114162488150:2027-01-30",
      "name": "MASC Legislative Session",
      "url": null,
      "date": "2027-01-30",
@@ -22817,7 +23097,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:0f774c9a-3369-4be9-9e86-2faa2572a1ab:2027-01-30",
+     "id": "sch-charles:33b1ffb3-93db-43f7-b301-febf1d5a9aef:2027-01-30",
      "name": "SkillsUSA regional competition @ North Point, Stethem",
      "url": null,
      "date": "2027-01-30",
@@ -22836,7 +23116,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:864aee23-0cd8-47df-bd99-df4bac114be2:2027-01-30",
+     "id": "sch-charles:dcdb9c32-0078-402c-8a7e-54d1293e4f97:2027-01-30",
      "name": "VEX V5 Robotics @ CSM La Plata",
      "url": null,
      "date": "2027-01-30",
@@ -22855,7 +23135,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:18a524ca-ed90-42f4-9a27-7375f4df4c75:2027-02-01",
+     "id": "sch-charles:bb2b07eb-7aa6-4c5d-96d4-8d712b9f33b0:2027-02-01",
      "name": "National Freedom Day",
      "url": null,
      "date": "2027-02-01",
@@ -22874,7 +23154,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:80b3d90e-2de9-4cec-aa20-b733135af7d9:2027-02-02",
+     "id": "sch-charles:a2f29061-46be-4f1a-b3a0-3b7907e8ca51:2027-02-02",
      "name": "Elementary All-County Chorus concert, 6:30 p.m. @ North Point",
      "url": null,
      "date": "2027-02-02",
@@ -22893,7 +23173,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8e00e646-3cb3-4788-882e-7aa57294ff5c:2027-02-02",
+     "id": "sch-charles:6e6b88f3-efb5-408c-8ec9-e6c5bfb31c37:2027-02-02",
      "name": "Elementary All-County Chorus rehearsal",
      "url": null,
      "date": "2027-02-02",
@@ -22912,7 +23192,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:caf4fe75-ebb7-45f2-97d6-402244826711:2027-02-02",
+     "id": "sch-charles:6f761381-93cd-4c6e-9c21-5a63f22f49c5:2027-02-02",
      "name": "Groundhog Day",
      "url": null,
      "date": "2027-02-02",
@@ -22931,7 +23211,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:161e9593-4dda-4116-a7b9-c64a7560ba1b:2027-02-03",
+     "id": "sch-charles:f348f713-33c9-449f-ba1c-27240526ca31:2027-02-03",
      "name": "Spanish speaking Parent Advocacy Group",
      "url": null,
      "date": "2027-02-03",
@@ -22950,7 +23230,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:85cdc249-3799-4aa2-aca2-6b2457ba2ca0:2027-02-03",
+     "id": "sch-charles:1cad1dea-91e2-45b3-94cd-1d4b567c1188:2027-02-03",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-02-03",
@@ -22969,7 +23249,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4b754b4e-63e7-49da-8821-4c828625cd98:2027-02-06",
+     "id": "sch-charles:ed549778-0ac7-4aaa-bead-5cbfe00f422b:2027-02-06",
      "name": "CCPS Winter Chess Tournament @ Lackey",
      "url": null,
      "date": "2027-02-06",
@@ -22988,7 +23268,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:754ba5d1-fb3c-4f17-91a6-ccf23fe646c3:2027-02-06",
+     "id": "sch-charles:fbfa49ce-5fdf-46f4-bb33-863ac997e98d:2027-02-06",
      "name": "Tri-County Math Counts event",
      "url": null,
      "date": "2027-02-06",
@@ -23007,7 +23287,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:dab692c5-b611-4c27-b7f0-1f2898567e4d:2027-02-07",
+     "id": "sch-charles:892e3e03-2927-4d09-9fd8-1f1ce16e4511:2027-02-07",
      "name": "National Girls and Women in Sports Day",
      "url": null,
      "date": "2027-02-07",
@@ -23026,7 +23306,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:fafca900-b095-41b0-a92f-ed832d19bca6:2027-02-08",
+     "id": "sch-charles:4aef3dfd-c11d-495c-bc9d-0adbd17ae3f3:2027-02-08",
      "name": "First day of Ramadan",
      "url": null,
      "date": "2027-02-08",
@@ -23045,7 +23325,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9e5847a6-1cc6-41b3-93ec-02f841f552b3:2027-02-10",
+     "id": "sch-charles:427252c1-e8c5-4bf1-8972-eb92b22e60f7:2027-02-10",
      "name": "100th day of school",
      "url": null,
      "date": "2027-02-10",
@@ -23064,7 +23344,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3b54682f-ba82-4feb-b69c-75c8122922f3:2027-02-11",
+     "id": "sch-charles:6e7ece32-509c-4e41-ae41-2c50d0ba1a96:2027-02-11",
      "name": "International Day of Women and Girls in Science",
      "url": null,
      "date": "2027-02-11",
@@ -23083,7 +23363,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:289681ce-20e5-4732-a6e0-1df479886a2d:2027-02-12",
+     "id": "sch-charles:edd6d5f8-6c66-4e63-bd27-c6f6a11b6719:2027-02-12",
      "name": "Parent/teacher conferences - Schools closed for students only",
      "url": null,
      "date": "2027-02-12",
@@ -23102,7 +23382,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:75567448-0fc9-4680-9420-4147f46799d0:2027-02-14",
+     "id": "sch-charles:33ce8e2d-e29b-4876-8534-4008daa1e8d2:2027-02-14",
      "name": "Valentine's Day",
      "url": null,
      "date": "2027-02-14",
@@ -23121,7 +23401,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a63dc654-268e-4e86-ab28-c89f61835e6e:2027-02-15",
+     "id": "sch-charles:d7fd128c-17fe-48ca-8207-127d403d50a1:2027-02-15",
      "name": "National School Resource Officer Day",
      "url": null,
      "date": "2027-02-15",
@@ -23140,7 +23420,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9fe7188d-a409-4919-94ff-2ebfedac4d08:2027-02-15",
+     "id": "sch-charles:1b822bba-60c7-4f0b-8d97-997feca25f6f:2027-02-15",
      "name": "Presidents Day - Schools/offices closed",
      "url": null,
      "date": "2027-02-15",
@@ -23159,7 +23439,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5f799730-d22a-4351-b285-61b43d8abf9e:2027-02-16",
+     "id": "sch-charles:1e1b621c-3d1a-4b88-bf5f-5ea859eb176c:2027-02-16",
      "name": "Maryland School Survey begins (through April 30)",
      "url": null,
      "date": "2027-02-16",
@@ -23178,7 +23458,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3e4b6ebc-f9e2-42b6-bf76-dfe1dd2923fb:2027-02-16",
+     "id": "sch-charles:5b02d72f-ce04-444b-9561-0758ab17db81:2027-02-16",
      "name": "Seal of Biliteracy testing begins (through Feb. 26)",
      "url": null,
      "date": "2027-02-16",
@@ -23197,7 +23477,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:85868217-3ff4-4bad-ab86-063c160c8ed0:2027-02-16",
+     "id": "sch-charles:9a2605c1-505e-4c35-8e1d-d2f5c8d27443:2027-02-16",
      "name": "Winter Middle and High School BASEline survey begins (through Feb. 26)",
      "url": null,
      "date": "2027-02-16",
@@ -23216,7 +23496,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5287b9b0-1300-4a9c-837a-a5e5de26b160:2027-02-17",
+     "id": "sch-charles:8c9be60c-3829-4b91-96dc-24065028ccfc:2027-02-17",
      "name": "National PTA Founders Day",
      "url": null,
      "date": "2027-02-17",
@@ -23235,7 +23515,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a197a308-a0fb-4001-9294-ec95371c1e5b:2027-02-20",
+     "id": "sch-charles:94788def-0de4-4763-a5dc-9732db350245:2027-02-20",
      "name": "District XI Solo & Ensemble @ Stone",
      "url": null,
      "date": "2027-02-20",
@@ -23254,7 +23534,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e42e5ab6-db85-4255-811c-4e6a1789ee50:2027-02-22",
+     "id": "sch-charles:e8337c25-330a-44f0-af81-79481661addd:2027-02-22",
      "name": "HS math team meet",
      "url": null,
      "date": "2027-02-22",
@@ -23273,7 +23553,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:626506f0-a666-4840-8748-1c4b809b5c62:2027-02-25",
+     "id": "sch-charles:d70ea935-f740-4831-9e4f-34be70a32c01:2027-02-25",
      "name": "Two-hour early dismissal for students",
      "url": null,
      "date": "2027-02-25",
@@ -23292,7 +23572,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:405bc7aa-2d70-4f3e-b9fd-32b438d62d75:2027-02-25",
+     "id": "sch-charles:e4c444b4-f8dc-471e-8c7c-9ad5ecd7bb97:2027-02-25",
      "name": "Charles County Spelling Bee, 6-8 p.m. @ Glymont (make up date: March 4)",
      "url": null,
      "date": "2027-02-25",
@@ -23311,7 +23591,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:17b61db1-cbce-479f-8692-c79fe4fb41fe:2027-02-26",
+     "id": "sch-charles:bb43c25f-e15d-41d1-ae4b-4283c70f43ed:2027-02-26",
      "name": "National Association of Student Councils LEAD Conference begins (through Feb. 28)",
      "url": null,
      "date": "2027-02-26",
@@ -23330,7 +23610,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:81e8a845-1e97-4850-ad5b-31465d0b4244:2027-02-27",
+     "id": "sch-charles:57bb0ddb-4653-4c86-8bb0-e7587aa06037:2027-02-27",
      "name": "ACT",
      "url": null,
      "date": "2027-02-27",
@@ -23349,7 +23629,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:12550e4c-172c-4564-8947-6d94f9e2519e:2027-02-27",
+     "id": "sch-charles:12f19299-5b99-4820-b427-8d916ee733d1:2027-02-27",
      "name": "Destination Imagination Regional (Blue Crab) Tournament @ Stoddert",
      "url": null,
      "date": "2027-02-27",
@@ -23368,7 +23648,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:cf65fe6e-e5c2-4483-bfed-92c4616492c6:2027-02-27",
+     "id": "sch-charles:ac239a20-8b6a-4b04-82e6-9b53de7eb634:2027-02-27",
      "name": "Special Education Expo. 9 a.m. to 1 p.m. @ North Point",
      "url": null,
      "date": "2027-02-27",
@@ -23387,7 +23667,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a6e69ef8-8169-4e2a-9305-0b357ba091e2:2027-03-01",
+     "id": "sch-charles:f9d52fe4-4fee-4ba7-88c0-e7d9baaa3f22:2027-03-01",
      "name": "Interims posted",
      "url": null,
      "date": "2027-03-01",
@@ -23406,7 +23686,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:c50bfba9-5587-4114-bd61-0d5e4012b6dd:2027-03-01",
+     "id": "sch-charles:3590afcf-11e0-44e4-b13d-8eabbb390faf:2027-03-01",
      "name": "Spring sports begin",
      "url": null,
      "date": "2027-03-01",
@@ -23425,7 +23705,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:40448a04-5f18-4dcd-ba7d-823fca6cc52d:2027-03-02",
+     "id": "sch-charles:6f986f6b-2f99-4ea0-b939-2e9413d3f5a9:2027-03-02",
      "name": "NEA Read Across America",
      "url": null,
      "date": "2027-03-02",
@@ -23444,7 +23724,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:592ab628-8ff7-4e3b-b703-11f273cad2cb:2027-03-02",
+     "id": "sch-charles:7a71d698-5594-4ef7-bf91-461ee586b64a:2027-03-02",
      "name": "Special Education: Intro to Basic Sign Language Vocabulary (Part 1 of 4)",
      "url": null,
      "date": "2027-03-02",
@@ -23463,7 +23743,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:1eb27428-0cf9-404b-b2cd-12f05a107551:2027-03-03",
+     "id": "sch-charles:0dbecef3-01e6-46ae-bc02-c7560b5127e3:2027-03-03",
      "name": "Special Education Family Q&A Night",
      "url": null,
      "date": "2027-03-03",
@@ -23482,7 +23762,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f9d2cfd8-12b2-4202-abad-6c3205db77ec:2027-03-05",
+     "id": "sch-charles:2a1d3752-0ae0-4966-a315-8d1381d9ad99:2027-03-05",
      "name": "All-County Theatre, 7 p.m. @ Westlake",
      "url": null,
      "date": "2027-03-05",
@@ -23501,7 +23781,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4ad76e7f-8560-4857-82bb-0e04524c769a:2027-03-05",
+     "id": "sch-charles:7f6242af-3f65-4cd7-b03b-f22f6e16948f:2027-03-05",
      "name": "Read Across Charles County",
      "url": null,
      "date": "2027-03-05",
@@ -23520,7 +23800,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5aff8b9b-87c3-49a1-8ac0-e9e0eaa7fd84:2027-03-06",
+     "id": "sch-charles:85cf4517-8de6-4a38-88c8-f74a14ff2670:2027-03-06",
      "name": "SAT",
      "url": null,
      "date": "2027-03-06",
@@ -23539,7 +23819,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:a31e09dc-0b75-431f-91f3-27b0c6f3af94:2027-03-08",
+     "id": "sch-charles:7f180fee-bb03-4b50-86b0-9e8af94095a6:2027-03-08",
      "name": "Alternate MSTAR window (ELA, math, science) opens (through May 14)",
      "url": null,
      "date": "2027-03-08",
@@ -23558,7 +23838,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e429d2b1-4169-4cbd-9e3b-01e89e168d51:2027-03-08",
+     "id": "sch-charles:efabbaef-58f5-4ed2-97f3-5bbdfd8118e9:2027-03-08",
      "name": "AP English Literature & Language mock exams (March 8-19)",
      "url": null,
      "date": "2027-03-08",
@@ -23577,7 +23857,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:6bced4f9-c784-4822-885f-c44ec1174d4b:2027-03-08",
+     "id": "sch-charles:6d315b68-0d5a-4e4d-8a59-7e1e50bd9305:2027-03-08",
      "name": "International Women's Day",
      "url": null,
      "date": "2027-03-08",
@@ -23596,7 +23876,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:3717f64c-3611-4a22-bae5-650e3b9d3b69:2027-03-09",
+     "id": "sch-charles:4ae6f5f0-4a16-4224-a74e-aec1f676e780:2027-03-09",
      "name": "Orchestra Festival @ St. Charles",
      "url": null,
      "date": "2027-03-09",
@@ -23615,7 +23895,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:48d13b89-a4b6-4554-8f6b-9b7088fb4f2f:2027-03-09",
+     "id": "sch-charles:04a5cbdb-a4a8-4fff-9311-448fbaac2fc8:2027-03-09",
      "name": "Special Education: Intro to Basic Sign Language Vocabulary (Part 2 of 4)",
      "url": null,
      "date": "2027-03-09",
@@ -23634,7 +23914,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:479899cf-2ed8-4268-b30d-568f87f1fc52:2027-03-10",
+     "id": "sch-charles:1baf15fa-1a0d-4e8e-a38b-effb603df327:2027-03-10",
      "name": "Band Festival @ St. Charles",
      "url": null,
      "date": "2027-03-10",
@@ -23653,7 +23933,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:5c879c26-dace-4dad-91ce-fa543213775b:2027-03-10",
+     "id": "sch-charles:75b207a9-cd10-4c56-b92a-7f2f4a38f6e2:2027-03-10",
      "name": "Eid-al-Fitr",
      "url": null,
      "date": "2027-03-10",
@@ -23672,7 +23952,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:0e9cd2fd-3126-46c7-a449-4b9483aa82c5:2027-03-11",
+     "id": "sch-charles:5e835606-410a-4a3c-9e68-3122405bb8c6:2027-03-11",
      "name": "Chorus Festival @ North Point (through Mar 12)",
      "url": null,
      "date": "2027-03-11",
@@ -23691,7 +23971,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:4a7b0fba-cdad-4f29-9ebc-a5bbed92ae83:2027-03-14",
+     "id": "sch-charles:7164f4f0-3895-4cc8-8d7b-ecfbadf6bd56:2027-03-14",
      "name": "Daylight Saving Time (turn clocks ahead one hour)",
      "url": null,
      "date": "2027-03-14",
@@ -23710,7 +23990,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:f9f55c83-2a01-4afc-b670-e725442faf0d:2027-03-14",
+     "id": "sch-charles:44ef9ba7-d99b-4206-a1ae-2993f37b41e3:2027-03-14",
      "name": "Pi Day",
      "url": null,
      "date": "2027-03-14",
@@ -23729,7 +24009,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:9bd0af37-178f-4900-9cc3-5d4f99761a6c:2027-03-14",
+     "id": "sch-charles:416ee564-6a63-46c4-9e50-af266f5ee40e:2027-03-14",
      "name": "Middle School Mattawoman Creek Art Show, 1 - 3 p.m.",
      "url": null,
      "date": "2027-03-14",
@@ -23748,7 +24028,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:e05fa996-7742-43d3-beb2-f06c6c965212:2027-03-15",
+     "id": "sch-charles:c5ef31e1-72cb-4ee0-9b1a-5df91a0e3fb7:2027-03-15",
      "name": "Elementary Math Challenge assessments (through March 22)",
      "url": null,
      "date": "2027-03-15",
@@ -23767,7 +24047,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:ab264a24-c783-4018-b0fb-df581fe364a0:2027-03-15",
+     "id": "sch-charles:ca5fbd05-b164-4793-984d-2f0dbc1911e8:2027-03-15",
      "name": "World Language placement testing begins (through April 2)",
      "url": null,
      "date": "2027-03-15",
@@ -23786,7 +24066,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:8dec4e97-8e1c-4ecc-af86-c48940c5968b:2027-03-16",
+     "id": "sch-charles:6a04680c-d610-4d76-8b56-99583aece5e8:2027-03-16",
      "name": "Special Education: Intro to Basic Sign Language Vocabulary (Part 3 of 4)",
      "url": null,
      "date": "2027-03-16",
@@ -23805,7 +24085,7 @@
      "source": "Charles County Public Schools"
     },
     {
-     "id": "sch-charles:98b270fd-dc52-4d1b-9c06-5f3227098064:2027-03-17",
+     "id": "sch-charles:74550a0d-45b8-4ebc-b19c-1eb5b5377898:2027-03-17",
      "name": "St. Patrick's Day",
      "url": null,
      "date": "2027-03-17",
@@ -23824,6 +24104,7 @@
      "source": "Charles County Public Schools"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Congress Overrides Trump Veto On Epstein Files Bill, All Maryland Lawmakers Vote Yes",
@@ -23901,9 +24182,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -24825,6 +25106,19 @@
      "source": "Prince George's Parks"
     }
    ],
+   "roads": [
+    {
+     "state": "MD",
+     "type": "Other",
+     "title": "Action Event @ MD 223 (WOODYARD RD) @ RAMP 4 FR RAMP 1 (FR MD 5) TO MD 223 EB (MB) [Opticom Fire Pre-Emption Signal]",
+     "where": "Prince George's County",
+     "detail": "Action Event @ MD 223 (WOODYARD RD) @ RAMP 4 FR RAMP 1 (FR MD 5) TO MD 223 EB (MB) [Opticom Fire Pre-Emption Signal]",
+     "start": "2026-12-17T22:26:45.000Z",
+     "end": null,
+     "severity": null,
+     "distanceMiles": 0.4
+    }
+   ],
    "news": []
   },
   {
@@ -24839,9 +25133,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 46,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 10
     },
     {
@@ -24888,6 +25182,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": []
   },
   {
@@ -24904,9 +25199,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 45,
+     "high": null,
      "low": 28,
-     "summary": "Sunny",
+     "summary": "Partly Cloudy",
      "precip": 13
     },
     {
@@ -25030,6 +25325,7 @@
      "source": "Calvert County"
     }
    ],
+   "roads": [],
    "news": [
     {
      "title": "Congress Overrides Trump Veto On Epstein Files Bill, All Maryland Lawmakers Vote Yes",
@@ -25105,9 +25401,9 @@
    "weather": [
     {
      "date": "2026-12-17",
-     "high": 46,
+     "high": null,
      "low": 30,
-     "summary": "Sunny",
+     "summary": "Slight Chance Rain Showers",
      "precip": 21
     },
     {
@@ -25154,6 +25450,7 @@
     }
    ],
    "events": [],
+   "roads": [],
    "news": [
     {
      "title": "Congress Overrides Trump Veto On Epstein Files Bill, All Maryland Lawmakers Vote Yes",
