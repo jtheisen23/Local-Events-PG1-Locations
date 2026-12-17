@@ -19,6 +19,7 @@ jobs:
       - run: node scripts/refresh.js
         env:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          DRIVENC_API_KEY: ${{ secrets.DRIVENC_API_KEY }}
       - name: Commit updated events
         run: |
           git config user.name "events-bot"

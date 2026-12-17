@@ -8,6 +8,7 @@ const { geocode, fetchEvents, milesBetween } = require('../lib/events');
 const { fetchFeed } = require('../lib/calendars');
 const { nwsPoint, forecast } = require('../lib/weather');
 const { fetchNews } = require('../lib/news');
+const { fetchAllRoads, roadsNear } = require('../lib/roads');
 
 const ROOT = path.join(__dirname, '..');
 const CONFIG = path.join(ROOT, 'locations.json');
@@ -82,6 +83,10 @@ async function main() {
   }
   console.log(`venue geocodes this run: ${newGeocodes}`);
 
+  // Road work and closures (state DOT feeds).
+  const roads = await fetchAllRoads();
+  roads.status.forEach((r) => console.log(`roads ${r.name}: ${r.ok ? r.items + ' items' : r.error}`));
+
   // News: fetch each paper once.
   const newsFeeds = readJson(NEWS, { feeds: [] }).feeds.filter((f) => !f.disabled);
   const newsItems = new Map();
@@ -154,6 +159,7 @@ async function main() {
       else events.push(...(old?.events || []).filter((e) => e.source === feed.name)); // keep yesterday's on failure
     }
     row.events = dedupe(events);
+    if (geo) row.roads = roadsNear(roads.items, geo, 5);
     const news = [];
     for (const nf of newsFeeds) if (feedMatches(nf, loc)) news.push(...(newsItems.get(nf.id) || (old?.news || []).filter((n) => n.source === nf.name)));
     const seenUrl = new Set();
