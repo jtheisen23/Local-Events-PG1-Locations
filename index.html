@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Events Near Our Restaurants</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f6f6f4; --surface-1: #ffffff; --surface-2: #f0f0ed; --border: #e2e2de;
+    --text-primary: #191919; --text-secondary: #666666; --text-tertiary: #8a8a8a;
+    --accent: #257de0; --accent-soft: #e6f0fc; --bar: #257de0; --bar-hover: #1a5fae;
+    --warn: #b25e00; --warn-soft: #fff3e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #111111; --surface-1: #191919; --surface-2: #222222; --border: #2e2e2e;
+      --text-primary: #efefef; --text-secondary: #9c9c9c; --text-tertiary: #7a7a7a;
+      --accent: #338ced; --accent-soft: #1b2a3d; --bar: #338ced; --bar-hover: #6aaef5;
+      --warn: #f0a04b; --warn-soft: #33261a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text-primary); }
+  a { color: var(--accent); }
+  header { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding: 16px 24px; background: var(--surface-1); border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 18px; margin: 0; }
+  header .meta { color: var(--text-secondary); font-size: 12px; }
+  .search { position: relative; flex: 1 1 360px; max-width: 560px; display: flex; gap: 8px; }
+  .search input { flex: 1; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-1); color: var(--text-primary); font: inherit; }
+  .search input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  button, select { font: inherit; color: var(--text-primary); background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button:hover { border-color: var(--text-tertiary); }
+  .layout { display: grid; grid-template-columns: 260px 1fr; min-height: calc(100vh - 70px); }
+  nav { background: var(--surface-1); border-right: 1px solid var(--border); padding: 12px 8px; overflow-y: auto; }
+  nav h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-tertiary); margin: 14px 10px 6px; }
+  nav .loc { display: flex; justify-content: space-between; align-items: center; width: 100%; text-align: left; border: 0; border-radius: 6px; padding: 7px 10px; background: transparent; }
+  nav .loc:hover { background: var(--surface-2); }
+  nav .loc.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  nav .loc .n { font-size: 12px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+  main { padding: 20px 24px 48px; min-width: 0; }
+  .title-row h2 { margin: 0; font-size: 22px; }
+  .title-row .sub { color: var(--text-secondary); margin-top: 2px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { padding: 5px 11px; border-radius: 999px; font-size: 13px; }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .controls input[type=search] { padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-1); color: var(--text-primary); font: inherit; min-width: 180px; }
+  .controls label { display: flex; align-items: center; gap: 6px; color: var(--text-secondary); }
+  .spacer { flex: 1; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .tile .k { font-size: 12px; color: var(--text-secondary); }
+  .tile .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .tile .d { font-size: 12px; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  .card h4 { margin: 0 0 10px; font-size: 14px; display: flex; justify-content: space-between; align-items: baseline; }
+  .card h4 small { font-weight: 400; color: var(--text-secondary); }
+  .chart { position: relative; height: 150px; }
+  .chart svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .chart .bar { fill: var(--bar); }
+  .chart .hit:hover + .bar, .chart .bar.sel { fill: var(--bar-hover); }
+  .chart .axis { fill: var(--text-tertiary); font-size: 10px; }
+  .chart .grid { stroke: var(--border); stroke-width: 1; }
+  .chart .wknd { fill: var(--surface-2); }
+  .tip { position: absolute; pointer-events: none; background: var(--text-primary); color: var(--surface-1); font-size: 12px; padding: 6px 8px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -110%); display: none; }
+  .day { margin-top: 18px; }
+  .day h5 { margin: 0 0 6px; font-size: 13px; color: var(--text-secondary); font-weight: 600; position: sticky; top: 0; background: var(--bg); padding: 4px 0; }
+  .ev { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 6px; }
+  .ev img { width: 64px; height: 36px; object-fit: cover; border-radius: 4px; background: var(--surface-2); }
+  .ev .ph { width: 64px; height: 36px; border-radius: 4px; background: var(--surface-2); }
+  .ev .name { font-weight: 600; }
+  .ev .name a { color: inherit; text-decoration: none; }
+  .ev .name a:hover { text-decoration: underline; }
+  .ev .info { color: var(--text-secondary); font-size: 13px; }
+  .ev .right { text-align: right; font-size: 12px; color: var(--text-secondary); white-space: nowrap; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--text-secondary); margin-right: 4px; }
+  .draw { letter-spacing: 1px; }
+  .draw b { color: var(--accent); font-weight: 400; }
+  .draw i { color: var(--border); font-style: normal; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-size: 12px; color: var(--text-secondary); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.click { cursor: pointer; }
+  tr.click:hover td { background: var(--surface-2); }
+  .notice { background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+  .empty { color: var(--text-secondary); padding: 32px 0; text-align: center; }
+  .hidden { display: none !important; }
+  @media (max-width: 800px) {
+    .layout { grid-template-columns: 1fr; }
+    nav { border-right: 0; border-bottom: 1px solid var(--border); max-height: 220px; }
+    .ev { grid-template-columns: 1fr auto; }
+    .ev img, .ev .ph { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Local Events Near Our Restaurants</h1>
+    <div class="meta" id="updated">Loading…</div>
+  </div>
+  <form class="search" id="searchForm" autocomplete="off">
+    <input id="q" list="locList" type="search" placeholder="Search a restaurant or type any address…" aria-label="Search by restaurant or address">
+    <datalist id="locList"></datalist>
+    <button class="primary" type="submit">Search</button>
+  </form>
+</header>
+
+<div class="layout">
+  <nav id="nav" aria-label="Locations"></nav>
+  <main id="main"></main>
+</div>
+
+<script>
+(() => {
+  const state = { data: null, view: 'overview', loc: null, days: 30, segment: 'All', keyword: '', bigOnly: false, day: null };
+  const SEGMENTS = ['All', 'Music', 'Sports', 'Arts & Theatre', 'Family', 'Miscellaneous'];
+  const $ = (s, r = document) => r.querySelector(s);
+  const el = (tag, props = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(props)) {
+      if (k === 'class') n.className = v;
+      else if (k === 'text') n.textContent = v;
+      else if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+      else if (v !== false && v != null) n.setAttribute(k, v);
+    }
+    for (const c of kids.flat()) if (c != null) n.append(c);
+    return n;
+  };
+  const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//i.test(u) ? u : null);
+
+  // ---- dates ----
+  const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  const parseD = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const addDays = (s, n) => { const d = parseD(s); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  const fmtDay = (s) => parseD(s).toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
+  const fmtShort = (s) => parseD(s).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+  const fmtTime = (t) => { if (!t) return 'Time TBA'; const [h, m] = t.split(':').map(Number); const d = new Date(2000, 0, 1, h, m); return d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }); };
+  const isWeekend = (s) => { const w = parseD(s).getDay(); return w === 0 || w === 5 || w === 6; };
+  function nextWeekend() {
+    const t = todayStr(); const w = parseD(t).getDay();
+    const toFri = w === 0 ? -2 : (5 - w + 7) % 7; // Sunday counts as the current weekend
+    const fri = addDays(t, w === 6 ? -1 : toFri);
+    return [fri, addDays(fri, 2)];
+  }
+
+  // ---- filtering ----
+  function upcoming(events, days) {
+    const from = todayStr(), to = addDays(from, days);
+    return (events || []).filter((e) => e.date && e.date >= from && e.date < to);
+  }
+  function applyFilters(events) {
+    const kw = state.keyword.trim().toLowerCase();
+    return upcoming(events, state.days).filter((e) =>
+      (state.segment === 'All' || e.segment === state.segment) &&
+      (!state.bigOnly || e.draw >= 4) &&
+      (!state.day || e.date === state.day) &&
+      (!kw || [e.name, e.venue, e.genre, e.segment].some((x) => x && x.toLowerCase().includes(kw))));
+  }
+  function byDay(events) {
+    const m = new Map();
+    for (const e of events) { if (!m.has(e.date)) m.set(e.date, []); m.get(e.date).push(e); }
+    return m;
+  }
+
+  // ---- nav ----
+  function renderNav() {
+    const nav = $('#nav'); nav.replaceChildren();
+    nav.append(el('button', { class: 'loc' + (state.view === 'overview' ? ' active' : ''), onclick: () => go({ view: 'overview' }) }, el('span', { text: 'All locations' })));
+    const brands = [...new Set(state.data.locations.map((l) => l.brand))];
+    for (const b of brands) {
+      nav.append(el('h3', { text: b }));
+      for (const l of state.data.locations.filter((x) => x.brand === b)) {
+        const n = upcoming(l.events, 7).length;
+        nav.append(el('button', { class: 'loc' + (state.view === 'loc' && state.loc?.id === l.id ? ' active' : ''), title: l.address, onclick: () => go({ view: 'loc', loc: l }) },
+          el('span', { text: l.name }), el('span', { class: 'n', text: n + ' this wk' })));
+      }
+    }
+    if (state.view === 'custom' && state.loc) {
+      nav.append(el('h3', { text: 'Searched address' }));
+      nav.append(el('button', { class: 'loc active' }, el('span', { text: state.loc.name })));
+    }
+    const dl = $('#locList'); dl.replaceChildren();
+    for (const l of state.data.locations) dl.append(el('option', { value: `${l.brand} ${l.name}` }, l.address));
+  }
+
+  function go(patch) {
+    Object.assign(state, { day: null }, patch);
+    renderNav(); renderMain();
+    window.scrollTo(0, 0);
+  }
+
+  // ---- main views ----
+  function renderMain() {
+    const main = $('#main'); main.replaceChildren();
+    if (state.view === 'overview') return renderOverview(main);
+    renderLocation(main, state.loc);
+  }
+
+  function renderOverview(main) {
+    main.append(el('div', { class: 'title-row' }, el('h2', { text: 'All locations' }),
+      el('div', { class: 'sub', text: 'Ticketed events (concerts, sports, theater, family shows) near each restaurant. Pick a location for the full list.' })));
+    const [wkS, wkE] = nextWeekend();
+    const rows = state.data.locations.map((l) => {
+      const ev30 = upcoming(l.events, 30);
+      const days = [...byDay(ev30).entries()].sort((a, b) => b[1].length - a[1].length);
+      const weekend = (l.events || []).filter((e) => e.date >= wkS && e.date <= wkE);
+      const top = [...ev30].sort((a, b) => b.draw - a.draw || a.date.localeCompare(b.date))[0];
+      return { l, n7: upcoming(l.events, 7).length, nWk: weekend.length, n30: ev30.length, busiest: days[0], top };
+    });
+    const total7 = rows.reduce((s, r) => s + r.n7, 0);
+    const totalWk = rows.reduce((s, r) => s + r.nWk, 0);
+    const hottest = [...rows].sort((a, b) => b.n7 - a.n7)[0];
+    main.append(el('div', { class: 'tiles', style: 'margin-top:16px' },
+      tile('Events next 7 days', total7, 'across ' + rows.length + ' locations'),
+      tile('This weekend', totalWk, fmtShort(wkS) + ' – ' + fmtShort(wkE)),
+      tile('Busiest location this week', hottest ? hottest.l.name : '–', hottest ? `${hottest.n7} events · ${hottest.l.brand}` : '')));
+    const errs = state.data.locations.filter((l) => l.error);
+    if (errs.length) main.append(el('div', { class: 'notice', text: `Last refresh had trouble with ${errs.map((l) => l.name).join(', ')}. Showing the previous day's events for those.` }));
+    const tbody = el('tbody');
+    for (const r of rows) {
+      tbody.append(el('tr', { class: 'click', onclick: () => go({ view: 'loc', loc: r.l }) },
+        el('td', {}, el('div', { text: r.l.name, style: 'font-weight:600' }), el('div', { text: r.l.brand, style: 'font-size:12px;color:var(--text-secondary)' })),
+        el('td', { class: 'num', text: r.n7 }), el('td', { class: 'num', text: r.nWk }), el('td', { class: 'num', text: r.n30 }),
+        el('td', { text: r.busiest ? `${fmtShort(r.busiest[0])} (${r.busiest[1].length})` : '–' }),
+        el('td', { text: r.top ? `${r.top.name} · ${fmtShort(r.top.date)}` : '–' })));
+    }
+    main.append(el('div', { class: 'card' }, el('h4', {}, 'By location', el('small', { text: 'Click a row for details' })),
+      el('div', { style: 'overflow-x:auto' }, el('table', {},
+        el('thead', {}, el('tr', {}, el('th', { text: 'Location' }), el('th', { class: 'num', text: 'Next 7 days' }), el('th', { class: 'num', text: 'This weekend' }), el('th', { class: 'num', text: 'Next 30 days' }), el('th', { text: 'Busiest day (30d)' }), el('th', { text: 'Biggest draw (30d)' }))),
+        tbody))));
+  }
+
+  function tile(k, v, d) { return el('div', { class: 'tile' }, el('div', { class: 'k', text: k }), el('div', { class: 'v', text: String(v) }), el('div', { class: 'd', text: d || '' })); }
+
+  function renderLocation(main, l) {
+    const sub = [l.address, `within ${l.radiusMiles} miles`].join(' · ');
+    main.append(el('div', { class: 'title-row' },
+      el('h2', { text: l.brand ? `${l.brand} · ${l.name}` : l.name }),
+      el('div', { class: 'sub', text: sub }),
+      l.note ? el('div', { class: 'sub', text: 'Note: ' + l.note, style: 'color:var(--warn)' }) : null));
+    if (l.error) main.append(el('div', { class: 'notice', text: 'Last refresh failed for this location, so this is the previous list. (' + l.error + ')' }));
+
+    // controls
+    const chips = el('div', { class: 'chips' }, SEGMENTS.map((s) => el('button', { class: 'chip' + (state.segment === s ? ' on' : ''), onclick: () => { state.segment = s; state.day = null; renderMain(); } }, s)));
+    const daysSel = el('select', { 'aria-label': 'Time window', onchange: (e) => { state.days = Number(e.target.value); state.day = null; renderMain(); } },
+      [7, 14, 30, 60].map((d) => { const o = el('option', { value: d }, `Next ${d} days`); if (d === state.days) o.selected = true; return o; }));
+    const kw = el('input', { type: 'search', placeholder: 'Filter by name or venue', value: state.keyword, oninput: (e) => { state.keyword = e.target.value; renderResults(); } });
+    const big = el('input', { type: 'checkbox', onchange: (e) => { state.bigOnly = e.target.checked; renderResults(); } }); big.checked = state.bigOnly;
+    main.append(el('div', { class: 'controls' }, daysSel, chips, kw, el('label', {}, big, 'Big draws only'), el('span', { class: 'spacer' }),
+      el('button', { onclick: () => exportCsv(l) }, 'Export CSV')));
+
+    const results = el('div', { id: 'results' });
+    main.append(results);
+    renderResults();
+
+    function renderResults() {
+      const all = applyFilters(l.events);
+      const noDay = state.day; state.day = null; const forChart = applyFilters(l.events); state.day = noDay;
+      const [wkS, wkE] = nextWeekend();
+      const weekend = forChart.filter((e) => e.date >= wkS && e.date <= wkE);
+      const days = byDay(forChart);
+      const busiest = [...days.entries()].sort((a, b) => b[1].length - a[1].length)[0];
+      const near = forChart.filter((e) => e.distanceMiles != null && e.distanceMiles <= 2).length;
+      results.replaceChildren(
+        el('div', { class: 'tiles' },
+          tile('Events', forChart.length, `next ${state.days} days`),
+          tile('This weekend', weekend.length, fmtShort(wkS) + ' – ' + fmtShort(wkE)),
+          tile('Busiest day', busiest ? busiest[1].length : 0, busiest ? fmtDay(busiest[0]) : 'No events'),
+          tile('Within 2 miles', near, 'walking-distance crowds')),
+        chartCard(forChart),
+        listCard(all));
+    }
+  }
+
+  function chartCard(events) {
+    const card = el('div', { class: 'card' });
+    card.append(el('h4', {}, 'Events per day', el('small', { text: state.day ? 'Showing ' + fmtDay(state.day) + ' · click again to clear' : 'Click a bar to see that day · weekends shaded' })));
+    const wrap = el('div', { class: 'chart' }); card.append(wrap);
+    const counts = byDay(events);
+    const n = state.days, start = todayStr();
+    const dates = Array.from({ length: n }, (_, i) => addDays(start, i));
+    const max = Math.max(1, ...dates.map((d) => (counts.get(d) || []).length));
+    const W = 1000, H = 150, padB = 18, padT = 6, plotH = H - padB - padT, bw = W / n, gap = Math.min(4, bw * 0.25);
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('preserveAspectRatio', 'none');
+    const mk = (t, a) => { const x = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) x.setAttribute(k, v); return x; };
+    dates.forEach((d, i) => { if (isWeekend(d)) svg.append(mk('rect', { class: 'wknd', x: i * bw, y: padT, width: bw, height: plotH })); });
+    svg.append(mk('line', { class: 'grid', x1: 0, x2: W, y1: padT + plotH + 0.5, y2: padT + plotH + 0.5 }));
+    const tip = el('div', { class: 'tip' });
+    dates.forEach((d, i) => {
+      const c = (counts.get(d) || []).length;
+      const h = c ? Math.max(3, (c / max) * plotH) : 0;
+      const g = mk('g', {});
+      const hit = mk('rect', { class: 'hit', x: i * bw, y: padT, width: bw, height: plotH, fill: 'transparent', style: 'cursor:pointer' });
+      const r = 4;
+      const x = i * bw + gap / 2, w = Math.max(1, bw - gap), y = padT + plotH - h;
+      const bar = c ? mk('path', { class: 'bar' + (state.day === d ? ' sel' : ''), d: `M${x},${padT + plotH} V${y + Math.min(r, h)} Q${x},${y} ${x + Math.min(r, w / 2)},${y} H${x + w - Math.min(r, w / 2)} Q${x + w},${y} ${x + w},${y + Math.min(r, h)} V${padT + plotH} Z` }) : mk('g', {});
+      hit.addEventListener('mousemove', (ev) => {
+        const box = wrap.getBoundingClientRect();
+        tip.textContent = `${fmtShort(d)}: ${c} event${c === 1 ? '' : 's'}`;
+        tip.style.display = 'block'; tip.style.left = (ev.clientX - box.left) + 'px'; tip.style.top = ((y / H) * box.height) + 'px';
+      });
+      hit.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+      hit.addEventListener('click', () => { if (!c) return; state.day = state.day === d ? null : d; renderMain(); });
+      g.append(hit, bar); svg.append(g);
+      const every = n <= 14 ? 1 : n <= 30 ? 7 : 14;
+      if (i % every === 0) { const t = mk('text', { class: 'axis', x: i * bw + bw / 2, y: H - 4, 'text-anchor': 'middle' }); t.textContent = parseD(d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }); svg.append(t); }
+    });
+    const mt = mk('text', { class: 'axis', x: 0, y: padT + 8 }); mt.textContent = `max ${max}`; svg.append(mt);
+    wrap.append(svg, tip);
+    return card;
+  }
+
+  function listCard(events) {
+    const box = el('div');
+    if (!events.length) { box.append(el('div', { class: 'empty', text: 'No events match these filters.' })); return box; }
+    for (const [d, evs] of byDay(events)) {
+      const sec = el('div', { class: 'day' }, el('h5', { text: `${fmtDay(d)} · ${evs.length} event${evs.length === 1 ? '' : 's'}${isWeekend(d) ? ' · weekend' : ''}` }));
+      for (const e of evs) {
+        const url = safeUrl(e.url), img = safeUrl(e.image);
+        const price = e.priceMin != null ? `$${Math.round(e.priceMin)}${e.priceMax && e.priceMax !== e.priceMin ? '–$' + Math.round(e.priceMax) : ''}` : '';
+        sec.append(el('div', { class: 'ev' },
+          img ? el('img', { src: img, alt: '', loading: 'lazy' }) : el('div', { class: 'ph' }),
+          el('div', {},
+            el('div', { class: 'name' }, url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: e.name }) : e.name),
+            el('div', { class: 'info' }, [fmtTime(e.time), e.venue].filter(Boolean).join(' · ')),
+            el('div', {}, e.segment ? el('span', { class: 'tag', text: e.segment }) : null, e.genre ? el('span', { class: 'tag', text: e.genre }) : null, price ? el('span', { class: 'tag', text: price }) : null)),
+          el('div', { class: 'right' },
+            el('div', { text: e.distanceMiles != null ? `${e.distanceMiles} mi away` : '' }),
+            el('div', { class: 'draw', title: `Crowd draw ${e.draw} of 5 (venue size, category, distance)`, 'aria-label': `Crowd draw ${e.draw} of 5` },
+              el('b', { text: '●'.repeat(e.draw) }), el('i', { text: '●'.repeat(5 - e.draw) })))));
+      }
+      box.append(sec);
+    }
+    return box;
+  }
+
+  function exportCsv(l) {
+    const rows = applyFilters(l.events);
+    const esc = (v) => { const s = v == null ? '' : String(v); return /[",\n]/.test(s) || /^[=+\-@]/.test(s) ? '"' + s.replace(/^([=+\-@])/, "'$1").replace(/"/g, '""') + '"' : s; };
+    const head = ['Date', 'Time', 'Event', 'Category', 'Genre', 'Venue', 'Venue address', 'Miles away', 'Crowd draw (1-5)', 'Min price', 'Max price', 'Link'];
+    const lines = [head.join(',')].concat(rows.map((e) => [e.date, e.time, e.name, e.segment, e.genre, e.venue, e.venueAddress, e.distanceMiles, e.draw, e.priceMin, e.priceMax, e.url].map(esc).join(',')));
+    const blob = new Blob([lines.join('\n')], { type: 'text/csv' });
+    const a = el('a', { href: URL.createObjectURL(blob), download: `events-${(l.brand ? l.brand + '-' : '') + l.name}`.replace(/[^\w-]+/g, '-').toLowerCase() + '.csv' });
+    document.body.append(a); a.click(); a.remove();
+  }
+
+  // ---- search ----
+  $('#searchForm').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const q = $('#q').value.trim(); if (!q) return;
+    const ql = q.toLowerCase();
+    const hit = state.data.locations.find((l) => `${l.brand} ${l.name}`.toLowerCase() === ql)
+      || state.data.locations.find((l) => l.name.toLowerCase() === ql || l.address.toLowerCase() === ql)
+      || (ql.length >= 3 && state.data.locations.find((l) => `${l.brand} ${l.name} ${l.address}`.toLowerCase().includes(ql)));
+    if (hit) return go({ view: 'loc', loc: hit });
+    const main = $('#main');
+    main.replaceChildren(el('div', { class: 'empty', text: `Looking up events near "${q}"…` }));
+    try {
+      const res = await fetch('/api/events?' + new URLSearchParams({ address: q, radius: 10, days: 60 }));
+      const json = await res.json();
+      if (!res.ok) throw new Error(json.error || 'Search failed');
+      state.days = Math.min(state.days, 60);
+      go({ view: 'custom', loc: { id: 'custom', brand: '', name: q, address: json.matchedAddress || q, radiusMiles: json.radiusMiles, events: json.events } });
+    } catch (err) {
+      main.replaceChildren(el('div', { class: 'notice', text: err.message }));
+    }
+  });
+
+  // ---- boot ----
+  fetch('data/events.json', { cache: 'no-store' })
+    .then((r) => { if (!r.ok) throw new Error('No event data yet'); return r.json(); })
+    .then((data) => {
+      state.data = data;
+      const when = new Date(data.generatedAt);
+      $('#updated').textContent = `Updated ${when.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })} · Source: ${data.source} · refreshes daily`;
+      const want = new URLSearchParams(location.search).get('loc');
+      const l = want && data.locations.find((x) => x.id === want);
+      go(l ? { view: 'loc', loc: l } : { view: 'overview' });
+    })
+    .catch((err) => {
+      $('#updated').textContent = '';
+      $('#main').replaceChildren(el('div', { class: 'notice', text: `${err.message}. The daily refresh hasn't run yet; it needs the Ticketmaster key set up first.` }));
+    });
+})();
+</script>
+</body>
+</html>

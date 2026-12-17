@@ -1,0 +1,20 @@
+{
+  "defaultRadiusMiles": 10,
+  "lookaheadDays": 60,
+  "locations": [
+    { "id": "dh-en", "brand": "Dog Haus", "name": "East Nashville", "address": "908 Main St, Nashville, TN 37206" },
+    { "id": "dh-fr", "brand": "Dog Haus", "name": "Franklin", "address": "755 Crescent Centre Dr, Franklin, TN 37067" },
+    { "id": "dh-hs", "brand": "Dog Haus", "name": "High Street", "address": "1576 N High St, Columbus, OH 43201" },
+    { "id": "fs-pl", "brand": "Fish Shop", "name": "Point Loma", "address": "1110 Rosecrans St, San Diego, CA 92106" },
+    { "id": "fs-pb", "brand": "Fish Shop", "name": "Pacific Beach", "address": "1775 Garnet Ave, San Diego, CA 92109" },
+    { "id": "fs-en", "brand": "Fish Shop", "name": "Encinitas", "address": "1010 S Coast Hwy 101, Encinitas, CA 92024" },
+    { "id": "fs-oc", "brand": "Fish Shop", "name": "Oceanside", "address": "236 S Coast Hwy, Oceanside, CA 92054" },
+    { "id": "mg-mn", "brand": "Mogu", "name": "Mineola", "address": "530 Jericho Tpke, Mineola, NY 11501" },
+    { "id": "mg-hp", "brand": "Mogu", "name": "Hauppauge", "address": "410 Motor Pkwy, Hauppauge, NY 11788" },
+    { "id": "mg-cm", "brand": "Mogu", "name": "Commack", "address": "6228 Jericho Tpke, Commack, NY 11725" },
+    { "id": "mg-wb", "brand": "Mogu", "name": "Woodbury", "address": "7930 Jericho Tpke, Woodbury, NY 11797" },
+    { "id": "mg-fd", "brand": "Mogu", "name": "Farmingdale", "address": "1006 Broadhollow Rd, Farmingdale, NY 11735" },
+    { "id": "mg-em", "brand": "Mogu", "name": "East Meadow", "address": "East Meadow, NY 11554", "note": "Street address not confirmed; using town center" },
+    { "id": "mg-hb", "brand": "Mogu", "name": "Holbrook", "address": "5801 Sunrise Hwy, Holbrook, NY 11741", "note": "Shops at Sun Vet; confirm street address" }
+  ]
+}
