@@ -4,7 +4,7 @@
 // save everything to data/events.json, which the dashboard reads.
 const fs = require('fs');
 const path = require('path');
-const { geocode, fetchEvents } = require('../lib/events');
+const { geocode, fetchEvents, milesBetween } = require('../lib/events');
 const { fetchFeed } = require('../lib/calendars');
 const { nwsPoint, forecast } = require('../lib/weather');
 const { fetchNews } = require('../lib/news');
@@ -62,6 +62,25 @@ async function main() {
       console.error(`feed ${feed.name}: ${err.message}`);
     }
   }
+
+  // Place calendar events on the map when their venue is a street address (cached).
+  const ADDR = /\d+\s+\S.*\b(st|street|rd|road|ave|avenue|blvd|boulevard|hwy|highway|pkwy|parkway|dr|drive|way|ln|lane|ct|court|pl|place|sq|square|plaza|pike|turnpike|cir|circle)\b/i;
+  let newGeocodes = 0;
+  for (const feed of feeds) {
+    const evs = feedEvents.get(feed.id) || [];
+    const area = (feed.cities || [])[0] || '';
+    for (const e of evs) {
+      if (!e.venue || !ADDR.test(e.venue)) continue;
+      const q = /,\s*[A-Z]{2}\b/.test(e.venue) ? e.venue : `${e.venue}, ${area}`;
+      const key = 'venue:' + q.toLowerCase();
+      if (!(key in cache) && newGeocodes < 300) {
+        newGeocodes++;
+        try { const g = await geocode(q); cache[key] = g ? { lat: g.lat, lng: g.lng } : null; } catch (_) { /* skip */ }
+      }
+      if (cache[key]) e.geo = cache[key];
+    }
+  }
+  console.log(`venue geocodes this run: ${newGeocodes}`);
 
   // News: fetch each paper once.
   const newsFeeds = readJson(NEWS, { feeds: [] }).feeds.filter((f) => !f.disabled);
@@ -124,7 +143,14 @@ async function main() {
     for (const feed of feeds) {
       if (!feedMatches(feed, loc)) continue;
       const evs = feedEvents.get(feed.id);
-      if (evs) { events.push(...evs); row.sources.push(feed.name); }
+      if (evs) {
+        events.push(...evs.map((e) => {
+          const { geo: g, ...rest } = e;
+          if (g && geo) rest.distanceMiles = Math.round(milesBetween(geo, g) * 10) / 10;
+          return rest;
+        }));
+        row.sources.push(feed.name);
+      }
       else events.push(...(old?.events || []).filter((e) => e.source === feed.name)); // keep yesterday's on failure
     }
     row.events = dedupe(events);

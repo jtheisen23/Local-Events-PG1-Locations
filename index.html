@@ -84,7 +84,7 @@
   .ev .name a:hover { text-decoration: underline; }
   .ev .info { color: var(--text-secondary); font-size: 13px; }
   .ev .right { text-align: right; font-size: 12px; color: var(--text-secondary); white-space: nowrap; }
-  .tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--text-secondary); margin-right: 4px; }
+  .tag { white-space: nowrap; display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--text-secondary); margin-right: 4px; }
   .draw { letter-spacing: 1px; }
   .draw b { color: var(--accent); font-weight: 400; }
   .draw i { color: var(--border); font-style: normal; }
@@ -97,6 +97,7 @@
   .notice { background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
   .empty { color: var(--text-secondary); padding: 32px 0; text-align: center; }
   .hidden { display: none !important; }
+  @media print { nav, header form, .controls { display: none !important; } .layout { display: block; } .card { break-inside: avoid; } }
   @media (max-width: 800px) {
     .layout { grid-template-columns: 1fr; }
     nav { border-right: 0; border-bottom: 1px solid var(--border); max-height: 220px; }
@@ -125,7 +126,9 @@
 
 <script>
 (() => {
-  const state = { data: null, view: 'overview', loc: null, days: 30, segment: 'All', keyword: '', bigOnly: false, day: null };
+  const state = { data: null, view: 'overview', loc: null, days: 30, segment: 'All', keyword: '', bigOnly: false, day: null, ring: 'all' };
+  const RINGS = [['all', 'Any distance'], ['0-3', '0–3 mi · foot traffic'], ['3-5', '3–5 mi · local promos'], ['5-15', '5–15 mi · catering & big events'], ['town', 'Town-wide (no exact spot)']];
+  const inRing = (e, r) => { const d = e.distanceMiles; if (r === 'all') return true; if (r === 'town') return d == null; if (d == null) return false; return r === '0-3' ? d <= 3 : r === '3-5' ? d > 3 && d <= 5 : d > 5; };
   const SEGMENTS = ['All', 'Community', 'Schools', 'Music', 'Sports', 'Arts & Theatre', 'Family', 'Miscellaneous'];
   const $ = (s, r = document) => r.querySelector(s);
   const el = (tag, props = {}, ...kids) => {
@@ -167,6 +170,7 @@
       (state.segment === 'All' || e.segment === state.segment) &&
       (!state.bigOnly || e.draw >= 4) &&
       (!state.day || e.date === state.day) &&
+      inRing(e, state.ring) &&
       (!kw || [e.name, e.venue, e.genre, e.segment].some((x) => x && x.toLowerCase().includes(kw))));
   }
   function byDay(events) {
@@ -179,6 +183,7 @@
   function renderNav() {
     const nav = $('#nav'); nav.replaceChildren();
     nav.append(el('button', { class: 'loc' + (state.view === 'overview' ? ' active' : ''), onclick: () => go({ view: 'overview' }) }, el('span', { text: 'All locations' })));
+    nav.append(el('button', { class: 'loc' + (state.view === 'digest' ? ' active' : ''), onclick: () => go({ view: 'digest' }) }, el('span', { text: 'Weekly digest' })));
     const brands = [...new Set(state.data.locations.map((l) => l.brand))];
     for (const b of brands) {
       nav.append(el('h3', { text: b }));
@@ -206,6 +211,7 @@
   function renderMain() {
     const main = $('#main'); main.replaceChildren();
     if (state.view === 'overview') return renderOverview(main);
+    if (state.view === 'digest') return renderDigest(main);
     renderLocation(main, state.loc);
   }
 
@@ -218,7 +224,7 @@
       const days = [...byDay(ev30).entries()].sort((a, b) => b[1].length - a[1].length);
       const weekend = (l.events || []).filter((e) => e.date >= wkS && e.date <= wkE);
       const top = [...ev30].sort((a, b) => b.draw - a.draw || a.date.localeCompare(b.date))[0];
-      return { l, n7: upcoming(l.events, 7).length, nWk: weekend.length, n30: ev30.length, busiest: days[0], top };
+      return { l, ops: opportunities(l, 7).length, n7: upcoming(l.events, 7).length, nWk: weekend.length, n30: ev30.length, busiest: days[0], top };
     });
     const total7 = rows.reduce((s, r) => s + r.n7, 0);
     const totalWk = rows.reduce((s, r) => s + r.nWk, 0);
@@ -233,13 +239,13 @@
     for (const r of rows) {
       tbody.append(el('tr', { class: 'click', onclick: () => go({ view: 'loc', loc: r.l }) },
         el('td', {}, el('div', { text: r.l.name, style: 'font-weight:600' }), el('div', { text: r.l.brand, style: 'font-size:12px;color:var(--text-secondary)' })),
-        el('td', { class: 'num', text: r.n7 }), el('td', { class: 'num', text: r.nWk }), el('td', { class: 'num', text: r.n30 }),
+        el('td', { class: 'num', text: r.n7 }), el('td', { class: 'num', text: r.nWk }), el('td', { class: 'num', text: r.n30 }), el('td', { class: 'num', text: r.ops }),
         el('td', { text: r.busiest ? `${fmtShort(r.busiest[0])} (${r.busiest[1].length})` : '–' }),
         el('td', { text: r.top ? `${r.top.name} · ${fmtShort(r.top.date)}` : '–' })));
     }
     main.append(el('div', { class: 'card' }, el('h4', {}, 'By location', el('small', { text: 'Click a row for details' })),
       el('div', { style: 'overflow-x:auto' }, el('table', {},
-        el('thead', {}, el('tr', {}, el('th', { text: 'Location' }), el('th', { class: 'num', text: 'Next 7 days' }), el('th', { class: 'num', text: 'This weekend' }), el('th', { class: 'num', text: 'Next 30 days' }), el('th', { text: 'Busiest day (30d)' }), el('th', { text: 'Biggest draw (30d)' }))),
+        el('thead', {}, el('tr', {}, el('th', { text: 'Location' }), el('th', { class: 'num', text: 'Next 7 days' }), el('th', { class: 'num', text: 'This weekend' }), el('th', { class: 'num', text: 'Next 30 days' }), el('th', { class: 'num', text: 'Opportunities (7d)' }), el('th', { text: 'Busiest day (30d)' }), el('th', { text: 'Biggest draw (30d)' }))),
         tbody))));
   }
 
@@ -257,10 +263,12 @@
     // controls
     const chips = el('div', { class: 'chips' }, SEGMENTS.map((s) => el('button', { class: 'chip' + (state.segment === s ? ' on' : ''), onclick: () => { state.segment = s; state.day = null; renderMain(); } }, s)));
     const daysSel = el('select', { 'aria-label': 'Time window', onchange: (e) => { state.days = Number(e.target.value); state.day = null; renderMain(); } },
-      [7, 14, 30, 60].map((d) => { const o = el('option', { value: d }, `Next ${d} days`); if (d === state.days) o.selected = true; return o; }));
+      [7, 14, 30, 60, 90].map((d) => { const o = el('option', { value: d }, `Next ${d} days`); if (d === state.days) o.selected = true; return o; }));
     const kw = el('input', { type: 'search', placeholder: 'Filter by name or venue', value: state.keyword, oninput: (e) => { state.keyword = e.target.value; renderResults(); } });
     const big = el('input', { type: 'checkbox', onchange: (e) => { state.bigOnly = e.target.checked; renderResults(); } }); big.checked = state.bigOnly;
-    main.append(el('div', { class: 'controls' }, daysSel, chips, kw, el('label', {}, big, 'Big draws only'), el('span', { class: 'spacer' }),
+    const ringSel = el('select', { 'aria-label': 'Distance', onchange: (e) => { state.ring = e.target.value; state.day = null; renderMain(); } },
+      RINGS.map(([v, t]) => { const o = el('option', { value: v }, t); if (v === state.ring) o.selected = true; return o; }));
+    main.append(el('div', { class: 'controls' }, daysSel, ringSel, chips, kw, el('label', {}, big, 'Big draws only'), el('span', { class: 'spacer' }),
       el('button', { onclick: () => exportCsv(l) }, 'Export CSV')));
 
     const results = el('div', { id: 'results' });
@@ -274,14 +282,14 @@
       const weekend = forChart.filter((e) => e.date >= wkS && e.date <= wkE);
       const days = byDay(forChart);
       const busiest = [...days.entries()].sort((a, b) => b[1].length - a[1].length)[0];
-      const near = forChart.filter((e) => e.distanceMiles != null && e.distanceMiles <= 2).length;
+      const near = forChart.filter((e) => e.distanceMiles != null && e.distanceMiles <= 3).length;
       results.replaceChildren(
         el('div', { class: 'tiles' },
           tile('Events', forChart.length, `next ${state.days} days`),
           tile('This weekend', weekend.length, fmtShort(wkS) + ' – ' + fmtShort(wkE)),
           tile('Busiest day', busiest ? busiest[1].length : 0, busiest ? fmtDay(busiest[0]) : 'No events'),
-          tile('Within 2 miles', near, 'walking-distance crowds')),
-        ...[weatherCard(l)].filter(Boolean),
+          tile('Within 3 miles', near, 'foot-traffic range')),
+        ...[oppCard(l, state.days), weatherCard(l)].filter(Boolean),
         chartCard(forChart),
         listCard(all, l),
         ...[newsCard(l)].filter(Boolean));
@@ -301,6 +309,81 @@
         el('div', { text: w.precip != null ? `Rain ${w.precip}%` : '' })));
     }
     return el('div', { class: 'card' }, el('h4', {}, '7-day forecast', el('small', { text: 'National Weather Service · outlined days have a 50%+ chance of rain' })), row);
+  }
+
+  // ---- marketing opportunities (rule-based) ----
+  const CATERING = /tournament|convention|conference|expo\b|trade show|summit|banquet|gala|graduation|commencement|camp\b|retreat|showcase|championship|meet\b|regional|state finals|teacher workday|professional day|staff development|workday|volunteer|blood drive|open house/i;
+  const SCHOOL_OUT = /no school|schools? closed|early dismissal|early release|half day|dismissal|students return|last day|first day/i;
+  function opportunities(l, days) {
+    const from = todayStr(), to = addDays(from, days);
+    const evs = (l.events || []).filter((e) => e.date >= from && e.date < to);
+    const out = [];
+    const add = (o) => out.push(o);
+    for (const e of evs) {
+      const near = e.distanceMiles != null && e.distanceMiles <= 3;
+      if (CATERING.test(e.name)) add({ date: e.date, kind: 'Catering lead', title: e.name, action: 'Reach out to organizers about boxed lunches or platters.', ev: e, score: 3 + (e.draw >= 4 ? 1 : 0) });
+      else if (e.segment === 'Schools' && SCHOOL_OUT.test(e.name)) add({ date: e.date, kind: 'School schedule', title: e.name, action: 'Plan an after-school or family-lunch promo; adjust staffing.', ev: e, score: 3 });
+      else if (e.draw >= 4 && (near || e.distanceMiles == null)) add({ date: e.date, kind: 'Foot traffic', title: e.name, action: near ? `Big crowd ${e.distanceMiles} mi away: staff up, flyer or sample nearby.` : 'Town-wide event: social post and in-store signage.', ev: e, score: e.draw + (near ? 1 : 0) });
+      else if (e.draw >= 4) add({ date: e.date, kind: 'Big event', title: e.name, action: `Event ${e.distanceMiles} mi away: target pre/post-event orders and online ads.`, ev: e, score: e.draw - 1 });
+    }
+    const wet = (l.weather || []).filter((w) => w.date >= from && w.date < to && w.precip != null && w.precip >= 60);
+    if (wet.length) add({ date: wet[0].date, kind: 'Rain day', title: `Rain likely ${wet.map((w) => `${parseD(w.date).toLocaleDateString(undefined, { weekday: 'short' })} (${w.precip}%)`).join(', ')}`, action: 'Push delivery and online ordering; send an offer the day before.', score: 2 });
+    const counts = byDay(evs);
+    for (const [d, list] of counts) if (isWeekend(d) && list.length >= 8) add({ date: d, kind: 'Busy day', title: `${list.length} events nearby`, action: 'Expect higher traffic: staff up and prep for volume.', score: 2 });
+    // Multi-day events: one row, first day, with the last day noted.
+    out.sort((a, b) => a.date.localeCompare(b.date) || b.score - a.score);
+    const seen = new Map(), merged = [];
+    for (const o of out) {
+      const k = o.kind + '|' + o.title.toLowerCase();
+      const prev = seen.get(k);
+      if (prev) { prev.last = o.date; continue; }
+      seen.set(k, o); merged.push(o);
+    }
+    merged.forEach((o) => { if (o.last && o.last !== o.date) o.title = `${o.title} (daily through ${fmtShort(o.last)})`; });
+    return merged;
+  }
+  function oppCard(l, days, limit = 12) {
+    const ops = opportunities(l, days);
+    if (!ops.length) return null;
+    const tbody = el('tbody');
+    for (const o of ops.slice(0, limit)) {
+      const url = o.ev && safeUrl(o.ev.url);
+      tbody.append(el('tr', {},
+        el('td', { text: fmtShort(o.date), style: 'white-space:nowrap' }),
+        el('td', {}, el('span', { class: 'tag', text: o.kind })),
+        el('td', {}, url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: o.title }) : o.title),
+        el('td', { text: o.action, style: 'color:var(--text-secondary)' })));
+    }
+    return el('div', { class: 'card' }, el('h4', {}, 'Marketing opportunities', el('small', { text: `${ops.length} in the next ${days} days${ops.length > limit ? ` · showing first ${limit}` : ''}` })),
+      el('div', { style: 'overflow-x:auto' }, el('table', {}, el('thead', {}, el('tr', {}, el('th', { text: 'Date' }), el('th', { text: 'Type' }), el('th', { text: 'What' }), el('th', { text: 'Suggested action' }))), tbody)));
+  }
+
+  function renderDigest(main) {
+    const wk = 7;
+    main.append(el('div', { class: 'title-row' }, el('h2', { text: 'Weekly digest' }),
+      el('div', { class: 'sub', text: `Top marketing opportunities for the next ${wk} days at every store. Print it or export it for managers.` })));
+    const rows = [];
+    for (const l of state.data.locations) for (const o of opportunities(l, wk)) rows.push({ l, o });
+    main.append(el('div', { class: 'controls' }, el('span', { class: 'spacer' }),
+      el('button', { onclick: () => window.print() }, 'Print'),
+      el('button', { onclick: () => {
+        const esc = (v) => { const t = v == null ? '' : String(v); return /[",\n]/.test(t) || /^[=+\-@]/.test(t) ? '"' + t.replace(/^([=+\-@])/, "'$1").replace(/"/g, '""') + '"' : t; };
+        const lines = ['Store,State,Date,Type,What,Suggested action,Link'].concat(rows.map(({ l, o }) => [l.name, l.brand, o.date, o.kind, o.title, o.action, o.ev?.url].map(esc).join(',')));
+        const a = el('a', { href: URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' })), download: `weekly-digest-${todayStr()}.csv` });
+        document.body.append(a); a.click(); a.remove();
+      } }, 'Export CSV')));
+    const kinds = {};
+    rows.forEach(({ o }) => { kinds[o.kind] = (kinds[o.kind] || 0) + 1; });
+    main.append(el('div', { class: 'tiles' }, Object.entries(kinds).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, n]) => tile(k, n, 'next 7 days'))));
+    for (const l of state.data.locations) {
+      const card = oppCard(l, wk, 6);
+      if (!card) continue;
+      const h = card.querySelector('h4');
+      h.firstChild.textContent = `${l.name} · ${l.brand}`;
+      h.style.cursor = 'pointer'; h.addEventListener('click', () => go({ view: 'loc', loc: l }));
+      main.append(card);
+    }
+    if (!rows.length) main.append(el('div', { class: 'empty', text: 'No opportunities flagged for the next 7 days.' }));
   }
 
   function newsCard(l) {
@@ -424,7 +507,8 @@
       $('#updated').textContent = `Updated ${when.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })} · ${srcText} · refreshes daily`;
       const want = new URLSearchParams(location.search).get('loc');
       const l = want && data.locations.find((x) => x.id === want);
-      go(l ? { view: 'loc', loc: l } : { view: 'overview' });
+      const v = new URLSearchParams(location.search).get('view');
+      go(l ? { view: 'loc', loc: l } : v === 'digest' ? { view: 'digest' } : { view: 'overview' });
     })
     .catch((err) => {
       $('#updated').textContent = '';

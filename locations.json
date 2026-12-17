@@ -1,7 +1,7 @@
 {
   "brand": "Jersey Mike's",
-  "defaultRadiusMiles": 10,
-  "lookaheadDays": 60,
+  "defaultRadiusMiles": 15,
+  "lookaheadDays": 90,
   "locations": [
     {
       "id": "nc-winston-salem-5940-university-parkway",
