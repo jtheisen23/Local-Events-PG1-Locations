@@ -446,5 +446,154 @@
     "matched": "21841 THREE NOTCH RD, LEXINGTON PARK, MD, 20653",
     "source": "census",
     "forecastUrl": "https://api.weather.gov/gridpoints/LWX/121,46/forecast"
+  },
+  "venue:24 s. main st.belmont, nc": {
+    "lat": 35.241354608728,
+    "lng": -81.038268623833
+  },
+  "venue:205 w. main st.dallas, nc": {
+    "lat": 35.315419496865,
+    "lng": -81.177411011689
+  },
+  "venue:1305 dodson ave, chattanooga, chattanooga, tn": {
+    "lat": 35.051110499321,
+    "lng": -85.261720380517
+  },
+  "venue:nannie j. lee recreation center, 1108 jefferson st., alexandria, va": {
+    "lat": 38.797579798696,
+    "lng": -77.053659251977
+  },
+  "venue:patrick henry recreation center, 4653 taney ave., alexandria, va": {
+    "lat": 38.81626169425,
+    "lng": -77.111948432275
+  },
+  "venue:friendship firehouse museum, 107 s. alfred st., alexandria, va": {
+    "lat": 38.804761627378,
+    "lng": -77.049399213555
+  },
+  "venue:leonard \"chick\" armstrong rec center, 25 w. reed ave., alexandria, va": {
+    "lat": 38.836707794455,
+    "lng": -77.057751199063
+  },
+  "venue:waterfront park, 1 prince st., alexandria, va": {
+    "lat": 38.803105614898,
+    "lng": -77.040032008244
+  },
+  "venue:del pepper community resource center, 4850 mark center drive, alexandria, va": {
+    "lat": 38.830440963012,
+    "lng": -77.116304649029
+  },
+  "venue:voter registration office, 132 n. royal st., alexandria, va": {
+    "lat": 38.805032146107,
+    "lng": -77.043613706282
+  },
+  "venue:stabler-leadbeater apothecary museum, 105-107 s. fairfax st., alexandria, va": {
+    "lat": 38.804241907422,
+    "lng": -77.042675473485
+  },
+  "venue:charles houston recreation center, 901 wythe st., alexandria, va": {
+    "lat": 38.812228696538,
+    "lng": -77.047806899725
+  },
+  "venue:gadsby's tavern museum, 134 n. royal st., alexandria, va": {
+    "lat": 38.805053164935,
+    "lng": -77.043609274856
+  },
+  "venue:lloyd house, 220 n. washington st., alexandria, va": {
+    "lat": 38.806585398303,
+    "lng": -77.046713868789
+  },
+  "venue:mt. vernon rec center, 2701 commonwealth ave., alexandria, va": {
+    "lat": 38.828839459213,
+    "lng": -77.060401700275
+  },
+  "venue:durant center, 1605 cameron st., alexandria, va": {
+    "lat": 38.807483734068,
+    "lng": -77.056277304615
+  },
+  "venue:300 park ave.falls church, va 22046": {
+    "lat": 38.884921709005,
+    "lng": -77.172613315947
+  },
+  "venue:1001 roanoke blvd.salem, va 24153": {
+    "lat": 37.284800100781,
+    "lng": -80.041989200371
+  },
+  "venue:521 n solomons island rd&lt;br&gt;ste 34prince frederick, md 20678": {
+    "lat": 38.551105381605,
+    "lng": -76.592798374966
+  },
+  "venue:301 n hawthorne rd, winston-salem, nc 27104, usa": {
+    "lat": 36.100855917828,
+    "lng": -80.266568755276
+  },
+  "venue:201 jeb seagle dr, lincolnton, nc 28092, usa": {
+    "lat": 35.4800266,
+    "lng": -81.2625116
+  },
+  "venue:j. sam gentry middle school, 1915 w pine st, mt airy, nc 27030, usa": {
+    "lat": 36.500866558027,
+    "lng": -80.654636152541
+  },
+  "venue:city of falls church senior center, 223 little falls st, falls church, va 22046, usa": {
+    "lat": 38.885787682878,
+    "lng": -77.171600231655
+  },
+  "venue:city of falls church community center, 223 little falls st, falls church, va 22046, usa": {
+    "lat": 38.885787682878,
+    "lng": -77.171600231655
+  },
+  "venue:fluvanna middle school, 3717 central plains rd, palmyra, va 22963, usa": {
+    "lat": 37.82351232318,
+    "lng": -78.275378208196
+  },
+  "venue:charlottesville middle school, 1000 cherry ave, charlottesville, va 22903, usa": {
+    "lat": 38.028409778366,
+    "lng": -78.496990307096
+  },
+  "venue:collegiate school, 103 n mooreland rd, richmond, va 23229, usa": {
+    "lat": 37.578638507804,
+    "lng": -77.588468944579
+  },
+  "venue:charlottesville catholic school, 1205 pen park rd, charlottesville, va 22901, usa": {
+    "lat": 38.05583404991,
+    "lng": -78.458987802455
+  },
+  "venue:peabody school, 1232 stoney ridge rd, charlottesville, va 22902, usa": {
+    "lat": 38.002639882938,
+    "lng": -78.500075068141
+  },
+  "venue:2601 n memorial pkwy, huntsville, al 35810, usa": null,
+  "venue:2603 n memorial pkwy, huntsville, al 35810, usa": {
+    "lat": 34.7616776,
+    "lng": -86.5897915
+  },
+  "venue:3300 middletown rd, waldorf, md 20603, usa": {
+    "lat": 38.620840987096,
+    "lng": -76.968556821121
+  },
+  "venue:520 fox run blvd, prince frederick, md 20678, usa": {
+    "lat": 38.5538275,
+    "lng": -76.582616
+  },
+  "venue:dr. gustavus brown elementary school, 421 university dr, waldorf, md, 20602": {
+    "lat": 38.596504958561,
+    "lng": -76.918649407957
+  },
+  "venue:3000 chicamuxen rd, indian head, md 20640, usa": {
+    "lat": 38.573952205427,
+    "lng": -77.155760624442
+  },
+  "venue:2040 st thomas dr, waldorf, md 20602, usa": {
+    "lat": 38.603816797093,
+    "lng": -76.898245079732
+  },
+  "venue:2500 davis rd, waldorf, md 20603, usa": {
+    "lat": 38.644431820383,
+    "lng": -76.975778507209
+  },
+  "venue:f. b. gwynn educational center, 5998 radio station rd, la plata, md, 20646": {
+    "lat": 38.546864150008,
+    "lng": -76.948400851814
   }
 }
