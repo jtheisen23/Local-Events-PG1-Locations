@@ -119,7 +119,7 @@
 <script>
 (() => {
   const state = { data: null, view: 'overview', loc: null, days: 30, segment: 'All', keyword: '', bigOnly: false, day: null };
-  const SEGMENTS = ['All', 'Music', 'Sports', 'Arts & Theatre', 'Family', 'Miscellaneous'];
+  const SEGMENTS = ['All', 'Community', 'Music', 'Sports', 'Arts & Theatre', 'Family', 'Miscellaneous'];
   const $ = (s, r = document) => r.querySelector(s);
   const el = (tag, props = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -204,7 +204,7 @@
 
   function renderOverview(main) {
     main.append(el('div', { class: 'title-row' }, el('h2', { text: 'All locations' }),
-      el('div', { class: 'sub', text: 'Ticketed events (concerts, sports, theater, family shows) near each restaurant. Pick a location for the full list.' })));
+      el('div', { class: 'sub', text: 'Concerts, sports, festivals, markets and community events near each restaurant, from Ticketmaster and local city, tourism and community calendars. Pick a location for the full list.' })));
     const [wkS, wkE] = nextWeekend();
     const rows = state.data.locations.map((l) => {
       const ev30 = upcoming(l.events, 30);
@@ -243,6 +243,7 @@
     main.append(el('div', { class: 'title-row' },
       el('h2', { text: l.name }),
       el('div', { class: 'sub', text: sub }),
+      l.sources && l.sources.length ? el('div', { class: 'sub', text: 'Sources: ' + l.sources.join(', '), style: 'font-size:12px' }) : null,
       l.note ? el('div', { class: 'sub', text: 'Note: ' + l.note, style: 'color:var(--warn)' }) : null));
     if (l.error) main.append(el('div', { class: 'notice', text: 'Last refresh failed for this location, so this is the previous list. (' + l.error + ')' }));
 
@@ -330,10 +331,10 @@
           el('div', {},
             el('div', { class: 'name' }, url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: e.name }) : e.name),
             el('div', { class: 'info' }, [fmtTime(e.time), e.venue].filter(Boolean).join(' · ')),
-            el('div', {}, e.segment ? el('span', { class: 'tag', text: e.segment }) : null, e.genre ? el('span', { class: 'tag', text: e.genre }) : null, price ? el('span', { class: 'tag', text: price }) : null)),
+            el('div', {}, e.segment ? el('span', { class: 'tag', text: e.segment }) : null, e.source ? el('span', { class: 'tag', text: e.source }) : null, e.genre ? el('span', { class: 'tag', text: e.genre }) : null, price ? el('span', { class: 'tag', text: price }) : null)),
           el('div', { class: 'right' },
-            el('div', { text: e.distanceMiles != null ? `${e.distanceMiles} mi away` : '' }),
-            el('div', { class: 'draw', title: `Crowd draw ${e.draw} of 5 (venue size, category, distance)`, 'aria-label': `Crowd draw ${e.draw} of 5` },
+            el('div', { text: e.distanceMiles != null ? `${e.distanceMiles} mi away` : (e.source && e.source !== 'Ticketmaster' ? 'Local calendar' : '') }),
+            el('div', { class: 'draw', title: `Crowd draw ${e.draw} of 5 (event type, venue size, distance)`, 'aria-label': `Crowd draw ${e.draw} of 5` },
               el('b', { text: '●'.repeat(e.draw) }), el('i', { text: '●'.repeat(5 - e.draw) })))));
       }
       box.append(sec);
@@ -344,8 +345,8 @@
   function exportCsv(l) {
     const rows = applyFilters(l.events);
     const esc = (v) => { const s = v == null ? '' : String(v); return /[",\n]/.test(s) || /^[=+\-@]/.test(s) ? '"' + s.replace(/^([=+\-@])/, "'$1").replace(/"/g, '""') + '"' : s; };
-    const head = ['Date', 'Time', 'Event', 'Category', 'Genre', 'Venue', 'Venue address', 'Miles away', 'Crowd draw (1-5)', 'Min price', 'Max price', 'Link'];
-    const lines = [head.join(',')].concat(rows.map((e) => [e.date, e.time, e.name, e.segment, e.genre, e.venue, e.venueAddress, e.distanceMiles, e.draw, e.priceMin, e.priceMax, e.url].map(esc).join(',')));
+    const head = ['Date', 'Time', 'Event', 'Source', 'Category', 'Genre', 'Venue', 'Venue address', 'Miles away', 'Crowd draw (1-5)', 'Min price', 'Max price', 'Link'];
+    const lines = [head.join(',')].concat(rows.map((e) => [e.date, e.time, e.name, e.source, e.segment, e.genre, e.venue, e.venueAddress, e.distanceMiles, e.draw, e.priceMin, e.priceMax, e.url].map(esc).join(',')));
     const blob = new Blob([lines.join('\n')], { type: 'text/csv' });
     const a = el('a', { href: URL.createObjectURL(blob), download: `events-${l.name}`.replace(/[^\w-]+/g, '-').toLowerCase() + '.csv' });
     document.body.append(a); a.click(); a.remove();
@@ -381,7 +382,9 @@
       for (const l of data.locations) l.brand = l.group || l.brand || '';
       if (data.brand) { const t = `Local Events Near ${data.brand} Locations`; document.title = t; $('header h1').textContent = t; }
       const when = new Date(data.generatedAt);
-      $('#updated').textContent = `Updated ${when.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })} · Source: ${data.source} · refreshes daily`;
+      const nFeeds = (data.feeds || []).filter((f) => f.ok).length;
+      const srcText = data.feeds ? `Sources: Ticketmaster + ${nFeeds} local calendar${nFeeds === 1 ? '' : 's'}` : `Source: ${data.source}`;
+      $('#updated').textContent = `Updated ${when.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })} · ${srcText} · refreshes daily`;
       const want = new URLSearchParams(location.search).get('loc');
       const l = want && data.locations.find((x) => x.id === want);
       go(l ? { view: 'loc', loc: l } : { view: 'overview' });
