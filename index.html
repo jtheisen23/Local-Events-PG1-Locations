@@ -283,7 +283,8 @@
           tile('Within 2 miles', near, 'walking-distance crowds')),
         ...[weatherCard(l)].filter(Boolean),
         chartCard(forChart),
-        listCard(all, l));
+        listCard(all, l),
+        ...[newsCard(l)].filter(Boolean));
     }
   }
 
@@ -300,6 +301,19 @@
         el('div', { text: w.precip != null ? `Rain ${w.precip}%` : '' })));
     }
     return el('div', { class: 'card' }, el('h4', {}, '7-day forecast', el('small', { text: 'National Weather Service · outlined days have a 50%+ chance of rain' })), row);
+  }
+
+  function newsCard(l) {
+    if (!l.news || !l.news.length) return null;
+    const list = el('div');
+    for (const n of l.news) {
+      const url = safeUrl(n.url);
+      const when = n.published ? new Date(n.published).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : '';
+      list.append(el('div', { style: 'padding:6px 0;border-bottom:1px solid var(--border)' },
+        url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: n.title }) : el('span', { text: n.title }),
+        el('div', { style: 'font-size:12px;color:var(--text-secondary)', text: [n.source, when].filter(Boolean).join(' · ') })));
+    }
+    return el('div', { class: 'card' }, el('h4', {}, 'Local news', el('small', { text: 'Last 7 days from area newspapers' })), list);
   }
 
   function chartCard(events) {

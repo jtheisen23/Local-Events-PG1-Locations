@@ -1,0 +1,155 @@
+{
+  "_comment": "Local newspaper RSS feeds. cities: locations whose address has ', City, ST'.",
+  "feeds": [
+    {
+      "id": "alxnow",
+      "name": "ALXnow",
+      "url": "https://www.alxnow.com/feed/",
+      "cities": [
+        "Alexandria, VA"
+      ]
+    },
+    {
+      "id": "ffxnow",
+      "name": "FFXnow",
+      "url": "https://www.ffxnow.com/feed/",
+      "cities": [
+        "Alexandria, VA",
+        "Annandale, VA",
+        "Springfield, VA",
+        "Vienna, VA",
+        "Falls Church, VA"
+      ]
+    },
+    {
+      "id": "fcnp",
+      "name": "Falls Church News-Press",
+      "url": "https://www.fcnp.com/feed/",
+      "cities": [
+        "Falls Church, VA"
+      ]
+    },
+    {
+      "id": "fxbg",
+      "name": "Free Lance-Star",
+      "url": "https://www.fredericksburg.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "cities": [
+        "Stafford, VA",
+        "King George, VA"
+      ]
+    },
+    {
+      "id": "journalnow",
+      "name": "Winston-Salem Journal",
+      "url": "https://www.journalnow.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "cities": [
+        "Winston-Salem, NC",
+        "King, NC",
+        "Lexington, NC",
+        "Thomasville, NC",
+        "Mount Airy, NC",
+        "Elkin, NC"
+      ]
+    },
+    {
+      "id": "salisburypost",
+      "name": "Salisbury Post",
+      "url": "https://www.salisburypost.com/feed/",
+      "cities": [
+        "Salisbury, NC",
+        "Kannapolis, NC",
+        "Concord, NC"
+      ]
+    },
+    {
+      "id": "courier",
+      "name": "Courier-Tribune",
+      "url": "https://www.courier-tribune.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "cities": [
+        "Asheboro, NC"
+      ]
+    },
+    {
+      "id": "tfp",
+      "name": "Chattanooga Times Free Press",
+      "url": "https://www.timesfreepress.com/feed/",
+      "cities": [
+        "Chattanooga, TN",
+        "Hixson, TN",
+        "Ooltewah, TN",
+        "Fort Oglethorpe, GA",
+        "Cleveland, TN"
+      ]
+    },
+    {
+      "id": "banner",
+      "name": "Cleveland Daily Banner",
+      "url": "https://www.clevelandbanner.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "cities": [
+        "Cleveland, TN"
+      ]
+    },
+    {
+      "id": "cvilletomorrow",
+      "name": "Charlottesville Tomorrow",
+      "url": "https://www.cvilletomorrow.org/feed/",
+      "cities": [
+        "Charlottesville, VA"
+      ]
+    },
+    {
+      "id": "dailyprogress",
+      "name": "Daily Progress",
+      "url": "https://www.dailyprogress.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "cities": [
+        "Charlottesville, VA"
+      ]
+    },
+    {
+      "id": "roanoke",
+      "name": "Roanoke Times",
+      "url": "https://www.roanoke.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "cities": [
+        "Salem, VA",
+        "Blacksburg, VA",
+        "Christiansburg, VA"
+      ]
+    },
+    {
+      "id": "newsgazette",
+      "name": "News-Gazette",
+      "url": "https://www.news-gazette.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
+      "cities": [
+        "Lexington, VA"
+      ]
+    },
+    {
+      "id": "farmville",
+      "name": "Farmville Herald",
+      "url": "https://www.farmvilleherald.com/feed/",
+      "cities": [
+        "Farmville, VA"
+      ]
+    },
+    {
+      "id": "cullman",
+      "name": "Cullman Times",
+      "url": "https://www.cullmantimes.com/feed/",
+      "cities": [
+        "Cullman, AL"
+      ]
+    },
+    {
+      "id": "baynet",
+      "name": "TheBayNet",
+      "url": "https://www.thebaynet.com/feed/",
+      "cities": [
+        "La Plata, MD",
+        "Waldorf, MD",
+        "Lexington Park, MD",
+        "Prince Frederick, MD",
+        "Dunkirk, MD"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "name": "local-events-dashboard",
   "private": true,
   "version": "1.0.0",
-  "description": "Daily dashboard of concerts, sports and events near each restaurant location",
+  "description": "Daily dashboard of events, school calendars, weather and local news near each restaurant location",
   "scripts": {
     "refresh": "node scripts/refresh.js",
     "test": "node --test test/*.test.js"

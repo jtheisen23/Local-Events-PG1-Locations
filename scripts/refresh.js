@@ -7,10 +7,12 @@ const path = require('path');
 const { geocode, fetchEvents } = require('../lib/events');
 const { fetchFeed } = require('../lib/calendars');
 const { nwsPoint, forecast } = require('../lib/weather');
+const { fetchNews } = require('../lib/news');
 
 const ROOT = path.join(__dirname, '..');
 const CONFIG = path.join(ROOT, 'locations.json');
 const FEEDS = path.join(ROOT, 'feeds.json');
+const NEWS = path.join(ROOT, 'news.json');
 const GEOCACHE = path.join(ROOT, 'data', 'geocache.json');
 const OUT = path.join(ROOT, 'data', 'events.json');
 
@@ -58,6 +60,19 @@ async function main() {
     } catch (err) {
       feedStatus.push({ id: feed.id, name: feed.name, ok: false, error: err.message });
       console.error(`feed ${feed.name}: ${err.message}`);
+    }
+  }
+
+  // News: fetch each paper once.
+  const newsFeeds = readJson(NEWS, { feeds: [] }).feeds.filter((f) => !f.disabled);
+  const newsItems = new Map();
+  for (const nf of newsFeeds) {
+    try {
+      const items = await fetchNews(nf);
+      newsItems.set(nf.id, items);
+      console.log(`news ${nf.name}: ${items.length} stories`);
+    } catch (err) {
+      console.error(`news ${nf.name}: ${err.message}`);
     }
   }
 
@@ -113,6 +128,10 @@ async function main() {
       else events.push(...(old?.events || []).filter((e) => e.source === feed.name)); // keep yesterday's on failure
     }
     row.events = dedupe(events);
+    const news = [];
+    for (const nf of newsFeeds) if (feedMatches(nf, loc)) news.push(...(newsItems.get(nf.id) || (old?.news || []).filter((n) => n.source === nf.name)));
+    const seenUrl = new Set();
+    row.news = news.filter((n) => !seenUrl.has(n.url) && seenUrl.add(n.url)).sort((a, b) => (b.published || '').localeCompare(a.published || '')).slice(0, 12);
     console.log(`${loc.name}: ${row.events.length} events`);
     results.push(row);
   }
