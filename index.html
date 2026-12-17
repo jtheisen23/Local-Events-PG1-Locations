@@ -67,6 +67,13 @@
   .chart .grid { stroke: var(--border); stroke-width: 1; }
   .chart .wknd { fill: var(--surface-2); }
   .tip { position: absolute; pointer-events: none; background: var(--text-primary); color: var(--surface-1); font-size: 12px; padding: 6px 8px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -110%); display: none; }
+  .wx { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+  .wx .d { background: var(--surface-2); border-radius: 8px; padding: 8px; font-size: 12px; color: var(--text-secondary); min-width: 0; }
+  .wx .d b { display: block; color: var(--text-primary); font-size: 13px; }
+  .wx .d .t { color: var(--text-primary); font-size: 15px; font-variant-numeric: tabular-nums; }
+  .wx .d .s { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .wx .d.wet { outline: 1px solid var(--accent); }
+  @media (max-width: 800px) { .wx { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   .day { margin-top: 18px; }
   .day h5 { margin: 0 0 6px; font-size: 13px; color: var(--text-secondary); font-weight: 600; position: sticky; top: 0; background: var(--bg); padding: 4px 0; }
   .ev { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 6px; }
@@ -274,9 +281,25 @@
           tile('This weekend', weekend.length, fmtShort(wkS) + ' – ' + fmtShort(wkE)),
           tile('Busiest day', busiest ? busiest[1].length : 0, busiest ? fmtDay(busiest[0]) : 'No events'),
           tile('Within 2 miles', near, 'walking-distance crowds')),
+        ...[weatherCard(l)].filter(Boolean),
         chartCard(forChart),
-        listCard(all));
+        listCard(all, l));
     }
+  }
+
+  function wxFor(l, date) { return (l.weather || []).find((w) => w.date === date); }
+  function weatherCard(l) {
+    if (!l.weather || !l.weather.length) return null;
+    const row = el('div', { class: 'wx' });
+    for (const w of l.weather) {
+      const wet = w.precip != null && w.precip >= 50;
+      row.append(el('div', { class: 'd' + (wet ? ' wet' : ''), title: w.summary || '' },
+        el('b', { text: parseD(w.date).toLocaleDateString(undefined, { weekday: 'short', month: 'numeric', day: 'numeric' }) }),
+        el('div', { class: 't', text: [w.high, w.low].filter((x) => x != null).map((x) => x + '°').join(' / ') }),
+        el('div', { class: 's', text: w.summary || '' }),
+        el('div', { text: w.precip != null ? `Rain ${w.precip}%` : '' })));
+    }
+    return el('div', { class: 'card' }, el('h4', {}, '7-day forecast', el('small', { text: 'National Weather Service · outlined days have a 50%+ chance of rain' })), row);
   }
 
   function chartCard(events) {
@@ -318,11 +341,11 @@
     return card;
   }
 
-  function listCard(events) {
+  function listCard(events, l) {
     const box = el('div');
     if (!events.length) { box.append(el('div', { class: 'empty', text: 'No events match these filters.' })); return box; }
     for (const [d, evs] of byDay(events)) {
-      const sec = el('div', { class: 'day' }, el('h5', { text: `${fmtDay(d)} · ${evs.length} event${evs.length === 1 ? '' : 's'}${isWeekend(d) ? ' · weekend' : ''}` }));
+      const sec = el('div', { class: 'day' }, el('h5', { text: (() => { const w = l && wxFor(l, d); return `${fmtDay(d)} · ${evs.length} event${evs.length === 1 ? '' : 's'}${isWeekend(d) ? ' · weekend' : ''}${w ? ` · ${w.high ?? w.low}° ${w.summary || ''}${w.precip ? `, rain ${w.precip}%` : ''}` : ''}`; })() }));
       for (const e of evs) {
         const url = safeUrl(e.url), img = safeUrl(e.image);
         const price = e.priceMin != null ? `$${Math.round(e.priceMin)}${e.priceMax && e.priceMax !== e.priceMin ? '–$' + Math.round(e.priceMax) : ''}` : '';

@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const { geocode, fetchEvents } = require('../lib/events');
 const { fetchFeed } = require('../lib/calendars');
+const { nwsPoint, forecast } = require('../lib/weather');
 
 const ROOT = path.join(__dirname, '..');
 const CONFIG = path.join(ROOT, 'locations.json');
@@ -68,16 +69,32 @@ async function main() {
     const row = { ...loc, radiusMiles: radius, sources: [] };
     const old = prev.locations.find((p) => p.id === loc.id);
     let events = [];
+    // Coordinates (needed for Ticketmaster and weather).
+    const q = loc.geocodeAddress || loc.address;
+    let geo = loc.lat && loc.lng ? { lat: loc.lat, lng: loc.lng, source: 'config' } : cache[q];
+    if (!geo) {
+      try {
+        geo = await geocode(q);
+        if (geo) cache[q] = geo;
+      } catch (_) { /* handled below */ }
+    }
+    if (geo) Object.assign(row, { lat: geo.lat, lng: geo.lng });
+    else row.error = `Could not find coordinates for "${q}"`;
+
+    // Weather
+    if (geo) {
+      try {
+        if (!geo.forecastUrl) { Object.assign(geo, await nwsPoint(geo.lat, geo.lng)); cache[q] = geo; }
+        row.weather = await forecast(geo.forecastUrl);
+      } catch (err) {
+        console.error(`${loc.name} weather: ${err.message}`);
+        row.weather = old?.weather || [];
+      }
+    }
+
     if (apiKey) {
       try {
-        const q = loc.geocodeAddress || loc.address;
-        let geo = loc.lat && loc.lng ? { lat: loc.lat, lng: loc.lng, source: 'config' } : cache[q];
-        if (!geo) {
-          geo = await geocode(q);
-          if (!geo) throw new Error(`Could not find coordinates for "${q}"`);
-          cache[q] = geo;
-        }
-        Object.assign(row, { lat: geo.lat, lng: geo.lng });
+        if (!geo) throw new Error(row.error);
         const tm = await fetchEvents({ apiKey, lat: geo.lat, lng: geo.lng, radiusMiles: radius, days });
         tm.forEach((e) => { e.source = 'Ticketmaster'; });
         events.push(...tm);
