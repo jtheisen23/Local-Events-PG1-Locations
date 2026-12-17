@@ -1,6 +1,6 @@
 {
  "brand": "Jersey Mike's",
- "generatedAt": "2026-12-17T22:46:34.579Z",
+ "generatedAt": "2026-12-17T22:47:46.217Z",
  "source": "Ticketmaster, City of Winston-Salem, Downtown Salisbury, City of Salisbury, Rowan County, Gaston County, Gaston County Library, Lincoln County, Stanly County, City of Mount Airy, Randolph County, Visit Chattanooga, Chattanooga Public Library, City of Alexandria, Visit Fairfax, City of Falls Church, City of Fredericksburg, City of Charlottesville, Town of Christiansburg, Montgomery County VA, City of Danville, City of Salem, Visit Roanoke, Visit Martinsville, Visit Farmville, City of Huntsville, Visit Huntsville, City of Cullman, Calvert County, Prince George's Parks",
  "lookaheadDays": 60,
  "feeds": [
@@ -38,7 +38,7 @@
    "id": "gaston-library",
    "name": "Gaston County Library",
    "ok": true,
-   "events": 0
+   "events": 3
   },
   {
    "id": "lincoln-county",
@@ -74,7 +74,7 @@
    "id": "chatt-library",
    "name": "Chattanooga Public Library",
    "ok": true,
-   "events": 11
+   "events": 12
   },
   {
    "id": "alexandria-city",
@@ -152,7 +152,7 @@
    "id": "huntsville-city",
    "name": "City of Huntsville",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "id": "visit-huntsville",
@@ -170,13 +170,13 @@
    "id": "calvert-county",
    "name": "Calvert County",
    "ok": true,
-   "events": 0
+   "events": 4
   },
   {
    "id": "pg-parks",
    "name": "Prince George's Parks",
    "ok": true,
-   "events": 23
+   "events": 33
   }
  ],
  "locations": [
@@ -239,7 +239,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -277,7 +277,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -315,7 +315,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -334,7 +334,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -353,7 +353,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -410,7 +410,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -429,7 +429,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -448,7 +448,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -486,7 +486,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -505,7 +505,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -524,7 +524,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -562,7 +562,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -600,7 +600,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -619,7 +619,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -638,7 +638,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -676,7 +676,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -714,7 +714,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -733,7 +733,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -752,7 +752,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -790,7 +790,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -828,7 +828,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -847,7 +847,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -866,7 +866,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -923,7 +923,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -942,7 +942,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -999,7 +999,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -1037,7 +1037,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "Gaston County"
     },
     {
@@ -1058,6 +1058,63 @@
      "image": null,
      "draw": 4,
      "source": "Gaston County"
+    },
+    {
+     "id": "gaston-library:https://gastonlibrary.org/Calendar.aspx?EID=7461/639016613050000000:2026-12-31",
+     "name": "New Year's Eve",
+     "url": "https://gastonlibrary.org/Calendar.aspx?EID=7461",
+     "date": "2026-12-31",
+     "time": "10:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "Gastonia, NC 28054",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Gaston County Library"
+    },
+    {
+     "id": "gaston-library:https://gastonlibrary.org/Calendar.aspx?EID=9274/639281759740000000:2026-12-31",
+     "name": "Happy New Year Countdown Party @Union Road Branch Library",
+     "url": "https://gastonlibrary.org/Calendar.aspx?EID=9274",
+     "date": "2026-12-31",
+     "time": "10:30:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "5800 Union RoadGastonia, NC 28056",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Gaston County Library"
+    },
+    {
+     "id": "gaston-library:https://gastonlibrary.org/Calendar.aspx?EID=9288/639287743350000000:2026-12-31",
+     "name": "Noon Year's Eve Toddler Party@Main",
+     "url": "https://gastonlibrary.org/Calendar.aspx?EID=9288",
+     "date": "2026-12-31",
+     "time": "11:30:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "1555 East Garrison BoulevardGastonia, NC 28054",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Gaston County Library"
     },
     {
      "id": "gaston-county:https://www.gastongov.com/Calendar.aspx?EID=2472/639131447670000000:2026-12-31",
@@ -1216,7 +1273,7 @@
      "time": "21:00:00",
      "dateTBA": false,
      "status": null,
-     "segment": "Community",
+     "segment": "Music",
      "genre": null,
      "venue": null,
      "venueAddress": null,
@@ -1281,7 +1338,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://downtownsalisburync.com/wp-content/uploads/2026/11/Comedy-Show.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Downtown Salisbury"
     },
     {
@@ -1292,7 +1349,7 @@
      "time": "21:00:00",
      "dateTBA": false,
      "status": null,
-     "segment": "Community",
+     "segment": "Music",
      "genre": null,
      "venue": null,
      "venueAddress": null,
@@ -1433,7 +1490,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://downtownsalisburync.com/wp-content/uploads/2026/10/2026-12-31.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Downtown Salisbury"
     },
     {
@@ -1452,7 +1509,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://downtownsalisburync.com/wp-content/uploads/2026/10/2026-12-31.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Downtown Salisbury"
     }
    ]
@@ -1620,7 +1677,7 @@
     },
     {
      "id": "visit-chattanooga:https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/:2026-12-17",
-     "name": "Bobby Stone Film Series: It&apos;s a Wonderful Life",
+     "name": "Bobby Stone Film Series: It's a Wonderful Life",
      "url": "https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/",
      "date": "2026-12-17",
      "time": null,
@@ -1653,7 +1710,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/data_1DF71F3C-D40B-6F78-64966166ACA19248_1df85236-e415-6b18-e581f943a86ad6cc.png",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -1710,7 +1767,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/media-generation-magic-after-dark-dressed-up-0-6d9c7645-2a62-4d3b-bc66-f340e2183f67_A6B3D4BF-D036-78D4-790EA329A6396693_a6b90cf8-e410-8f48-966a10c961d09e43.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -2015,6 +2072,25 @@
      "priceMax": null,
      "image": "https://chattlibrary.org/wp-content/uploads/2023/12/music-movement-1.png",
      "draw": 2,
+     "source": "Chattanooga Public Library"
+    },
+    {
+     "id": "chatt-library:10064647:2027-01-29",
+     "name": "Improv Chattanooga Monthly Comedy Show",
+     "url": "https://chattlibrary.org/event/improv-chattanooga-monthly-comedy-show-2/2027-01-29/",
+     "date": "2027-01-29",
+     "time": "19:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "Downtown Library, Chattanooga",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://chattlibrary.org/wp-content/uploads/2024/10/Improv-Comedy-Show-2025.png",
+     "draw": 3,
      "source": "Chattanooga Public Library"
     },
     {
@@ -2089,7 +2165,7 @@
     },
     {
      "id": "visit-chattanooga:https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/:2026-12-17",
-     "name": "Bobby Stone Film Series: It&apos;s a Wonderful Life",
+     "name": "Bobby Stone Film Series: It's a Wonderful Life",
      "url": "https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/",
      "date": "2026-12-17",
      "time": null,
@@ -2122,7 +2198,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/data_1DF71F3C-D40B-6F78-64966166ACA19248_1df85236-e415-6b18-e581f943a86ad6cc.png",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -2179,7 +2255,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/media-generation-magic-after-dark-dressed-up-0-6d9c7645-2a62-4d3b-bc66-f340e2183f67_A6B3D4BF-D036-78D4-790EA329A6396693_a6b90cf8-e410-8f48-966a10c961d09e43.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -2484,6 +2560,25 @@
      "priceMax": null,
      "image": "https://chattlibrary.org/wp-content/uploads/2023/12/music-movement-1.png",
      "draw": 2,
+     "source": "Chattanooga Public Library"
+    },
+    {
+     "id": "chatt-library:10064647:2027-01-29",
+     "name": "Improv Chattanooga Monthly Comedy Show",
+     "url": "https://chattlibrary.org/event/improv-chattanooga-monthly-comedy-show-2/2027-01-29/",
+     "date": "2027-01-29",
+     "time": "19:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "Downtown Library, Chattanooga",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://chattlibrary.org/wp-content/uploads/2024/10/Improv-Comedy-Show-2025.png",
+     "draw": 3,
      "source": "Chattanooga Public Library"
     },
     {
@@ -2567,7 +2662,7 @@
     },
     {
      "id": "visit-chattanooga:https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/:2026-12-17",
-     "name": "Bobby Stone Film Series: It&apos;s a Wonderful Life",
+     "name": "Bobby Stone Film Series: It's a Wonderful Life",
      "url": "https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/",
      "date": "2026-12-17",
      "time": null,
@@ -2600,7 +2695,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/data_1DF71F3C-D40B-6F78-64966166ACA19248_1df85236-e415-6b18-e581f943a86ad6cc.png",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -2657,7 +2752,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/media-generation-magic-after-dark-dressed-up-0-6d9c7645-2a62-4d3b-bc66-f340e2183f67_A6B3D4BF-D036-78D4-790EA329A6396693_a6b90cf8-e410-8f48-966a10c961d09e43.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -2962,6 +3057,25 @@
      "priceMax": null,
      "image": "https://chattlibrary.org/wp-content/uploads/2023/12/music-movement-1.png",
      "draw": 2,
+     "source": "Chattanooga Public Library"
+    },
+    {
+     "id": "chatt-library:10064647:2027-01-29",
+     "name": "Improv Chattanooga Monthly Comedy Show",
+     "url": "https://chattlibrary.org/event/improv-chattanooga-monthly-comedy-show-2/2027-01-29/",
+     "date": "2027-01-29",
+     "time": "19:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "Downtown Library, Chattanooga",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://chattlibrary.org/wp-content/uploads/2024/10/Improv-Comedy-Show-2025.png",
+     "draw": 3,
      "source": "Chattanooga Public Library"
     },
     {
@@ -3036,7 +3150,7 @@
     },
     {
      "id": "visit-chattanooga:https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/:2026-12-17",
-     "name": "Bobby Stone Film Series: It&apos;s a Wonderful Life",
+     "name": "Bobby Stone Film Series: It's a Wonderful Life",
      "url": "https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/",
      "date": "2026-12-17",
      "time": null,
@@ -3069,7 +3183,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/data_1DF71F3C-D40B-6F78-64966166ACA19248_1df85236-e415-6b18-e581f943a86ad6cc.png",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -3126,7 +3240,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/media-generation-magic-after-dark-dressed-up-0-6d9c7645-2a62-4d3b-bc66-f340e2183f67_A6B3D4BF-D036-78D4-790EA329A6396693_a6b90cf8-e410-8f48-966a10c961d09e43.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -3434,6 +3548,25 @@
      "source": "Chattanooga Public Library"
     },
     {
+     "id": "chatt-library:10064647:2027-01-29",
+     "name": "Improv Chattanooga Monthly Comedy Show",
+     "url": "https://chattlibrary.org/event/improv-chattanooga-monthly-comedy-show-2/2027-01-29/",
+     "date": "2027-01-29",
+     "time": "19:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "Downtown Library, Chattanooga",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://chattlibrary.org/wp-content/uploads/2024/10/Improv-Comedy-Show-2025.png",
+     "draw": 3,
+     "source": "Chattanooga Public Library"
+    },
+    {
      "id": "chatt-library:10051997:2027-02-01",
      "name": "Music & Movement (Ages 0-5)",
      "url": "https://chattlibrary.org/event/music-movement-eastgate/2027-02-01/",
@@ -3504,7 +3637,7 @@
     },
     {
      "id": "visit-chattanooga:https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/:2026-12-17",
-     "name": "Bobby Stone Film Series: It&apos;s a Wonderful Life",
+     "name": "Bobby Stone Film Series: It's a Wonderful Life",
      "url": "https://www.visitchattanooga.com/event/bobby-stone-film-series%3a-its-a-wonderful-life/27143/",
      "date": "2026-12-17",
      "time": null,
@@ -3537,7 +3670,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/data_1DF71F3C-D40B-6F78-64966166ACA19248_1df85236-e415-6b18-e581f943a86ad6cc.png",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -3594,7 +3727,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/chattanooga/media-generation-magic-after-dark-dressed-up-0-6d9c7645-2a62-4d3b-bc66-f340e2183f67_A6B3D4BF-D036-78D4-790EA329A6396693_a6b90cf8-e410-8f48-966a10c961d09e43.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Chattanooga"
     },
     {
@@ -3855,7 +3988,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "City of Alexandria"
     },
     {
@@ -4508,7 +4641,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "City of Alexandria"
     },
     {
@@ -5170,7 +5303,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": null,
-     "draw": 2,
+     "draw": 3,
      "source": "City of Alexandria"
     },
     {
@@ -6152,7 +6285,7 @@
      "time": null,
      "dateTBA": false,
      "status": null,
-     "segment": "Community",
+     "segment": "Music",
      "genre": null,
      "venue": null,
      "venueAddress": null,
@@ -6628,7 +6761,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://www.visitmartinsville.com/wp-content/uploads/2026/12/915633397_1894137411970685_1473849258541208755_n.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Martinsville"
     },
     {
@@ -7045,7 +7178,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/huntsville/69c28e635834aea166cea3b8_480ce1cd-0124-8097-3ced-6fdd90de56ca_3900f1af-f2eb-ca9f-6ff67770d1aba221.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Huntsville"
     },
     {
@@ -7102,7 +7235,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/huntsville/69c28e635834aea166cea3b8_480ce1cd-0124-8097-3ced-6fdd90de56ca_3900f1af-f2eb-ca9f-6ff67770d1aba221.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Huntsville"
     },
     {
@@ -7113,7 +7246,7 @@
      "time": null,
      "dateTBA": false,
      "status": null,
-     "segment": "Community",
+     "segment": "Music",
      "genre": null,
      "venue": null,
      "venueAddress": null,
@@ -7123,6 +7256,25 @@
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/huntsville/6b1a91d18a78dd6f1eec881b_fb793ac4-5fce-e7c9-abac-f1dad8d74a22_c48b9246-90fb-73d1-8466dc1048685104.jpg",
      "draw": 2,
      "source": "Visit Huntsville"
+    },
+    {
+     "id": "huntsville-city:126620:2026-12-18",
+     "name": "Big Spring Jingle",
+     "url": "https://www.huntsvilleal.gov/city-calendar-event/big-spring-jingle-2/",
+     "date": "2026-12-18",
+     "time": "17:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "Big Spring Park, Huntsville",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 5,
+     "source": "City of Huntsville"
     },
     {
      "id": "visit-huntsville:https://www.huntsville.org/event/2026-sanders-family-christmas-play/55448/:2026-12-19",
@@ -7267,7 +7419,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/huntsville/69c28e635834aea166cea3b8_480ce1cd-0124-8097-3ced-6fdd90de56ca_3900f1af-f2eb-ca9f-6ff67770d1aba221.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Huntsville"
     },
     {
@@ -7324,7 +7476,7 @@
      "priceMin": null,
      "priceMax": null,
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/huntsville/69c28e635834aea166cea3b8_480ce1cd-0124-8097-3ced-6fdd90de56ca_3900f1af-f2eb-ca9f-6ff67770d1aba221.jpg",
-     "draw": 2,
+     "draw": 3,
      "source": "Visit Huntsville"
     },
     {
@@ -7335,7 +7487,7 @@
      "time": null,
      "dateTBA": false,
      "status": null,
-     "segment": "Community",
+     "segment": "Music",
      "genre": null,
      "venue": null,
      "venueAddress": null,
@@ -7345,6 +7497,25 @@
      "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,h_100,q_75,w_150/v1/crm/huntsville/6b1a91d18a78dd6f1eec881b_fb793ac4-5fce-e7c9-abac-f1dad8d74a22_c48b9246-90fb-73d1-8466dc1048685104.jpg",
      "draw": 2,
      "source": "Visit Huntsville"
+    },
+    {
+     "id": "huntsville-city:126620:2026-12-18",
+     "name": "Big Spring Jingle",
+     "url": "https://www.huntsvilleal.gov/city-calendar-event/big-spring-jingle-2/",
+     "date": "2026-12-18",
+     "time": "17:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "Big Spring Park, Huntsville",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 5,
+     "source": "City of Huntsville"
     },
     {
      "id": "visit-huntsville:https://www.huntsville.org/event/2026-sanders-family-christmas-play/55448/:2026-12-19",
@@ -7404,7 +7575,84 @@
    "sources": [
     "Calvert County"
    ],
-   "events": []
+   "events": [
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=23875/639299086190000000:2026-12-18",
+     "name": "Santa Pics With Puppy Pals",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=23875",
+     "date": "2026-12-18",
+     "time": "10:30:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "2695 Grays RoadPrince Frederick, MD 20678",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    },
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=23857/639294591880000000:2026-12-19",
+     "name": "Santa Claus is Cruisin' the Town",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=23857",
+     "date": "2026-12-19",
+     "time": "11:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "North Beach, MD 20714",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    },
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=23885/639300688710000000:2026-12-20",
+     "name": "Santa Claus is Coming to K&K Adventure Zone!",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=23885",
+     "date": "2026-12-20",
+     "time": "13:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "521 N Solomons Island Rd&lt;br&gt;Ste 34Prince Frederick, MD 20678",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    },
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=24102/639329152610000000:2026-12-31",
+     "name": "Hike into the New Year!",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=24102",
+     "date": "2026-12-31",
+     "time": "22:30:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "10540 HG Trueman RdLusby, MD 20657",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    }
+   ]
   },
   {
    "id": "md-waldorf-3728-crain-highway",
@@ -7673,6 +7921,44 @@
      "source": "Prince George's Parks"
     },
     {
+     "id": "pg-parks:10010201:2027-01-02",
+     "name": "Total Body Sculpt",
+     "url": "https://www.pgparks.com/event_list/total-body-sculpt/2027-01-02",
+     "date": "2027-01-02",
+     "time": "09:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Total-Body-Sculpt.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
+     "id": "pg-parks:10010206:2027-01-05",
+     "name": "Stronger Together",
+     "url": "https://www.pgparks.com/event_list/stronger-together/2027-01-05",
+     "date": "2027-01-05",
+     "time": "18:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Stronger-Together.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
      "id": "pg-parks:1397928:2027-01-07",
      "name": "M-NCPPC Teen Cotillion",
      "url": "https://www.pgparks.com/event_list/m-ncppc-teen-cotillion",
@@ -7689,6 +7975,25 @@
      "priceMax": null,
      "image": "https://www.pgparks.com/wp-content/uploads/2025/11/TeenCotillion25-131.jpg",
      "draw": 5,
+     "source": "Prince George's Parks"
+    },
+    {
+     "id": "pg-parks:10010202:2027-01-09",
+     "name": "Total Body Sculpt",
+     "url": "https://www.pgparks.com/event_list/total-body-sculpt/2027-01-09",
+     "date": "2027-01-09",
+     "time": "09:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Total-Body-Sculpt.jpg",
+     "draw": 3,
      "source": "Prince George's Parks"
     },
     {
@@ -7730,6 +8035,82 @@
      "source": "Prince George's Parks"
     },
     {
+     "id": "pg-parks:10010207:2027-01-12",
+     "name": "Stronger Together",
+     "url": "https://www.pgparks.com/event_list/stronger-together/2027-01-12",
+     "date": "2027-01-12",
+     "time": "18:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Stronger-Together.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
+     "id": "pg-parks:10010203:2027-01-16",
+     "name": "Total Body Sculpt",
+     "url": "https://www.pgparks.com/event_list/total-body-sculpt/2027-01-16",
+     "date": "2027-01-16",
+     "time": "09:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Total-Body-Sculpt.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
+     "id": "pg-parks:10010208:2027-01-19",
+     "name": "Stronger Together",
+     "url": "https://www.pgparks.com/event_list/stronger-together/2027-01-19",
+     "date": "2027-01-19",
+     "time": "18:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Stronger-Together.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
+     "id": "pg-parks:10010204:2027-01-23",
+     "name": "Total Body Sculpt",
+     "url": "https://www.pgparks.com/event_list/total-body-sculpt/2027-01-23",
+     "date": "2027-01-23",
+     "time": "09:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Total-Body-Sculpt.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
      "id": "pg-parks:1408111:2027-01-23",
      "name": "Tribute to the Music of New Birth and More",
      "url": "https://www.pgparks.com/event_list/tribute-to-the-music-of-new-birth-and-more",
@@ -7746,6 +8127,44 @@
      "priceMax": null,
      "image": "https://www.pgparks.com/wp-content/uploads/2026/06/HHAC-Tribute-to-New-Birth-2026-600x400-1.jpg",
      "draw": 2,
+     "source": "Prince George's Parks"
+    },
+    {
+     "id": "pg-parks:10010209:2027-01-26",
+     "name": "Stronger Together",
+     "url": "https://www.pgparks.com/event_list/stronger-together/2027-01-26",
+     "date": "2027-01-26",
+     "time": "18:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Stronger-Together.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
+     "id": "pg-parks:10010205:2027-01-30",
+     "name": "Total Body Sculpt",
+     "url": "https://www.pgparks.com/event_list/total-body-sculpt/2027-01-30",
+     "date": "2027-01-30",
+     "time": "09:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2025/12/Total-Body-Sculpt.jpg",
+     "draw": 3,
      "source": "Prince George's Parks"
     },
     {
@@ -7806,6 +8225,25 @@
      "source": "Prince George's Parks"
     },
     {
+     "id": "pg-parks:1408777:2027-02-06",
+     "name": "BAROCOCO with Happenstance Theater",
+     "url": "https://www.pgparks.com/event_list/barococo-with-happenstance-theater",
+     "date": "2027-02-06",
+     "time": "19:30:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": null,
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": 2025,
+     "priceMax": null,
+     "image": "https://www.pgparks.com/wp-content/uploads/2026/06/PPH-Baracoco-2026-600x400-1.jpg",
+     "draw": 3,
+     "source": "Prince George's Parks"
+    },
+    {
      "id": "pg-parks:1408880:2027-02-09",
      "name": "Jammin’ Through the Jazz Age with Discovery Theater",
      "url": "https://www.pgparks.com/event_list/jammin-through-the-jazz-age-with-discovery-theater",
@@ -7863,7 +8301,84 @@
    "sources": [
     "Calvert County"
    ],
-   "events": []
+   "events": [
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=23875/639299086190000000:2026-12-18",
+     "name": "Santa Pics With Puppy Pals",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=23875",
+     "date": "2026-12-18",
+     "time": "10:30:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "2695 Grays RoadPrince Frederick, MD 20678",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    },
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=23857/639294591880000000:2026-12-19",
+     "name": "Santa Claus is Cruisin' the Town",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=23857",
+     "date": "2026-12-19",
+     "time": "11:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "North Beach, MD 20714",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    },
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=23885/639300688710000000:2026-12-20",
+     "name": "Santa Claus is Coming to K&K Adventure Zone!",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=23885",
+     "date": "2026-12-20",
+     "time": "13:00:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "521 N Solomons Island Rd&lt;br&gt;Ste 34Prince Frederick, MD 20678",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    },
+    {
+     "id": "calvert-county:https://www.calvertcountymd.gov/Calendar.aspx?EID=24102/639329152610000000:2026-12-31",
+     "name": "Hike into the New Year!",
+     "url": "https://www.calvertcountymd.gov/Calendar.aspx?EID=24102",
+     "date": "2026-12-31",
+     "time": "22:30:00",
+     "dateTBA": false,
+     "status": null,
+     "segment": "Community",
+     "genre": null,
+     "venue": "10540 HG Trueman RdLusby, MD 20657",
+     "venueAddress": null,
+     "distanceMiles": null,
+     "priceMin": null,
+     "priceMax": null,
+     "image": null,
+     "draw": 3,
+     "source": "Calvert County"
+    }
+   ]
   },
   {
    "id": "md-lexington-park-21841-three-notch-road",
