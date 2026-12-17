@@ -1,6 +1,6 @@
 {
  "brand": "Jersey Mike's",
- "generatedAt": "2026-12-17T22:47:46.217Z",
+ "generatedAt": "2026-12-17T22:50:52.784Z",
  "source": "Ticketmaster, City of Winston-Salem, Downtown Salisbury, City of Salisbury, Rowan County, Gaston County, Gaston County Library, Lincoln County, Stanly County, City of Mount Airy, Randolph County, Visit Chattanooga, Chattanooga Public Library, City of Alexandria, Visit Fairfax, City of Falls Church, City of Fredericksburg, City of Charlottesville, Town of Christiansburg, Montgomery County VA, City of Danville, City of Salem, Visit Roanoke, Visit Martinsville, Visit Farmville, City of Huntsville, Visit Huntsville, City of Cullman, Calvert County, Prince George's Parks",
  "lookaheadDays": 60,
  "feeds": [
@@ -43,8 +43,8 @@
   {
    "id": "lincoln-county",
    "name": "Lincoln County",
-   "ok": true,
-   "events": 0
+   "ok": false,
+   "error": "Lincoln County: HTTP 403"
   },
   {
    "id": "stanly-county",
@@ -73,8 +73,8 @@
   {
    "id": "chatt-library",
    "name": "Chattanooga Public Library",
-   "ok": true,
-   "events": 12
+   "ok": false,
+   "error": "Chattanooga Public Library: HTTP 403"
   },
   {
    "id": "alexandria-city",
@@ -189,6 +189,59 @@
    "sources": [
     "City of Winston-Salem"
    ],
+   "lat": 36.186236095027,
+   "lng": -80.275680613304,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 47,
+     "low": 27,
+     "summary": "Chance Light Rain",
+     "precip": 25
+    },
+    {
+     "date": "2026-12-18",
+     "high": 51,
+     "low": 25,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 54,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 63
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 53,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -199,6 +252,59 @@
    "geocodeAddress": "9211 North Tryon St., Charlotte, NC 28262",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 35.310453027595,
+   "lng": -80.745550981066,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 49,
+     "low": 29,
+     "summary": "Slight Chance Rain Showers",
+     "precip": 21
+    },
+    {
+     "date": "2026-12-18",
+     "high": 54,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 24,
+     "summary": "Partly Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 36,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 49,
+     "summary": "Mostly Sunny",
+     "precip": 66
+    },
+    {
+     "date": "2026-12-23",
+     "high": 68,
+     "low": 56,
+     "summary": "Light Rain",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -209,6 +315,59 @@
    "radiusMiles": 10,
    "sources": [
     "City of Winston-Salem"
+   ],
+   "lat": 36.090008990185,
+   "lng": -80.277000225337,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 47,
+     "low": 28,
+     "summary": "Slight Chance Light Rain",
+     "precip": 24
+    },
+    {
+     "date": "2026-12-18",
+     "high": 52,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 22,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 54,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 54,
+     "summary": "Rain Showers",
+     "precip": 89
+    }
    ],
    "events": []
   },
@@ -221,6 +380,59 @@
    "sources": [
     "Gaston County",
     "Gaston County Library"
+   ],
+   "lat": 35.257507531862,
+   "lng": -81.113067558252,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 48,
+     "low": 27,
+     "summary": "Slight Chance Rain Showers",
+     "precip": 23
+    },
+    {
+     "date": "2026-12-18",
+     "high": 54,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 23,
+     "summary": "Partly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 48,
+     "summary": "Mostly Sunny then Slight Chance Light Rain",
+     "precip": 68
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 55,
+     "summary": "Light Rain",
+     "precip": 90
+    }
    ],
    "events": [
     {
@@ -1163,6 +1375,59 @@
    "address": "300 Copperfield Blvd., Concord, NC 28025",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 35.446584411036,
+   "lng": -80.598628584649,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 49,
+     "low": 27,
+     "summary": "Slight Chance Rain Showers",
+     "precip": 20
+    },
+    {
+     "date": "2026-12-18",
+     "high": 54,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 22,
+     "summary": "Partly Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-20",
+     "high": 56,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 61,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 48,
+     "summary": "Mostly Sunny",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-23",
+     "high": 68,
+     "low": 56,
+     "summary": "Light Rain",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -1171,8 +1436,59 @@
    "name": "Denver · Highway 73",
    "address": "7260 Highway 73, Denver, NC 28037",
    "radiusMiles": 10,
-   "sources": [
-    "Lincoln County"
+   "sources": [],
+   "lat": 35.448633188788,
+   "lng": -81.001261646948,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 48,
+     "low": 26,
+     "summary": "Slight Chance Rain Showers",
+     "precip": 19
+    },
+    {
+     "date": "2026-12-18",
+     "high": 54,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 22,
+     "summary": "Partly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 48,
+     "summary": "Mostly Sunny",
+     "precip": 68
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 55,
+     "summary": "Light Rain",
+     "precip": 90
+    }
    ],
    "events": []
   },
@@ -1183,6 +1499,59 @@
    "address": "6028 Bayfield Parkway, Concord, NC 28027",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 35.419664172223,
+   "lng": -80.675879933916,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 49,
+     "low": 26,
+     "summary": "Slight Chance Rain Showers",
+     "precip": 21
+    },
+    {
+     "date": "2026-12-18",
+     "high": 54,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 7
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 48,
+     "summary": "Mostly Sunny",
+     "precip": 65
+    },
+    {
+     "date": "2026-12-23",
+     "high": 68,
+     "low": 55,
+     "summary": "Light Rain",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -1193,6 +1562,59 @@
    "radiusMiles": 10,
    "sources": [
     "City of Winston-Salem"
+   ],
+   "lat": 36.066362536015,
+   "lng": -80.32730994439,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 48,
+     "low": 27,
+     "summary": "Chance Light Rain",
+     "precip": 25
+    },
+    {
+     "date": "2026-12-18",
+     "high": 52,
+     "low": 25,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 21,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 53,
+     "summary": "Rain Showers",
+     "precip": 89
+    }
    ],
    "events": []
   },
@@ -1206,6 +1628,59 @@
     "Downtown Salisbury",
     "City of Salisbury",
     "Rowan County"
+   ],
+   "lat": 35.659644979401,
+   "lng": -80.461420836396,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 49,
+     "low": 25,
+     "summary": "Slight Chance Rain Showers",
+     "precip": 20
+    },
+    {
+     "date": "2026-12-18",
+     "high": 53,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 20,
+     "summary": "Partly Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 47,
+     "summary": "Mostly Sunny",
+     "precip": 63
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 54,
+     "summary": "Light Rain",
+     "precip": 90
+    }
    ],
    "events": [
     {
@@ -1523,6 +1998,59 @@
    "sources": [
     "City of Mount Airy"
    ],
+   "lat": 36.486321578479,
+   "lng": -80.611704113011,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 26,
+     "summary": "Chance Light Rain",
+     "precip": 30
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 23,
+     "summary": "Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 56,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 62,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 42,
+     "summary": "Mostly Sunny",
+     "precip": 65
+    },
+    {
+     "date": "2026-12-23",
+     "high": 64,
+     "low": 48,
+     "summary": "Light Rain",
+     "precip": 90
+    }
+   ],
    "events": [
     {
      "id": "mount-airy:https://www.mountairy.org/Calendar.aspx?EID=1073/636866881340000000:2026-12-25",
@@ -1552,6 +2080,59 @@
    "address": "47 Plaza Pkwy, Lexington, NC 27292",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 35.783652810799,
+   "lng": -80.250764210223,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 49,
+     "low": 27,
+     "summary": "Slight Chance Light Rain",
+     "precip": 21
+    },
+    {
+     "date": "2026-12-18",
+     "high": 53,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 61,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 47,
+     "summary": "Mostly Sunny",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 54,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -1563,6 +2144,59 @@
    "sources": [
     "Stanly County"
    ],
+   "lat": 35.341798270812,
+   "lng": -80.177564615876,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 50,
+     "low": 27,
+     "summary": "Mostly Cloudy",
+     "precip": 19
+    },
+    {
+     "date": "2026-12-18",
+     "high": 54,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 63,
+     "low": 47,
+     "summary": "Mostly Sunny",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-23",
+     "high": 68,
+     "low": 55,
+     "summary": "Rain Showers",
+     "precip": 91
+    }
+   ],
    "events": []
   },
   {
@@ -1572,6 +2206,59 @@
    "address": "1033 Randolph Street, Thomasville, NC 27360",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 35.863296424625,
+   "lng": -80.072296919958,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 48,
+     "low": 29,
+     "summary": "Slight Chance Light Rain",
+     "precip": 21
+    },
+    {
+     "date": "2026-12-18",
+     "high": 52,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 23,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 54,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 47,
+     "summary": "Mostly Sunny",
+     "precip": 63
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 55,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -1583,6 +2270,59 @@
    "sources": [
     "City of Winston-Salem"
    ],
+   "lat": 36.1206526,
+   "lng": -80.3684708,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 47,
+     "low": 27,
+     "summary": "Chance Light Rain",
+     "precip": 26
+    },
+    {
+     "date": "2026-12-18",
+     "high": 52,
+     "low": 25,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 19,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 61,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 45,
+     "summary": "Mostly Sunny",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 53,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -1592,6 +2332,59 @@
    "address": "176 Sparks Drive, Forest City, NC 28043",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 35.339979278215,
+   "lng": -81.899155919755,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 28,
+     "summary": "Mostly Cloudy",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 52,
+     "low": 29,
+     "summary": "Patchy Fog then Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 24,
+     "summary": "Mostly Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-22",
+     "high": 57,
+     "low": 46,
+     "summary": "Mostly Sunny then Slight Chance Light Rain",
+     "precip": 76
+    },
+    {
+     "date": "2026-12-23",
+     "high": 63,
+     "low": 52,
+     "summary": "Light Rain",
+     "precip": 93
+    }
+   ],
    "events": []
   },
   {
@@ -1601,6 +2394,59 @@
    "address": "544 CC Camp Road, Elkin, NC 28621",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 36.277413161245,
+   "lng": -80.83501634431,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 43,
+     "low": 28,
+     "summary": "Slight Chance Light Rain",
+     "precip": 24
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-19",
+     "high": 46,
+     "low": 22,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 42,
+     "summary": "Mostly Sunny",
+     "precip": 66
+    },
+    {
+     "date": "2026-12-23",
+     "high": 63,
+     "low": 48,
+     "summary": "Light Rain",
+     "precip": 89
+    }
+   ],
    "events": []
   },
   {
@@ -1612,6 +2458,59 @@
    "sources": [
     "City of Winston-Salem"
    ],
+   "lat": 36.0018898,
+   "lng": -80.2630911,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 48,
+     "low": 27,
+     "summary": "Slight Chance Light Rain",
+     "precip": 24
+    },
+    {
+     "date": "2026-12-18",
+     "high": 52,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 54,
+     "summary": "Rain Showers",
+     "precip": 89
+    }
+   ],
    "events": []
   },
   {
@@ -1621,6 +2520,59 @@
    "address": "705 S Main Street, King, NC 27021",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 36.263423719391,
+   "lng": -80.362258825597,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 28,
+     "summary": "Chance Light Rain",
+     "precip": 27
+    },
+    {
+     "date": "2026-12-18",
+     "high": 51,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 47,
+     "low": 22,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 44,
+     "summary": "Mostly Sunny",
+     "precip": 63
+    },
+    {
+     "date": "2026-12-23",
+     "high": 65,
+     "low": 52,
+     "summary": "Light Rain",
+     "precip": 91
+    }
+   ],
    "events": []
   },
   {
@@ -1631,6 +2583,59 @@
    "radiusMiles": 10,
    "sources": [
     "Randolph County"
+   ],
+   "lat": 35.700628435019,
+   "lng": -79.785014450059,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 48,
+     "low": 28,
+     "summary": "Mostly Cloudy",
+     "precip": 18
+    },
+    {
+     "date": "2026-12-18",
+     "high": 52,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 46,
+     "low": 23,
+     "summary": "Partly Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-20",
+     "high": 53,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 48,
+     "summary": "Mostly Sunny",
+     "precip": 63
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 56,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
    ],
    "events": []
   },
@@ -1643,6 +2648,59 @@
    "sources": [
     "Rowan County"
    ],
+   "lat": 35.4590317,
+   "lng": -80.6819745,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 49,
+     "low": 27,
+     "summary": "Slight Chance Rain Showers",
+     "precip": 21
+    },
+    {
+     "date": "2026-12-18",
+     "high": 53,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-20",
+     "high": 55,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 48,
+     "summary": "Mostly Sunny",
+     "precip": 65
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 55,
+     "summary": "Light Rain",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -1652,8 +2710,60 @@
    "address": "2260 Gunbarrel Road, Chattanooga, TN 37421",
    "radiusMiles": 10,
    "sources": [
-    "Visit Chattanooga",
-    "Chattanooga Public Library"
+    "Visit Chattanooga"
+   ],
+   "lat": 35.038970637258,
+   "lng": -85.150635025803,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 34,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 49,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 50,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 57,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 38,
+     "summary": "Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 51,
+     "summary": "Mostly Sunny then Chance Rain Showers",
+     "precip": 83
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 41,
+     "summary": "Rain Showers",
+     "precip": 92
+    }
    ],
    "events": [
     {
@@ -2140,8 +3250,60 @@
    "address": "5510 Highway 153, Hixson, TN 37343",
    "radiusMiles": 10,
    "sources": [
-    "Visit Chattanooga",
-    "Chattanooga Public Library"
+    "Visit Chattanooga"
+   ],
+   "lat": 35.144250122179,
+   "lng": -85.249037895855,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 43,
+     "low": 34,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 50,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 57,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 39,
+     "summary": "Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 51,
+     "summary": "Chance Rain Showers",
+     "precip": 85
+    },
+    {
+     "date": "2026-12-23",
+     "high": 65,
+     "low": 41,
+     "summary": "Rain Showers",
+     "precip": 93
+    }
    ],
    "events": [
     {
@@ -2628,6 +3790,59 @@
    "address": "2416 N Ocoee St., Cleveland, TN 37311",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 35.177938969421,
+   "lng": -84.865317789636,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 42,
+     "low": 31,
+     "summary": "Mostly Cloudy",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-18",
+     "high": 48,
+     "low": 26,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 48,
+     "low": 24,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 56,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 50,
+     "summary": "Mostly Sunny then Chance Rain Showers",
+     "precip": 81
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 39,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -2637,8 +3852,60 @@
    "address": "5975 Elementary Way, Ooltewah, TN 37363",
    "radiusMiles": 10,
    "sources": [
-    "Visit Chattanooga",
-    "Chattanooga Public Library"
+    "Visit Chattanooga"
+   ],
+   "lat": 35.082580986372,
+   "lng": -85.06044614049,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 43,
+     "low": 33,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 48,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 49,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 56,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 37,
+     "summary": "Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 51,
+     "summary": "Mostly Sunny then Chance Rain Showers",
+     "precip": 82
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 41,
+     "summary": "Rain Showers",
+     "precip": 91
+    }
    ],
    "events": [
     {
@@ -3125,8 +4392,60 @@
    "address": "6501 Ringgold Road, Chattanooga, TN 37412",
    "radiusMiles": 10,
    "sources": [
-    "Visit Chattanooga",
-    "Chattanooga Public Library"
+    "Visit Chattanooga"
+   ],
+   "lat": 34.989516743145,
+   "lng": -85.209216906641,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 33,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 50,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 57,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 38,
+     "summary": "Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 51,
+     "summary": "Chance Rain Showers",
+     "precip": 83
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 41,
+     "summary": "Rain Showers",
+     "precip": 91
+    }
    ],
    "events": [
     {
@@ -3615,6 +4934,59 @@
    "sources": [
     "Visit Chattanooga"
    ],
+   "lat": 34.937693413841,
+   "lng": -85.205637681283,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 50,
+     "low": 33,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 49,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 49,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 56,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 37,
+     "summary": "Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 51,
+     "summary": "Chance Rain Showers",
+     "precip": 83
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 41,
+     "summary": "Rain Showers",
+     "precip": 91
+    }
+   ],
    "events": [
     {
      "id": "visit-chattanooga:https://www.visitchattanooga.com/event/a-very-merry-pop-up-market/26980/:2026-12-17",
@@ -3875,6 +5247,59 @@
    "sources": [
     "City of Alexandria",
     "Visit Fairfax"
+   ],
+   "lat": 38.747846095193,
+   "lng": -77.08331575213,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 46,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 30,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 44,
+     "low": 25,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 36,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 32
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 56,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
    ],
    "events": [
     {
@@ -4516,6 +5941,59 @@
    "sources": [
     "City of Fredericksburg"
    ],
+   "lat": 38.470051621731,
+   "lng": -77.411446687233,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 25,
+     "summary": "Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 26,
+     "summary": "Mostly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 21,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 57,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 44,
+     "summary": "Sunny",
+     "precip": 34
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 87
+    }
+   ],
    "events": []
   },
   {
@@ -4528,6 +6006,59 @@
    "sources": [
     "City of Alexandria",
     "Visit Fairfax"
+   ],
+   "lat": 38.771781330087,
+   "lng": -77.135269066629,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 46,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 30,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 26,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 36,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 32
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 56,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
    ],
    "events": [
     {
@@ -5168,6 +6699,59 @@
    "sources": [
     "City of Charlottesville"
    ],
+   "lat": 38.010387,
+   "lng": -78.4988342,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 13
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-19",
+     "high": 44,
+     "low": 23,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 53,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 58,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 43,
+     "summary": "Sunny",
+     "precip": 44
+    },
+    {
+     "date": "2026-12-23",
+     "high": 64,
+     "low": 54,
+     "summary": "Light Rain",
+     "precip": 90
+    }
+   ],
    "events": []
   },
   {
@@ -5178,6 +6762,59 @@
    "radiusMiles": 10,
    "sources": [
     "City of Charlottesville"
+   ],
+   "lat": 38.0290078,
+   "lng": -78.4439169,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 13
+    },
+    {
+     "date": "2026-12-18",
+     "high": 51,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-19",
+     "high": 45,
+     "low": 22,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 53,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 43,
+     "summary": "Sunny",
+     "precip": 43
+    },
+    {
+     "date": "2026-12-23",
+     "high": 65,
+     "low": 54,
+     "summary": "Light Rain",
+     "precip": 90
+    }
    ],
    "events": []
   },
@@ -5190,6 +6827,59 @@
    "sources": [
     "City of Alexandria",
     "Visit Fairfax"
+   ],
+   "lat": 38.808075445727,
+   "lng": -77.085661247635,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 46,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 31,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 44,
+     "low": 26,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 37,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 32
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 56,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
    ],
    "events": [
     {
@@ -5831,6 +7521,59 @@
    "sources": [
     "Visit Fairfax"
    ],
+   "lat": 38.881518472839,
+   "lng": -77.230231379704,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 13
+    },
+    {
+     "date": "2026-12-18",
+     "high": 48,
+     "low": 29,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 41,
+     "low": 25,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 54,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 45,
+     "summary": "Mostly Sunny",
+     "precip": 33
+    },
+    {
+     "date": "2026-12-23",
+     "high": 64,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 87
+    }
+   ],
    "events": [
     {
      "id": "visit-fairfax:https://www.fxva.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-%26-mick-mcauley/48319/:2026-12-17",
@@ -5860,6 +7603,59 @@
    "address": "2954 Prince William Pkwy, Woodbridge, VA",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.651753077737,
+   "lng": -77.29822085192,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 28,
+     "summary": "Mostly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 23,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 45,
+     "summary": "Mostly Sunny",
+     "precip": 33
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 55,
+     "summary": "Light Rain Likely",
+     "precip": 87
+    }
+   ],
    "events": []
   },
   {
@@ -5869,6 +7665,59 @@
    "address": "16392 Consumer Row, King George, VA 22485",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.350507552516,
+   "lng": -77.055128869811,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 46,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 32,
+     "summary": "Mostly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 44,
+     "low": 28,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 38,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 48,
+     "summary": "Sunny",
+     "precip": 29
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 58,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
+   ],
    "events": []
   },
   {
@@ -5878,6 +7727,59 @@
    "address": "563 University Blvd, Harrisonburg, VA 22801",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.42898119005,
+   "lng": -78.856893205302,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 39,
+     "low": 25,
+     "summary": "Mostly Sunny",
+     "precip": 14
+    },
+    {
+     "date": "2026-12-18",
+     "high": 44,
+     "low": 22,
+     "summary": "Mostly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 40,
+     "low": 19,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 57,
+     "low": 40,
+     "summary": "Mostly Sunny",
+     "precip": 40
+    },
+    {
+     "date": "2026-12-23",
+     "high": 60,
+     "low": 48,
+     "summary": "Light Rain",
+     "precip": 85
+    }
+   ],
    "events": []
   },
   {
@@ -5889,6 +7791,59 @@
    "sources": [
     "Town of Christiansburg",
     "Montgomery County VA"
+   ],
+   "lat": 37.214857089061,
+   "lng": -80.400737614231,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 40,
+     "low": 31,
+     "summary": "Chance Light Rain",
+     "precip": 46
+    },
+    {
+     "date": "2026-12-18",
+     "high": 41,
+     "low": 23,
+     "summary": "Partly Sunny",
+     "precip": 5
+    },
+    {
+     "date": "2026-12-19",
+     "high": 39,
+     "low": 23,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 43,
+     "summary": "Mostly Sunny",
+     "precip": 58
+    },
+    {
+     "date": "2026-12-23",
+     "high": 61,
+     "low": 46,
+     "summary": "Light Rain",
+     "precip": 88
+    }
    ],
    "events": [
     {
@@ -5922,6 +7877,59 @@
    "sources": [
     "Visit Fairfax"
    ],
+   "lat": 38.809216920386,
+   "lng": -77.219943076654,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-18",
+     "high": 49,
+     "low": 29,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 41,
+     "low": 24,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 54,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 45,
+     "summary": "Mostly Sunny",
+     "precip": 33
+    },
+    {
+     "date": "2026-12-23",
+     "high": 65,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 87
+    }
+   ],
    "events": [
     {
      "id": "visit-fairfax:https://www.fxva.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-%26-mick-mcauley/48319/:2026-12-17",
@@ -5953,6 +7961,59 @@
    "sources": [
     "City of Danville"
    ],
+   "lat": 36.60175963284,
+   "lng": -79.415898543142,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 51,
+     "low": 27,
+     "summary": "Partly Sunny",
+     "precip": 16
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 25,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-19",
+     "high": 46,
+     "low": 20,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 54,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 61,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 44,
+     "summary": "Mostly Sunny",
+     "precip": 59
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 52,
+     "summary": "Light Rain",
+     "precip": 88
+    }
+   ],
    "events": []
   },
   {
@@ -5965,6 +8026,59 @@
    "sources": [
     "Visit Fairfax",
     "City of Falls Church"
+   ],
+   "lat": 38.892987572711,
+   "lng": -77.187662358152,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-18",
+     "high": 48,
+     "low": 30,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 41,
+     "low": 25,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 54,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 45,
+     "summary": "Mostly Sunny",
+     "precip": 33
+    },
+    {
+     "date": "2026-12-23",
+     "high": 64,
+     "low": 55,
+     "summary": "Light Rain Likely",
+     "precip": 87
+    }
    ],
    "events": [
     {
@@ -6071,6 +8185,59 @@
    "address": "831 Lew Dewitt Blvd., Waynesboro, VA 22980",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.066759818705,
+   "lng": -78.938517424124,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 41,
+     "low": 26,
+     "summary": "Mostly Sunny",
+     "precip": 14
+    },
+    {
+     "date": "2026-12-18",
+     "high": 46,
+     "low": 22,
+     "summary": "Mostly Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-19",
+     "high": 41,
+     "low": 20,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 51,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 41,
+     "summary": "Sunny",
+     "precip": 47
+    },
+    {
+     "date": "2026-12-23",
+     "high": 62,
+     "low": 48,
+     "summary": "Light Rain",
+     "precip": 89
+    }
+   ],
    "events": []
   },
   {
@@ -6082,6 +8249,59 @@
    "sources": [
     "Town of Christiansburg",
     "Montgomery County VA"
+   ],
+   "lat": 37.167269667794,
+   "lng": -80.421105635011,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 41,
+     "low": 31,
+     "summary": "Chance Light Rain",
+     "precip": 46
+    },
+    {
+     "date": "2026-12-18",
+     "high": 41,
+     "low": 22,
+     "summary": "Partly Sunny",
+     "precip": 6
+    },
+    {
+     "date": "2026-12-19",
+     "high": 39,
+     "low": 23,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 51,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 43,
+     "summary": "Mostly Sunny",
+     "precip": 58
+    },
+    {
+     "date": "2026-12-23",
+     "high": 61,
+     "low": 46,
+     "summary": "Light Rain",
+     "precip": 87
+    }
    ],
    "events": [
     {
@@ -6112,6 +8332,59 @@
    "address": "102 Crossing Way, Staunton, VA 24401",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.141804717241,
+   "lng": -79.122594647321,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 39,
+     "low": 27,
+     "summary": "Mostly Sunny",
+     "precip": 15
+    },
+    {
+     "date": "2026-12-18",
+     "high": 44,
+     "low": 23,
+     "summary": "Mostly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 40,
+     "low": 21,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 50,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 41,
+     "summary": "Sunny",
+     "precip": 48
+    },
+    {
+     "date": "2026-12-23",
+     "high": 61,
+     "low": 48,
+     "summary": "Light Rain",
+     "precip": 87
+    }
+   ],
    "events": []
   },
   {
@@ -6123,6 +8396,59 @@
    "sources": [
     "City of Salem",
     "Visit Roanoke"
+   ],
+   "lat": 37.289929401227,
+   "lng": -80.077004528433,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 43,
+     "low": 33,
+     "summary": "Chance Light Rain",
+     "precip": 45
+    },
+    {
+     "date": "2026-12-18",
+     "high": 43,
+     "low": 26,
+     "summary": "Mostly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 41,
+     "low": 26,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 52,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 58,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 43,
+     "summary": "Sunny",
+     "precip": 58
+    },
+    {
+     "date": "2026-12-23",
+     "high": 61,
+     "low": 48,
+     "summary": "Light Rain",
+     "precip": 88
+    }
    ],
    "events": [
     {
@@ -6420,6 +8746,59 @@
    "radiusMiles": 10,
    "sources": [
     "Visit Martinsville"
+   ],
+   "lat": 36.695335822305,
+   "lng": -79.87449539222,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 43,
+     "low": 29,
+     "summary": "Chance Light Rain",
+     "precip": 25
+    },
+    {
+     "date": "2026-12-18",
+     "high": 49,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 2
+    },
+    {
+     "date": "2026-12-19",
+     "high": 45,
+     "low": 24,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 54,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 44,
+     "summary": "Mostly Sunny",
+     "precip": 60
+    },
+    {
+     "date": "2026-12-23",
+     "high": 64,
+     "low": 52,
+     "summary": "Light Rain",
+     "precip": 89
+    }
    ],
    "events": [
     {
@@ -6945,6 +9324,59 @@
    "geocodeAddress": "1225 N Lee Highway, Lexington, VA 24450",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 37.803435820375,
+   "lng": -79.4096122971,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 26,
+     "summary": "Partly Sunny",
+     "precip": 17
+    },
+    {
+     "date": "2026-12-18",
+     "high": 46,
+     "low": 21,
+     "summary": "Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 20,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 52,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 57,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 39,
+     "summary": "Sunny",
+     "precip": 59
+    },
+    {
+     "date": "2026-12-23",
+     "high": 61,
+     "low": 48,
+     "summary": "Light Rain",
+     "precip": 89
+    }
+   ],
    "events": []
   },
   {
@@ -6956,6 +9388,59 @@
    "radiusMiles": 10,
    "sources": [
     "Visit Fairfax"
+   ],
+   "lat": 38.829165136736,
+   "lng": -77.187444646745,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 44,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-18",
+     "high": 48,
+     "low": 31,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 41,
+     "low": 25,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 54,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 33
+    },
+    {
+     "date": "2026-12-23",
+     "high": 65,
+     "low": 55,
+     "summary": "Light Rain Likely",
+     "precip": 87
+    }
    ],
    "events": [
     {
@@ -6988,6 +9473,59 @@
    "sources": [
     "Visit Farmville"
    ],
+   "lat": 37.291833026274,
+   "lng": -78.396790347293,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 47,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 15
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 24,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 20,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 51,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 61,
+     "low": 44,
+     "summary": "Sunny",
+     "precip": 47
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 54,
+     "summary": "Rain Showers",
+     "precip": 89
+    }
+   ],
    "events": []
   },
   {
@@ -6997,6 +9535,59 @@
    "address": "246 Commonwealth Drive, Wytheville, VA 24382",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 36.957793590939,
+   "lng": -81.096861799262,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 40,
+     "low": 29,
+     "summary": "Light Rain Likely",
+     "precip": 64
+    },
+    {
+     "date": "2026-12-18",
+     "high": 40,
+     "low": 20,
+     "summary": "Partly Sunny",
+     "precip": 7
+    },
+    {
+     "date": "2026-12-19",
+     "high": 38,
+     "low": 22,
+     "summary": "Mostly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 42,
+     "summary": "Mostly Sunny",
+     "precip": 59
+    },
+    {
+     "date": "2026-12-23",
+     "high": 60,
+     "low": 43,
+     "summary": "Light Rain",
+     "precip": 82
+    }
+   ],
    "events": []
   },
   {
@@ -7006,6 +9597,59 @@
    "address": "3601 Old Halifax Road, South Boston, VA 24592",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 36.734416801544,
+   "lng": -78.912713099915,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 49,
+     "low": 28,
+     "summary": "Mostly Sunny",
+     "precip": 16
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 22,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-19",
+     "high": 44,
+     "low": 19,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 53,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 44,
+     "summary": "Sunny",
+     "precip": 58
+    },
+    {
+     "date": "2026-12-23",
+     "high": 68,
+     "low": 53,
+     "summary": "Light Rain",
+     "precip": 89
+    }
+   ],
    "events": []
   },
   {
@@ -7015,6 +9659,59 @@
    "address": "4035 College Avenue, Bluefield, VA 24605",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 37.239556900585,
+   "lng": -81.258131787441,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 37,
+     "low": 30,
+     "summary": "Rain And Snow",
+     "precip": 78
+    },
+    {
+     "date": "2026-12-18",
+     "high": 35,
+     "low": 23,
+     "summary": "Chance Snow Showers then Mostly Cloudy",
+     "precip": 27
+    },
+    {
+     "date": "2026-12-19",
+     "high": 34,
+     "low": 24,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 47,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 54,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 1
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 44,
+     "summary": "Mostly Sunny",
+     "precip": 55
+    },
+    {
+     "date": "2026-12-23",
+     "high": 62,
+     "low": 43,
+     "summary": "Light Rain Likely",
+     "precip": 84
+    }
+   ],
    "events": []
   },
   {
@@ -7025,6 +9722,59 @@
    "radiusMiles": 10,
    "sources": [
     "City of Cullman"
+   ],
+   "lat": 34.147063,
+   "lng": -86.8459913,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 54,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 50,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 57,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 39,
+     "summary": "Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-22",
+     "high": 63,
+     "low": 55,
+     "summary": "Rain Showers Likely",
+     "precip": 88
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 34,
+     "summary": "Showers And Thunderstorms",
+     "precip": 93
+    }
    ],
    "events": [
     {
@@ -7055,6 +9805,59 @@
    "address": "404 E Meighan Blvd., Gadsden, AL 35903",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 34.009414639386,
+   "lng": -85.987631183074,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 56,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 55,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 53,
+     "low": 24,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 60,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 62,
+     "low": 36,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-22",
+     "high": 66,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 85
+    },
+    {
+     "date": "2026-12-23",
+     "high": 71,
+     "low": 38,
+     "summary": "Rain then Showers And Thunderstorms",
+     "precip": 89
+    }
+   ],
    "events": []
   },
   {
@@ -7064,6 +9867,59 @@
    "address": "24540 John T. Reid Parkway, Scottsboro, AL 35768",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 34.667333219165,
+   "lng": -86.011703076353,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 52,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 24,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 50,
+     "low": 25,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 57,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 36,
+     "summary": "Sunny",
+     "precip": 9
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 50,
+     "summary": "Rain Showers Likely",
+     "precip": 87
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 34,
+     "summary": "Rain Showers",
+     "precip": 92
+    }
+   ],
    "events": []
   },
   {
@@ -7073,6 +9929,59 @@
    "address": "128 AL-75, Albertville, AL 35950",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 34.278502644513,
+   "lng": -86.20100816383,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 53,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 49,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 56,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 59,
+     "low": 38,
+     "summary": "Sunny",
+     "precip": 9
+    },
+    {
+     "date": "2026-12-22",
+     "high": 62,
+     "low": 53,
+     "summary": "Rain Showers Likely",
+     "precip": 86
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 36,
+     "summary": "Rain Showers",
+     "precip": 91
+    }
+   ],
    "events": []
   },
   {
@@ -7084,6 +9993,59 @@
    "sources": [
     "City of Huntsville",
     "Visit Huntsville"
+   ],
+   "lat": 34.649281680082,
+   "lng": -86.56703165863,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 55,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 50,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 58,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 61,
+     "low": 41,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-22",
+     "high": 64,
+     "low": 56,
+     "summary": "Rain Showers Likely",
+     "precip": 85
+    },
+    {
+     "date": "2026-12-23",
+     "high": 68,
+     "low": 36,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
    ],
    "events": [
     {
@@ -7326,6 +10288,59 @@
     "City of Huntsville",
     "Visit Huntsville"
    ],
+   "lat": 34.778845344332,
+   "lng": -86.536653163246,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 54,
+     "low": 32,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-18",
+     "high": 49,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-19",
+     "high": 49,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 57,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 60,
+     "low": 41,
+     "summary": "Sunny",
+     "precip": 9
+    },
+    {
+     "date": "2026-12-22",
+     "high": 63,
+     "low": 55,
+     "summary": "Rain Showers Likely",
+     "precip": 86
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 36,
+     "summary": "Rain Showers",
+     "precip": 90
+    }
+   ],
    "events": [
     {
      "id": "visit-huntsville:https://www.huntsville.org/event/%245-after-5-prevailing-winds/55641/:2026-12-17",
@@ -7564,6 +10579,59 @@
    "address": "105 Drury Drive, La Plata, MD 20646",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.548349001492,
+   "lng": -76.984137012956,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 26,
+     "summary": "Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 22,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 49,
+     "low": 31,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 45,
+     "summary": "Sunny",
+     "precip": 30
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
+   ],
    "events": []
   },
   {
@@ -7574,6 +10642,59 @@
    "radiusMiles": 10,
    "sources": [
     "Calvert County"
+   ],
+   "lat": 38.719322913784,
+   "lng": -76.657999041802,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 11
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 27,
+     "summary": "Mostly Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 24,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 36,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 46,
+     "summary": "Sunny",
+     "precip": 27
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 87
+    }
    ],
    "events": [
     {
@@ -7661,6 +10782,59 @@
    "address": "3728 Crain Highway, Waldorf, MD 20603",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.609595976998,
+   "lng": -76.927488320125,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 49,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 23,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 49,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 46,
+     "summary": "Mostly Sunny",
+     "precip": 30
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 55,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
+   ],
    "events": []
   },
   {
@@ -7671,6 +10845,59 @@
    "radiusMiles": 10,
    "sources": [
     "Prince George's Parks"
+   ],
+   "lat": 38.773817144898,
+   "lng": -76.88702794952,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 49,
+     "low": 30,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 42,
+     "low": 25,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 34,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 36,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 59,
+     "low": 46,
+     "summary": "Sunny",
+     "precip": 30
+    },
+    {
+     "date": "2026-12-23",
+     "high": 66,
+     "low": 55,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
    ],
    "events": [
     {
@@ -8290,6 +11517,59 @@
    "address": "11 Lee Airpark Dr, Edgewater, MD 21037",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.944329361528,
+   "lng": -76.561334081622,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 46,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 10
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 28,
+     "summary": "Mostly Sunny",
+     "precip": 4
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 26,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 37,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 58,
+     "low": 46,
+     "summary": "Sunny",
+     "precip": 28
+    },
+    {
+     "date": "2026-12-23",
+     "high": 65,
+     "low": 53,
+     "summary": "Light Rain Likely",
+     "precip": 86
+    }
+   ],
    "events": []
   },
   {
@@ -8300,6 +11580,59 @@
    "radiusMiles": 10,
    "sources": [
     "Calvert County"
+   ],
+   "lat": 38.548470761263,
+   "lng": -76.590857822262,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 45,
+     "low": 28,
+     "summary": "Sunny",
+     "precip": 13
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 27,
+     "summary": "Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 43,
+     "low": 24,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 48,
+     "low": 33,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 55,
+     "low": 37,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 46,
+     "summary": "Sunny",
+     "precip": 25
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
    ],
    "events": [
     {
@@ -8387,6 +11720,59 @@
    "address": "21841 Three Notch Road, Lexington Park, MD 20653",
    "radiusMiles": 10,
    "sources": [],
+   "lat": 38.267121635166,
+   "lng": -76.456179925217,
+   "weather": [
+    {
+     "date": "2026-12-17",
+     "high": 46,
+     "low": 30,
+     "summary": "Sunny",
+     "precip": 21
+    },
+    {
+     "date": "2026-12-18",
+     "high": 50,
+     "low": 29,
+     "summary": "Sunny",
+     "precip": 3
+    },
+    {
+     "date": "2026-12-19",
+     "high": 44,
+     "low": 27,
+     "summary": "Partly Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-20",
+     "high": 49,
+     "low": 35,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-21",
+     "high": 56,
+     "low": 39,
+     "summary": "Sunny",
+     "precip": 0
+    },
+    {
+     "date": "2026-12-22",
+     "high": 60,
+     "low": 47,
+     "summary": "Sunny",
+     "precip": 25
+    },
+    {
+     "date": "2026-12-23",
+     "high": 67,
+     "low": 54,
+     "summary": "Light Rain Likely",
+     "precip": 88
+    }
+   ],
    "events": []
   }
  ]

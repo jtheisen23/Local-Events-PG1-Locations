@@ -1,1 +1,450 @@
-{}
+{
+  "5940 University Parkway, Winston-Salem, NC 27105": {
+    "lat": 36.186236095027,
+    "lng": -80.275680613304,
+    "matched": "5940 UNIVERSITY PKWY, WINSTON SALEM, NC, 27105",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/14,69/forecast"
+  },
+  "9211 North Tryon St., Charlotte, NC 28262": {
+    "lat": 35.310453027595,
+    "lng": -80.745550981066,
+    "matched": "9211 N TRYON ST, CHARLOTTE, NC, 28262",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/122,69/forecast"
+  },
+  "2291 Cloverdale Ave, Winston-Salem, NC 27103": {
+    "lat": 36.090008990185,
+    "lng": -80.277000225337,
+    "matched": "2291 CLOVERDALE AVE, WINSTON SALEM, NC, 27103",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/14,64/forecast"
+  },
+  "3754 East Franklin Blvd., Gastonia, NC 28056": {
+    "lat": 35.257507531862,
+    "lng": -81.113067558252,
+    "matched": "3754 E FRANKLIN BLVD, GASTONIA, NC, 28056",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/109,65/forecast"
+  },
+  "300 Copperfield Blvd., Concord, NC 28025": {
+    "lat": 35.446584411036,
+    "lng": -80.598628584649,
+    "matched": "300 COPPERFIELD BLVD NE, CONCORD, NC, 28025",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/127,76/forecast"
+  },
+  "7260 Highway 73, Denver, NC 28037": {
+    "lat": 35.448633188788,
+    "lng": -81.001261646948,
+    "matched": "7260 NC 73 HWY, DENVER, NC, 28037",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/112,74/forecast"
+  },
+  "6028 Bayfield Parkway, Concord, NC 28027": {
+    "lat": 35.419664172223,
+    "lng": -80.675879933916,
+    "matched": "6028 BAYFIELD PKWY, CONCORD, NC, 28027",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/124,74/forecast"
+  },
+  "1314 Creekshire Way, Winston-Salem, NC 27103": {
+    "lat": 36.066362536015,
+    "lng": -80.32730994439,
+    "matched": "1314 CREEKSHIRE WAY, WINSTON SALEM, NC, 27103",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/12,63/forecast"
+  },
+  "914 E Innes Street, Salisbury, NC 28144": {
+    "lat": 35.659644979401,
+    "lng": -80.461420836396,
+    "matched": "914 E INNES ST, SALISBURY, NC, 28144",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/131,86/forecast"
+  },
+  "1025 Rockford St, Mount Airy, NC 27030": {
+    "lat": 36.486321578479,
+    "lng": -80.611704113011,
+    "matched": "1025 ROCKFORD ST, MOUNT AIRY, NC, 27030",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/54,32/forecast"
+  },
+  "47 Plaza Pkwy, Lexington, NC 27292": {
+    "lat": 35.783652810799,
+    "lng": -80.250764210223,
+    "matched": "47 PLAZA PKWY, LEXINGTON, NC, 27292",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/17,51/forecast"
+  },
+  "718 Leonard Ave, Albemarle, NC 28001": {
+    "lat": 35.341798270812,
+    "lng": -80.177564615876,
+    "matched": "718 LEONARD AVE, ALBEMARLE, NC, 28001",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/21,32/forecast"
+  },
+  "1033 Randolph Street, Thomasville, NC 27360": {
+    "lat": 35.863296424625,
+    "lng": -80.072296919958,
+    "matched": "1033 RANDOLPH ST, THOMASVILLE, NC, 27360",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/23,55/forecast"
+  },
+  "5547 Robin Lark Circle, Winston-Salem, NC 27106": {
+    "lat": 36.1206526,
+    "lng": -80.3684708,
+    "matched": "Jersey Mike's Subs, 5547, Robin Lark Circle, Cutters Creek, Winston-Salem, Forsyth County, North Carolina, 27106, United States",
+    "source": "osm",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/11,65/forecast"
+  },
+  "176 Sparks Drive, Forest City, NC 28043": {
+    "lat": 35.339979278215,
+    "lng": -81.899155919755,
+    "matched": "176 SPARKS DR, FOREST CITY, NC, 28043",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/80,66/forecast"
+  },
+  "544 CC Camp Road, Elkin, NC 28621": {
+    "lat": 36.277413161245,
+    "lng": -80.83501634431,
+    "matched": "544 CC CAMP RD, ELKIN, NC, 28621",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/47,22/forecast"
+  },
+  "5038 Peters Creek Parkway, Winston-Salem, NC 27127": {
+    "lat": 36.0018898,
+    "lng": -80.2630911,
+    "matched": "5038, Peters Creek Parkway, Winston-Salem, Forsyth County, North Carolina, 27127, United States",
+    "source": "osm",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/15,61/forecast"
+  },
+  "705 S Main Street, King, NC 27021": {
+    "lat": 36.263423719391,
+    "lng": -80.362258825597,
+    "matched": "705 S MAIN ST, KING, NC, 27021",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/64,23/forecast"
+  },
+  "1503 E. Dixie Drive, Asheboro, NC 27203": {
+    "lat": 35.700628435019,
+    "lng": -79.785014450059,
+    "matched": "1503 E DIXIE DR, ASHEBORO, NC, 27203",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RAH/34,49/forecast"
+  },
+  "5004 Dogwood Boulevard, Kannapolis, NC 28081": {
+    "lat": 35.4590317,
+    "lng": -80.6819745,
+    "matched": "Dogwood Boulevard, Kannapolis, Cabarrus County, North Carolina, 28081, United States",
+    "source": "osm",
+    "forecastUrl": "https://api.weather.gov/gridpoints/GSP/124,76/forecast"
+  },
+  "2260 Gunbarrel Road, Chattanooga, TN 37421": {
+    "lat": 35.038970637258,
+    "lng": -85.150635025803,
+    "matched": "2260 GUNBARREL RD, CHATTANOOGA, TN, 37421",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/MRX/29,7/forecast"
+  },
+  "5510 Highway 153, Hixson, TN 37343": {
+    "lat": 35.144250122179,
+    "lng": -85.249037895855,
+    "matched": "5510 STATE RTE 153, HIXSON, TN, 37343",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/MRX/26,11/forecast"
+  },
+  "2416 N Ocoee St., Cleveland, TN 37311": {
+    "lat": 35.177938969421,
+    "lng": -84.865317789636,
+    "matched": "2416 N OCOEE ST, CLEVELAND, TN, 37311",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/MRX/39,14/forecast"
+  },
+  "5975 Elementary Way, Ooltewah, TN 37363": {
+    "lat": 35.082580986372,
+    "lng": -85.06044614049,
+    "matched": "5975 ELEMENTARY WAY, OOLTEWAH, TN, 37363",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/MRX/33,9/forecast"
+  },
+  "6501 Ringgold Road, Chattanooga, TN 37412": {
+    "lat": 34.989516743145,
+    "lng": -85.209216906641,
+    "matched": "6501 RINGGOLD RD, CHATTANOOGA, TN, 37412",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/MRX/27,4/forecast"
+  },
+  "1415 Dietz Road, Fort Oglethorpe, GA 30736": {
+    "lat": 34.937693413841,
+    "lng": -85.205637681283,
+    "matched": "1415 DIETZ RD, RINGGOLD, GA, 30736",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/FFC/17,137/forecast"
+  },
+  "7732 Richmond Hwy, Alexandria, VA 22306": {
+    "lat": 38.747846095193,
+    "lng": -77.08331575213,
+    "matched": "7732 RICHMOND HWY, ALEXANDRIA, VA, 22306",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/96,64/forecast"
+  },
+  "1495 Stafford Market Pl, Stafford, VA 22556": {
+    "lat": 38.470051621731,
+    "lng": -77.411446687233,
+    "matched": "1495 STAFFORD MARKET PL, STAFFORD, VA, 22556",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/86,51/forecast"
+  },
+  "5800 Kingstowne Blvd, Alexandria, VA": {
+    "lat": 38.771781330087,
+    "lng": -77.135269066629,
+    "matched": "5800 KINGSTOWNE BLVD, ALEXANDRIA, VA, 22315",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/94,65/forecast"
+  },
+  "265 Merchant Walk, Charlottesville, VA 22902": {
+    "lat": 38.010387,
+    "lng": -78.4988342,
+    "matched": "Jersey Mike's Subs, 265, Merchant Walk Avenue, 5th Street Station, Charlottesville, Albemarle County, Virginia, 22903, United States",
+    "source": "osm",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/50,25/forecast"
+  },
+  "2040 Abbey Rd, Charlottesville, VA 22911": {
+    "lat": 38.0290078,
+    "lng": -78.4439169,
+    "matched": "Verizon by Victra, 2040, Abbey Road, Rivanna Ridge Shopping Center, Charlottesville, Albemarle County, Virginia, 22911, United States",
+    "source": "osm",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/52,26/forecast"
+  },
+  "3219 Duke St, Alexandria, VA": {
+    "lat": 38.808075445727,
+    "lng": -77.085661247635,
+    "matched": "3219 DUKE ST, ALEXANDRIA, VA, 22314",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/95,67/forecast"
+  },
+  "2672 Avenir Place, Vienna, VA": {
+    "lat": 38.881518472839,
+    "lng": -77.230231379704,
+    "matched": "2672 AVENIR PL, VIENNA, VA, 22180",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/90,70/forecast"
+  },
+  "2954 Prince William Pkwy, Woodbridge, VA": {
+    "lat": 38.651753077737,
+    "lng": -77.29822085192,
+    "matched": "2954 PRINCE WILLIAM PKWY, WOODBRIDGE, VA, 22192",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/89,59/forecast"
+  },
+  "16392 Consumer Row, King George, VA 22485": {
+    "lat": 38.350507552516,
+    "lng": -77.055128869811,
+    "matched": "16392 CONSUMER ROW, KING GEORGE, VA, 22485",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/99,47/forecast"
+  },
+  "563 University Blvd, Harrisonburg, VA 22801": {
+    "lat": 38.42898119005,
+    "lng": -78.856893205302,
+    "matched": "563 UNIVERSITY BLVD, HARRISONBURG, VA, 22801",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/36,42/forecast"
+  },
+  "1450 S Main Street, Blacksburg, VA 24060": {
+    "lat": 37.214857089061,
+    "lng": -80.400737614231,
+    "matched": "1450 S MAIN ST, BLACKSBURG, VA, 24060",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/58,65/forecast"
+  },
+  "5250 Port Royal Rd, Springfield, VA": {
+    "lat": 38.809216920386,
+    "lng": -77.219943076654,
+    "matched": "5250 PORT ROYAL RD, SPRINGFIELD, VA, 22151",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/91,67/forecast"
+  },
+  "165 Holt Garrison Parkway, Danville, VA 24540": {
+    "lat": 36.60175963284,
+    "lng": -79.415898543142,
+    "matched": "165 HOLT GARRISON PKWY, DANVILLE, VA, 24540",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/96,42/forecast"
+  },
+  "1120 W Broad St, Falls Church, VA": {
+    "lat": 38.892987572711,
+    "lng": -77.187662358152,
+    "matched": "1120 W BROAD ST, FALLS CHURCH, VA, 22046",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/91,70/forecast"
+  },
+  "831 Lew Dewitt Blvd., Waynesboro, VA 22980": {
+    "lat": 38.066759818705,
+    "lng": -78.938517424124,
+    "matched": "831 LEW DEWITT BLVD, WAYNESBORO, VA, 22980",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/35,26/forecast"
+  },
+  "2745 Market Street, Christiansburg, VA 24073": {
+    "lat": 37.167269667794,
+    "lng": -80.421105635011,
+    "matched": "2745 MARKET ST NE, CHRISTIANSBURG, VA, 24073",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/58,63/forecast"
+  },
+  "102 Crossing Way, Staunton, VA 24401": {
+    "lat": 38.141804717241,
+    "lng": -79.122594647321,
+    "matched": "102 CROSSING LN, STAUNTON, VA, 24401",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/28,28/forecast"
+  },
+  "1228 West Main Street, Salem, VA 24153": {
+    "lat": 37.289929401227,
+    "lng": -80.077004528433,
+    "matched": "1228 W MAIN ST, SALEM, VA, 24153",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/69,70/forecast"
+  },
+  "101 Commonwealth Blvd W, Martinsville, VA 24112": {
+    "lat": 36.695335822305,
+    "lng": -79.87449539222,
+    "matched": "101 COMMONWEALTH BLVD W, MARTINSVILLE, VA, 24112",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/80,44/forecast"
+  },
+  "1225 N Lee Highway, Lexington, VA 24450": {
+    "lat": 37.803435820375,
+    "lng": -79.4096122971,
+    "matched": "1225 N LEE HWY, LEXINGTON, VA, 24450",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/90,95/forecast"
+  },
+  "7042 Little River Turnpike, Annandale, VA 22003": {
+    "lat": 38.829165136736,
+    "lng": -77.187444646745,
+    "matched": "7042 LITTLE RIVER TPKE, ANNANDALE, VA, 22003",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/92,68/forecast"
+  },
+  "911 S Main Street, Farmville, VA 23901": {
+    "lat": 37.291833026274,
+    "lng": -78.396790347293,
+    "matched": "911 S MAIN ST, FARMVILLE, VA, 23901",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/AKQ/13,62/forecast"
+  },
+  "246 Commonwealth Drive, Wytheville, VA 24382": {
+    "lat": 36.957793590939,
+    "lng": -81.096861799262,
+    "matched": "246 COMMONWEALTH DR, WYTHEVILLE, VA, 24382",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/35,51/forecast"
+  },
+  "3601 Old Halifax Road, South Boston, VA 24592": {
+    "lat": 36.734416801544,
+    "lng": -78.912713099915,
+    "matched": "3601 OLD HALIFAX RD, SOUTH BOSTON, VA, 24592",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/114,50/forecast"
+  },
+  "4035 College Avenue, Bluefield, VA 24605": {
+    "lat": 37.239556900585,
+    "lng": -81.258131787441,
+    "matched": "4035 COLLEGE AVE, BLUEFIELD, VA, 24605",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/RNK/28,63/forecast"
+  },
+  "1850 Cherokee Ave. SW, Cullman, AL 35055": {
+    "lat": 34.147063,
+    "lng": -86.8459913,
+    "matched": "1850, Cherokee Avenue Southwest, Cullman, Cullman County, Alabama, 35055, United States",
+    "source": "osm",
+    "forecastUrl": "https://api.weather.gov/gridpoints/HUN/55,16/forecast"
+  },
+  "404 E Meighan Blvd., Gadsden, AL 35903": {
+    "lat": 34.009414639386,
+    "lng": -85.987631183074,
+    "matched": "404 E MEIGHAN BLVD, GADSDEN, AL, 35903",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/BMX/88,108/forecast"
+  },
+  "24540 John T. Reid Parkway, Scottsboro, AL 35768": {
+    "lat": 34.667333219165,
+    "lng": -86.011703076353,
+    "matched": "24540 JOHN T REID PKWY, SCOTTSBORO, AL, 35768",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/HUN/84,41/forecast"
+  },
+  "128 AL-75, Albertville, AL 35950": {
+    "lat": 34.278502644513,
+    "lng": -86.20100816383,
+    "matched": "128 AL HIGHWAY 75 N, ALBERTVILLE, AL, 35950",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/HUN/78,23/forecast"
+  },
+  "9070 Memorial Parkway SW, Huntsville, AL 35802": {
+    "lat": 34.649281680082,
+    "lng": -86.56703165863,
+    "matched": "9070 MEMORIAL PKWY SW, HUNTSVILLE, AL, 35802",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/HUN/64,39/forecast"
+  },
+  "4845 Moores Mill Road, Huntsville, AL 35811": {
+    "lat": 34.778845344332,
+    "lng": -86.536653163246,
+    "matched": "4845 MOORES MILL RD, HUNTSVILLE, AL, 35811",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/HUN/65,45/forecast"
+  },
+  "105 Drury Drive, La Plata, MD 20646": {
+    "lat": 38.548349001492,
+    "lng": -76.984137012956,
+    "matched": "105 DRURY DR, LA PLATA, MD, 20646",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/100,56/forecast"
+  },
+  "10107 Ward Road, Dunkirk, MD 20754": {
+    "lat": 38.719322913784,
+    "lng": -76.657999041802,
+    "matched": "10107 WARD RD, DUNKIRK, MD, 20754",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/111,65/forecast"
+  },
+  "3728 Crain Highway, Waldorf, MD 20603": {
+    "lat": 38.609595976998,
+    "lng": -76.927488320125,
+    "matched": "3728 CRAIN HWY, WALDORF, MD, 20603",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/102,59/forecast"
+  },
+  "8797 Branch Avenue, Clinton, MD 20735": {
+    "lat": 38.773817144898,
+    "lng": -76.88702794952,
+    "matched": "8797 BRANCH AVE, CLINTON, MD, 20735",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/102,67/forecast"
+  },
+  "11 Lee Airpark Dr, Edgewater, MD 21037": {
+    "lat": 38.944329361528,
+    "lng": -76.561334081622,
+    "matched": "11 LEE AIRPARK DR, EDGEWATER, MD, 21037",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/113,76/forecast"
+  },
+  "443 N Solomons Island Rd, Prince Frederick, MD 20678": {
+    "lat": 38.548470761263,
+    "lng": -76.590857822262,
+    "matched": "443 SOLOMONS ISLAND RD N, PRINCE FREDERICK, MD, 20678",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/114,58/forecast"
+  },
+  "21841 Three Notch Road, Lexington Park, MD 20653": {
+    "lat": 38.267121635166,
+    "lng": -76.456179925217,
+    "matched": "21841 THREE NOTCH RD, LEXINGTON PARK, MD, 20653",
+    "source": "census",
+    "forecastUrl": "https://api.weather.gov/gridpoints/LWX/121,46/forecast"
+  }
+}
