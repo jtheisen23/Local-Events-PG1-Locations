@@ -147,7 +147,7 @@
   const addDays = (s, n) => { const d = parseD(s); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
   const fmtDay = (s) => parseD(s).toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
   const fmtShort = (s) => parseD(s).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
-  const fmtTime = (t) => { if (!t) return 'Time TBA'; const [h, m] = t.split(':').map(Number); const d = new Date(2000, 0, 1, h, m); return d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }); };
+  const fmtTime = (t, src) => { if (!t) return src && src !== 'Ticketmaster' ? 'All day' : 'Time TBA'; const [h, m] = t.split(':').map(Number); const d = new Date(2000, 0, 1, h, m); return d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }); };
   const isWeekend = (s) => { const w = parseD(s).getDay(); return w === 0 || w === 5 || w === 6; };
   function nextWeekend() {
     const t = todayStr(); const w = parseD(t).getDay();
@@ -367,7 +367,7 @@
           img ? el('img', { src: img, alt: '', loading: 'lazy' }) : el('div', { class: 'ph' }),
           el('div', {},
             el('div', { class: 'name' }, url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: e.name }) : e.name),
-            el('div', { class: 'info' }, [fmtTime(e.time), e.venue].filter(Boolean).join(' · ')),
+            el('div', { class: 'info' }, [fmtTime(e.time, e.source), e.venue].filter(Boolean).join(' · ')),
             el('div', {}, e.segment ? el('span', { class: 'tag', text: e.segment }) : null, e.source ? el('span', { class: 'tag', text: e.source }) : null, e.genre ? el('span', { class: 'tag', text: e.genre }) : null, price ? el('span', { class: 'tag', text: price }) : null)),
           el('div', { class: 'right' },
             el('div', { text: e.distanceMiles != null ? `${e.distanceMiles} mi away` : (e.source && e.source !== 'Ticketmaster' ? 'Local calendar' : '') }),
@@ -420,7 +420,7 @@
       if (data.brand) { const t = `Local Events Near ${data.brand} Locations`; document.title = t; $('header h1').textContent = t; }
       const when = new Date(data.generatedAt);
       const nFeeds = (data.feeds || []).filter((f) => f.ok).length;
-      const srcText = data.feeds ? `Sources: Ticketmaster + ${nFeeds} local calendar${nFeeds === 1 ? '' : 's'}` : `Source: ${data.source}`;
+      const srcText = data.feeds ? `Sources: ${data.ticketmaster === false ? '' : 'Ticketmaster + '}${nFeeds} local calendars, NWS weather, local news` : `Source: ${data.source}`;
       $('#updated').textContent = `Updated ${when.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })} · ${srcText} · refreshes daily`;
       const want = new URLSearchParams(location.search).get('loc');
       const l = want && data.locations.find((x) => x.id === want);

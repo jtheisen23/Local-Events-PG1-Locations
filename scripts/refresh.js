@@ -142,6 +142,7 @@ async function main() {
     OUT,
     JSON.stringify({
       brand: cfg.brand || null,
+      ticketmaster: !!apiKey,
       generatedAt: new Date().toISOString(),
       source: ['Ticketmaster', ...new Set(feeds.map((f) => f.name))].join(', '),
       lookaheadDays: days,
