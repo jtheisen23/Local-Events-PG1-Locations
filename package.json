@@ -7,5 +7,10 @@
     "refresh": "node scripts/refresh.js",
     "test": "node --test test/*.test.js"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
 }

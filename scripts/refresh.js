@@ -45,6 +45,16 @@ async function main() {
   if (!apiKey) console.warn('TICKETMASTER_API_KEY is not set; skipping Ticketmaster and using calendars only.');
   const cfg = readJson(CONFIG);
   const feeds = readJson(FEEDS, { feeds: [] }).feeds.filter((f) => !f.disabled);
+  const extraNews = [];
+  // Feeds added from the dashboard.
+  try {
+    const r = await fetch(process.env.CUSTOM_FEEDS_URL || 'https://local-events-dashboard.vercel.app/api/feeds', { signal: AbortSignal.timeout(20000) });
+    if (r.ok) {
+      const custom = (await r.json()).feeds || [];
+      for (const f of custom) (f.type === 'news' ? extraNews : feeds).push({ ...f, name: f.name + ' (added)' });
+      console.log(`custom feeds: ${custom.length}`);
+    }
+  } catch (err) { console.warn(`custom feeds: ${err.message}`); }
   const days = cfg.lookaheadDays || 60;
   const cache = readJson(GEOCACHE, {});
   const prev = readJson(OUT, { locations: [] });
@@ -88,7 +98,7 @@ async function main() {
   roads.status.forEach((r) => console.log(`roads ${r.name}: ${r.ok ? r.items + ' items' : r.error}`));
 
   // News: fetch each paper once.
-  const newsFeeds = readJson(NEWS, { feeds: [] }).feeds.filter((f) => !f.disabled);
+  const newsFeeds = readJson(NEWS, { feeds: [] }).feeds.filter((f) => !f.disabled).concat(extraNews);
   const newsItems = new Map();
   for (const nf of newsFeeds) {
     try {

@@ -12,6 +12,13 @@ A dashboard of concerts, sports, theater and other ticketed events near each Jer
 - **Road work & closures:** Alabama (ALGO) and Maryland (CHART) public feeds, within 5 miles of each store. North Carolina needs a free DriveNC developer key as the `DRIVENC_API_KEY` secret. Virginia, Tennessee and Georgia 511 data need accounts and aren't wired yet.
 - **Finding more calendars:** add domains to `scripts/probe-domains.txt` and run the "Probe calendar feeds" workflow; it reports which sites publish a usable feed. Eventbrite is not used: it has no public search API and its terms forbid scraping.
 
+## Team tools
+
+- **Weekly digest** (`?view=digest`): next 7 days of opportunities for every store, printable and exportable.
+- **Action tracker** (`?view=tracker`): click "Track" on any opportunity; set status, owner and notes. Stored in a private Vercel Blob (`lib/store.js`, `api/tracker.js`).
+- **Sources** (`?view=sources`): add an iCal, calendar or news feed for chosen stores (`api/feeds.js`); the daily refresh picks it up.
+- Editing needs the team passcode, set as the `TRACKER_PASSCODE` environment variable in Vercel.
+
 ## Setup
 
 1. Get a free key at developer.ticketmaster.com (My Apps → Consumer Key).

@@ -183,7 +183,7 @@
   function renderNav() {
     const nav = $('#nav'); nav.replaceChildren();
     nav.append(el('button', { class: 'loc' + (state.view === 'overview' ? ' active' : ''), onclick: () => go({ view: 'overview' }) }, el('span', { text: 'All locations' })));
-    nav.append(el('button', { class: 'loc' + (state.view === 'digest' ? ' active' : ''), onclick: () => go({ view: 'digest' }) }, el('span', { text: 'Weekly digest' })));
+    for (const [v, t] of [['digest', 'Weekly digest'], ['tracker', 'Action tracker'], ['sources', 'Sources']]) nav.append(el('button', { class: 'loc' + (state.view === v ? ' active' : ''), onclick: () => go({ view: v }) }, el('span', { text: t })));
     const brands = [...new Set(state.data.locations.map((l) => l.brand))];
     for (const b of brands) {
       nav.append(el('h3', { text: b }));
@@ -212,6 +212,8 @@
     const main = $('#main'); main.replaceChildren();
     if (state.view === 'overview') return renderOverview(main);
     if (state.view === 'digest') return renderDigest(main);
+    if (state.view === 'tracker') return renderTracker(main);
+    if (state.view === 'sources') return renderSources(main);
     renderLocation(main, state.loc);
   }
 
@@ -352,10 +354,11 @@
         el('td', { text: fmtShort(o.date), style: 'white-space:nowrap' }),
         el('td', {}, el('span', { class: 'tag', text: o.kind })),
         el('td', {}, url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: o.title }) : o.title),
-        el('td', { text: o.action, style: 'color:var(--text-secondary)' })));
+        el('td', { text: o.action, style: 'color:var(--text-secondary)' }),
+        el('td', {}, el('button', { style: 'padding:4px 10px;font-size:12px', onclick: (e) => trackOpportunity(l, o, e.currentTarget) }, 'Track'))));
     }
     return el('div', { class: 'card' }, el('h4', {}, 'Marketing opportunities', el('small', { text: `${ops.length} in the next ${days} days${ops.length > limit ? ` · showing first ${limit}` : ''}` })),
-      el('div', { style: 'overflow-x:auto' }, el('table', {}, el('thead', {}, el('tr', {}, el('th', { text: 'Date' }), el('th', { text: 'Type' }), el('th', { text: 'What' }), el('th', { text: 'Suggested action' }))), tbody)));
+      el('div', { style: 'overflow-x:auto' }, el('table', {}, el('thead', {}, el('tr', {}, el('th', { text: 'Date' }), el('th', { text: 'Type' }), el('th', { text: 'What' }), el('th', { text: 'Suggested action' }), el('th', { text: '' }))), tbody)));
   }
 
   function renderDigest(main) {
@@ -396,6 +399,120 @@
         el('div', { style: 'font-size:12px;color:var(--text-secondary)', text: `${r.type || ''} · ${r.distanceMiles} mi away${until}` })));
     }
     return el('div', { class: 'card' }, el('h4', {}, 'Road work & closures nearby', el('small', { text: 'Within 5 miles · state DOT' })), list);
+  }
+
+  // ---- team tools: passcode, action tracker, custom feeds ----
+  const PASS_KEY = 'events-dashboard-passcode';
+  const getPass = () => localStorage.getItem(PASS_KEY) || '';
+  async function api(path, method = 'GET', payload) {
+    const res = await fetch(path, { method, headers: { 'Content-Type': 'application/json', 'x-passcode': getPass() }, body: payload ? JSON.stringify(payload) : undefined });
+    const json = await res.json().catch(() => ({}));
+    if (res.status === 401) { localStorage.removeItem(PASS_KEY); throw Object.assign(new Error(json.error || 'Passcode needed'), { auth: true }); }
+    if (!res.ok) throw new Error(json.error || 'Request failed');
+    return json;
+  }
+  function passcodeForm(after) {
+    const inp = el('input', { type: 'password', placeholder: 'Team passcode', style: 'padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-1);color:var(--text-primary);font:inherit' });
+    return el('form', { class: 'card', onsubmit: (e) => { e.preventDefault(); localStorage.setItem(PASS_KEY, inp.value.trim()); after(); } },
+      el('h4', { text: 'Enter the team passcode' }), el('div', { class: 'sub', text: 'Needed once per browser to view and edit the tracker or add feeds.', style: 'margin-bottom:10px;color:var(--text-secondary)' }),
+      el('div', { style: 'display:flex;gap:8px' }, inp, el('button', { class: 'primary', type: 'submit' }, 'Continue')));
+  }
+  async function trackOpportunity(l, o, btn) {
+    btn.disabled = true; btn.textContent = 'Saving…';
+    try {
+      await api('/api/tracker', 'POST', { op: 'add', item: { locationId: l.id, locationName: l.name, date: o.date, kind: o.kind, title: o.title, action: o.action, url: o.ev && o.ev.url } });
+      btn.textContent = 'Tracked ✓';
+    } catch (e) {
+      if (e.auth) return go({ view: 'tracker' });
+      btn.disabled = false; btn.textContent = 'Retry';
+    }
+  }
+
+  async function renderTracker(main) {
+    main.append(el('div', { class: 'title-row' }, el('h2', { text: 'Action tracker' }), el('div', { class: 'sub', text: 'Marketing actions the team plans from the opportunities list. Click "Track" on any opportunity to add it here.' })));
+    if (!getPass()) return main.append(passcodeForm(() => renderMain()));
+    const box = el('div', { class: 'empty', text: 'Loading…' }); main.append(box);
+    let actions;
+    try { actions = (await api('/api/tracker')).actions; }
+    catch (e) { box.remove(); return main.append(e.auth ? passcodeForm(() => renderMain()) : el('div', { class: 'notice', text: e.message })); }
+    box.remove();
+    const f = state.trackerFilter || (state.trackerFilter = { status: 'open', store: '' });
+    const statusSel = el('select', { onchange: (e) => { f.status = e.target.value; renderMain(); } }, [['open', 'Open (planned + in progress)'], ['all', 'All'], ['planned', 'Planned'], ['in progress', 'In progress'], ['done', 'Done'], ['skipped', 'Skipped']].map(([v, t]) => { const o = el('option', { value: v }, t); if (v === f.status) o.selected = true; return o; }));
+    const stores = [...new Set(actions.map((a) => a.locationName))].sort();
+    const storeSel = el('select', { onchange: (e) => { f.store = e.target.value; renderMain(); } }, [el('option', { value: '' }, 'All stores'), ...stores.map((n) => { const o = el('option', { value: n }, n); if (n === f.store) o.selected = true; return o; })]);
+    const rows = actions.filter((a) => (f.status === 'all' || (f.status === 'open' ? ['planned', 'in progress'].includes(a.status) : a.status === f.status)) && (!f.store || a.locationName === f.store))
+      .sort((a, b) => a.date.localeCompare(b.date));
+    main.append(el('div', { class: 'controls' }, statusSel, storeSel, el('span', { class: 'spacer' }),
+      el('button', { onclick: () => {
+        const esc = (v) => { const t = v == null ? '' : String(v); return /[",\n]/.test(t) || /^[=+\-@]/.test(t) ? '"' + t.replace(/^([=+\-@])/, "'$1").replace(/"/g, '""') + '"' : t; };
+        const lines = ['Store,Date,Type,What,Action,Status,Owner,Notes'].concat(rows.map((a) => [a.locationName, a.date, a.kind, a.title, a.action, a.status, a.owner, a.notes].map(esc).join(',')));
+        const link = el('a', { href: URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' })), download: `action-tracker-${todayStr()}.csv` });
+        document.body.append(link); link.click(); link.remove();
+      } }, 'Export CSV')));
+    if (!rows.length) return main.append(el('div', { class: 'empty', text: 'Nothing here yet. Open a store or the weekly digest and click "Track" on an opportunity.' }));
+    const save = async (id, patch) => { try { await api('/api/tracker', 'POST', { op: 'update', item: { id, ...patch } }); } catch (e) { alertBox.textContent = e.message; } };
+    const alertBox = el('div', { class: 'sub', style: 'color:var(--warn);min-height:1em' });
+    const tbody = el('tbody');
+    for (const a of rows) {
+      const st = el('select', { onchange: (e) => save(a.id, { status: e.target.value }) }, ['planned', 'in progress', 'done', 'skipped'].map((v) => { const o = el('option', { value: v }, v); if (v === a.status) o.selected = true; return o; }));
+      const owner = el('input', { value: a.owner || '', placeholder: 'Owner', style: 'width:110px;padding:6px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary);font:inherit', onchange: (e) => save(a.id, { owner: e.target.value }) });
+      const notes = el('input', { value: a.notes || '', placeholder: 'Notes', style: 'width:100%;min-width:160px;padding:6px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary);font:inherit', onchange: (e) => save(a.id, { notes: e.target.value }) });
+      const url = safeUrl(a.url);
+      tbody.append(el('tr', {},
+        el('td', { text: fmtShort(a.date), style: 'white-space:nowrap' }),
+        el('td', { text: a.locationName }),
+        el('td', {}, el('span', { class: 'tag', text: a.kind }), ' ', url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: a.title }) : a.title, el('div', { text: a.action, style: 'font-size:12px;color:var(--text-secondary)' })),
+        el('td', {}, st), el('td', {}, owner), el('td', {}, notes),
+        el('td', {}, el('button', { title: 'Remove', onclick: async () => { try { await api('/api/tracker', 'POST', { op: 'delete', item: { id: a.id } }); renderMain(); } catch (e) { alertBox.textContent = e.message; } } }, '✕'))));
+    }
+    main.append(alertBox, el('div', { class: 'card', style: 'overflow-x:auto' }, el('table', {}, el('thead', {}, el('tr', {}, ['Date', 'Store', 'Opportunity', 'Status', 'Owner', 'Notes', ''].map((h) => el('th', { text: h })))), tbody)));
+  }
+
+  async function renderSources(main) {
+    main.append(el('div', { class: 'title-row' }, el('h2', { text: 'Sources' }),
+      el('div', { class: 'sub', text: `Built in: Ticketmaster, ${(state.data.feeds || []).length} city, tourism, community and school calendars, NWS weather, area newspapers and state DOT feeds. Add your own calendar or news feed below; it's picked up at the next daily refresh.` })));
+    const failing = (state.data.feeds || []).filter((f) => !f.ok);
+    if (failing.length) main.append(el('div', { class: 'notice', text: `Last refresh couldn't read: ${failing.map((f) => f.name).join(', ')}.` }));
+    let custom = [];
+    try { custom = (await api('/api/feeds')).feeds; } catch (_) { /* ignore */ }
+    const list = el('div');
+    for (const f of custom) {
+      list.append(el('div', { style: 'display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--border)' },
+        el('div', { style: 'flex:1;min-width:0' }, el('div', { text: `${f.name} · ${f.type}` }), el('div', { style: 'font-size:12px;color:var(--text-secondary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap', text: `${f.locations.length} store${f.locations.length === 1 ? '' : 's'} · ${f.url}` })),
+        el('button', { onclick: async () => { try { await api('/api/feeds', 'POST', { op: 'delete', item: { id: f.id } }); renderMain(); } catch (e) { if (e.auth) { main.replaceChildren(passcodeForm(() => renderMain())); } } } }, 'Remove')));
+    }
+    main.append(el('div', { class: 'card' }, el('h4', { text: `Feeds you've added (${custom.length})` }), custom.length ? list : el('div', { class: 'sub', text: 'None yet.', style: 'color:var(--text-secondary)' })));
+    if (!getPass()) return main.append(passcodeForm(() => renderMain()));
+    const field = (label, node) => el('label', { style: 'display:flex;flex-direction:column;gap:4px;color:var(--text-secondary);font-size:12px' }, label, node);
+    const inputStyle = 'padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-1);color:var(--text-primary);font:inherit';
+    const name = el('input', { placeholder: 'e.g. Concord Chamber events', style: inputStyle });
+    const url = el('input', { placeholder: 'https://…', style: inputStyle });
+    const type = el('select', {}, [['ics', 'iCal / Google Calendar (.ics)'], ['tribe', 'WordPress "The Events Calendar" site'], ['civicplus', 'CivicPlus city site'], ['localist', 'Localist calendar'], ['simpleview', 'Tourism site event RSS (/event/rss/)'], ['news', 'News RSS feed']].map(([v, t]) => el('option', { value: v }, t)));
+    const stores = el('select', { multiple: true, size: 10, style: inputStyle });
+    const groups = [...new Set(state.data.locations.map((l) => l.brand))];
+    for (const g of groups) stores.append(el('optgroup', { label: g }, state.data.locations.filter((l) => l.brand === g).map((l) => el('option', { value: l.id }, l.name))));
+    const big = el('input', { type: 'checkbox' }), school = el('input', { type: 'checkbox' });
+    const msg = el('div', { class: 'sub', style: 'min-height:1em' });
+    const form = el('form', { class: 'card', onsubmit: async (e) => {
+      e.preventDefault();
+      const locations = [...stores.selectedOptions].map((o) => o.value);
+      msg.style.color = 'var(--text-secondary)'; msg.textContent = 'Saving…';
+      try {
+        await api('/api/feeds', 'POST', { op: 'add', item: { name: name.value, url: url.value.trim(), type: type.value, locations, bigOnly: big.checked, school: school.checked } });
+        renderMain();
+      } catch (err) {
+        if (err.auth) return main.replaceChildren(passcodeForm(() => renderMain()));
+        msg.style.color = 'var(--warn)'; msg.textContent = err.message;
+      }
+    } },
+      el('h4', { text: 'Add a calendar or news feed' }),
+      el('div', { style: 'display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px' },
+        field('Name', name), field('Feed address', url), field('Type', type)),
+      el('div', { style: 'margin-top:12px' }, field('Stores it applies to (Ctrl/Cmd-click for several)', stores)),
+      el('div', { style: 'display:flex;gap:16px;margin:12px 0;color:var(--text-secondary)' },
+        el('label', {}, big, ' Only keep bigger events (markets, festivals, concerts)'), el('label', {}, school, ' School calendar')),
+      el('div', { style: 'display:flex;gap:12px;align-items:center' }, el('button', { class: 'primary', type: 'submit' }, 'Add feed'), msg));
+    main.append(form);
   }
 
   function newsCard(l) {
@@ -520,7 +637,7 @@
       const want = new URLSearchParams(location.search).get('loc');
       const l = want && data.locations.find((x) => x.id === want);
       const v = new URLSearchParams(location.search).get('view');
-      go(l ? { view: 'loc', loc: l } : v === 'digest' ? { view: 'digest' } : { view: 'overview' });
+      go(l ? { view: 'loc', loc: l } : ['digest', 'tracker', 'sources'].includes(v) ? { view: v } : { view: 'overview' });
     })
     .catch((err) => {
       $('#updated').textContent = '';
