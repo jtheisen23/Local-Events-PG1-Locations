@@ -595,5 +595,9 @@
   "venue:f. b. gwynn educational center, 5998 radio station rd, la plata, md, 20646": {
     "lat": 38.546864150008,
     "lng": -76.948400851814
+  },
+  "venue:5980 radio station rd, la plata, md 20646, usa": {
+    "lat": 38.548518532969,
+    "lng": -76.948441024825
   }
 }
