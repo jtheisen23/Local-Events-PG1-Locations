@@ -599,5 +599,9 @@
   "venue:5980 radio station rd, la plata, md 20646, usa": {
     "lat": 38.548518532969,
     "lng": -76.948441024825
+  },
+  "venue:lake cook, 4001 eisenhower ave., alexandria, va": {
+    "lat": 38.80422188275,
+    "lng": -77.099814128209
   }
 }
