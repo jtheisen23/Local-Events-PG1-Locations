@@ -603,5 +603,9 @@
   "venue:lake cook, 4001 eisenhower ave., alexandria, va": {
     "lat": 38.80422188275,
     "lng": -77.099814128209
+  },
+  "venue:14624 solomons island rd ssolomons, md 20688": {
+    "lat": 38.321238001729,
+    "lng": -76.458592150901
   }
 }
