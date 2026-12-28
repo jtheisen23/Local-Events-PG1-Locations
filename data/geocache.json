@@ -607,5 +607,9 @@
   "venue:14624 solomons island rd ssolomons, md 20688": {
     "lat": 38.321238001729,
     "lng": -76.458592150901
+  },
+  "venue:lee center, 1108 jefferson st., alexandria, va": {
+    "lat": 38.797579798696,
+    "lng": -77.053659251977
   }
 }
